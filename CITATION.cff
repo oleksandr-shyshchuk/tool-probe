@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tool-probe: Pre-generation tool-call gating via linear probes on LLM hidden states"
+abstract: >-
+  Linear probes on LLM hidden states predict whether a prompt
+  requires a tool call, with F1_macro ≈ 0.92 on schema-disjoint
+  BFCL v4 splits and 14–22× lower wall-clock latency than full
+  autoregressive generation. Cross-architecture transfer across
+  Llama, Qwen, Phi, and Mistral (3B–7B) with ≥96% retention.
+type: software
+authors:
+  - family-names: Shyshchuk
+    given-names: Oleksandr
+version: 0.1.0
+date-released: "2026-05-08"
+url: "https://github.com/oleksandr-shyshchuk/tool-probe"
+repository-code: "https://github.com/oleksandr-shyshchuk/tool-probe"
+license: MIT
+keywords:
+  - llm
+  - interpretability
+  - mechanistic-interpretability
+  - tool-use
+  - function-calling
+  - linear-probe
+  - activation-patching
+  - bfcl
