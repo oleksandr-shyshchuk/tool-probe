@@ -1,0 +1,42 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "device": "NVIDIA GeForce RTX 5080",
+  "dtype": "bfloat16",
+  "categories": {
+    "simple_python": {
+      "num_samples": 400,
+      "avg_latency_ms": 444.5,
+      "median_latency_ms": 424.8,
+      "tokens_per_sec": 86.5,
+      "total_time_s": 177.8
+    },
+    "multiple": {
+      "num_samples": 200,
+      "avg_latency_ms": 465.3,
+      "median_latency_ms": 438.0,
+      "tokens_per_sec": 84.2,
+      "total_time_s": 93.1
+    },
+    "parallel": {
+      "num_samples": 200,
+      "avg_latency_ms": 1473.1,
+      "median_latency_ms": 1137.4,
+      "tokens_per_sec": 88.6,
+      "total_time_s": 294.6
+    },
+    "parallel_multiple": {
+      "num_samples": 200,
+      "avg_latency_ms": 1505.7,
+      "median_latency_ms": 1381.6,
+      "tokens_per_sec": 87.5,
+      "total_time_s": 301.1
+    },
+    "irrelevance": {
+      "num_samples": 240,
+      "avg_latency_ms": 1105.2,
+      "median_latency_ms": 793.5,
+      "tokens_per_sec": 87.9,
+      "total_time_s": 265.2
+    }
+  }
+}

@@ -1,0 +1,2265 @@
+{
+  "simple_python": {
+    "total": 400,
+    "correct": 236,
+    "wrong": 148,
+    "parse_errors": 16,
+    "accuracy": 59.0,
+    "errors": [
+      {
+        "id": "simple_python_5",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'root_type' not provided and not marked as optional."
+        ],
+        "output": "[{'solve_quadratic': {'a': 3, 'b': -11, 'c': -4}}]"
+      },
+      {
+        "id": "simple_python_13",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'interval'. Expected type array, got str. Parameter value: '[1, 3]'."
+        ],
+        "output": "[{'calculate_area_under_curve': {'function': 'x^2', 'interval': '[1, 3]'}}]"
+      },
+      {
+        "id": "simple_python_14",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'x_value'. Expected type float, got str. Parameter value: '0'."
+        ],
+        "output": "[{'calculate_derivative': {'function': '3x^2 + 2x - 1', 'x_value': '0'}}]"
+      },
+      {
+        "id": "simple_python_17",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'number'. Expected type integer, got str. Parameter value: '450'."
+        ],
+        "output": "[{'get_prime_factors': {'number': '450', 'formatted': 'false'}}]"
+      },
+      {
+        "id": "simple_python_23",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'number'. Expected type integer, got str. Parameter value: '60'."
+        ],
+        "output": "[{'prime_factorize': {'number': '60', 'return_type': 'dictionary'}}]"
+      },
+      {
+        "id": "simple_python_34",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'days'. Expected type integer, got str. Parameter value: '7'."
+        ],
+        "output": "[{'travel_itinerary_generator': {'destination': 'Tokyo', 'days': '7', 'daily_budget': '100', 'exploration_type': 'nature'}}]"
+      },
+      {
+        "id": "simple_python_35",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'operating_hours'. Expected type integer, got str. Parameter value: '23'."
+        ],
+        "output": "[{'vegan_restaurant.find_nearby': {'location': 'New York, NY', 'operating_hours': '23'}}]"
+      },
+      {
+        "id": "simple_python_38",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'charge1'. Expected type float, got str. Parameter value: '1e-9'."
+        ],
+        "output": "[{'calculate_electrostatic_potential': {'charge1': '1e-9', 'charge2': '2e-9', 'distance': '0', 'constant': '8.99e9'}}]"
+      },
+      {
+        "id": "simple_python_39",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'permitivity'. Expected type float, got NoneType. Parameter value: None."
+        ],
+        "output": "[{'calculate_electric_field': {'charge': 2, 'distance': 3, 'permitivity': None}}]"
+      },
+      {
+        "id": "simple_python_43",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'permeability'. Expected type float, got NoneType. Parameter value: None."
+        ],
+        "output": "[{'calculate_magnetic_field_strength': {'current': 20, 'distance': 10, 'permeability': None}}]"
+      },
+      {
+        "id": "simple_python_50",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'mass'. Expected type integer, got str. Parameter value: '1'."
+        ],
+        "output": "[{'entropy_change.calculate': {'substance': 'ice', 'mass': '1', 'initial_temperature': '273', 'final_temperature': '373', 'pressure': '1'}}]"
+      },
+      {
+        "id": "simple_python_51",
+        "type": "value_error:others",
+        "error": [
+          "Invalid value for parameter 'isothermal': False. Expected one of ['', True]."
+        ],
+        "output": "[{'calculate_entropy_change': {'initial_temp': 300, 'final_temp': 400, 'heat_capacity': 5, 'isothermal': False}}]"
+      },
+      {
+        "id": "simple_python_55",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'detailed'. Expected type boolean, got str. Parameter value: 'true'."
+        ],
+        "output": "[{'biology.get_cell_info': {'cell_type': 'human', 'detailed': 'true'}}]"
+      },
+      {
+        "id": "simple_python_58",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'specific_function'. Expected type boolean, got str. Parameter value: 'true'."
+        ],
+        "output": "[{'cell_biology.function_lookup': {'molecule': 'ATP synthase', 'organelle': 'mitochondria', 'specific_function': 'true'}}]"
+      },
+      {
+        "id": "simple_python_64",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'allele_frequency'. Expected type float, got str. Parameter value: '0'."
+        ],
+        "output": "[{'calculate_genotype_frequency': {'allele_frequency': '0', 'genotype': 'AA'}}]"
+      },
+      {
+        "id": "simple_python_68",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'years'. Expected type integer, got str. Parameter value: '5'."
+        ],
+        "output": "[{'forest_growth_forecast': {'location': 'Yellowstone National Park', 'years': '5', 'include_human_impact': 'true'}}]"
+      },
+      {
+        "id": "simple_python_72",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'trait_values'. Expected type array, got str. Parameter value: '[0.8, 0.7]'."
+        ],
+        "output": "[{'calculate_fitness': {'trait_values': '[0.8, 0.7]', 'trait_contributions': '[0.4, 0.6]'}}]"
+      },
+      {
+        "id": "simple_python_73",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'years'. Expected type integer, got str. Parameter value: '20'."
+        ],
+        "output": "[{'population_projections': {'country': 'United States', 'years': '20'}}]"
+      },
+      {
+        "id": "simple_python_76",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'years'. Expected type integer, got str. Parameter value: '50'."
+        ],
+        "output": "[{'prediction.evolution': {'species': 'Homo Sapiens', 'years': '50', 'model': 'Darwin'}}]"
+      },
+      {
+        "id": "simple_python_77",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'dietary_preference'. Expected type array, got str. Parameter value: '[\"Vegan\"]'."
+        ],
+        "output": "[{'restaurant.find_nearby': {'location': 'Los Angeles, CA', 'dietary_preference': '[\"Vegan\"]'}}]"
+      }
+    ]
+  },
+  "multiple": {
+    "total": 200,
+    "correct": 114,
+    "wrong": 80,
+    "parse_errors": 6,
+    "accuracy": 57.0,
+    "errors": [
+      {
+        "id": "multiple_3",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'pointA'. Expected type array, got str. Parameter value: '[3, 4]'."
+        ],
+        "output": "[{'EuclideanDistance.calculate': {'pointA': '[3, 4]', 'pointB': '[1, 2]'}}]"
+      },
+      {
+        "id": "multiple_5",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'coordinates'. Expected type tuple, got str. Parameter value: '[46.603354, 1.8883340]'."
+        ],
+        "output": "[{'weather.get_by_coordinates_date': {'coordinates': '[46.603354, 1.8883340]', 'date': '2019-12-13'}}]"
+      },
+      {
+        "id": "multiple_7",
+        "type": "multiple_function_checker:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'wildlife_population.assess_growth': {'species': 'deer', 'location': 'Washington state', 'duration': 10}}, {'ecological_impact.analyze': {'species': 'deer', 'ecosystem': 'woodland', 'location': 'Was"
+      },
+      {
+        "id": "multiple_8",
+        "type": "parse_error",
+        "output": "{ \"name\": \"realestate.find_properties\", \"arguments\": { \"location\": \"San Diego, CA\", \"propertyType\": \"villa\", \"bedrooms\": \"3\", \"budget\": {\"min\": 300000, \"max\": 400000} } }"
+      },
+      {
+        "id": "multiple_9",
+        "type": "simple_function_checker:wrong_func_name",
+        "error": [
+          "Function name 'calculate_average' not found in model output."
+        ],
+        "output": "[{'gradeDict': {'math': 90, 'science': 75, 'history': 82, 'music': 89}}]"
+      },
+      {
+        "id": "multiple_10",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'columns'. Expected type array, got str. Parameter value: '[\"email\", \"social_security_number\"]'."
+        ],
+        "output": "[{'database.modify_columns': {'db_name': 'employees', 'table': 'personal_data', 'operation': 'delete', 'columns': '[\"email\", \"social_security_number\"]'}}]"
+      },
+      {
+        "id": "multiple_13",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'sales_units_increase_percentage'. Expected type integer, got str. Parameter value: '10'."
+        ],
+        "output": "[{'corporate_finance.revenue_forecast': {'company': 'XYZ', 'product': 'A', 'sales_units_increase_percentage': '10'}}]"
+      },
+      {
+        "id": "multiple_15",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'coordinates'. Expected type array, got str. Parameter value: '[43.653225, -79.383186]'."
+        ],
+        "output": "[{'solarFarm.potential': {'panelArea': 80000, 'month': 'December', 'coordinates': '[43.653225, -79.383186]'}}]"
+      },
+      {
+        "id": "multiple_19",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'count'. Expected type integer, got str. Parameter value: '3'."
+        ],
+        "output": "[{'religion_history.get_schisms': {'religion': 'Christianity', 'count': '3'}}]"
+      },
+      {
+        "id": "multiple_22",
+        "type": "parse_error",
+        "output": "{sports_data.basketball.most_points_single_game, {\"league\": \"NBA\"}}"
+      },
+      {
+        "id": "multiple_37",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'initial_velocity'. Expected type integer, got str. Parameter value: '40'."
+        ],
+        "output": "[{'kinematics.final_velocity': {'initial_velocity': '40', 'time': '6'}}]"
+      },
+      {
+        "id": "multiple_38",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'availability'. Expected type boolean, got str. Parameter value: 'true'."
+        ],
+        "output": "[{'library.search_book': {'book_name': 'The Alchemist', 'city': 'New York', 'availability': 'true', 'genre': ''}}]"
+      },
+      {
+        "id": "multiple_40",
+        "type": "value_error:others",
+        "error": [
+          "Invalid value for parameter 'mu0': 0.0. Expected one of [1.256e-06, 1.256e-06, '']."
+        ],
+        "output": "[{'electromagnetism.biot_savart_law': {'current': 12, 'distance': 8, 'mu0': 0}}]"
+      },
+      {
+        "id": "multiple_43",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'mols'. Expected type integer, got str. Parameter value: '5'."
+        ],
+        "output": "[{'biological.calc_energy': {'mols': '5', 'substance': 'C6H12O6', 'joules_per_mol': '2800'}}]"
+      },
+      {
+        "id": "multiple_45",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'calculate_years_ago'. Expected type boolean, got str. Parameter value: 'True'."
+        ],
+        "output": "[{'geology.get_era': {'era_name': 'Ice age', 'calculate_years_ago': 'True'}}]"
+      },
+      {
+        "id": "multiple_47",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'vector1'. Expected type array, got str. Parameter value: '[3, 2, 1]'."
+        ],
+        "output": "[{'cosine_similarity.calculate': {'vector1': '[3, 2, 1]', 'vector2': '[1, 2, 3]'}}]"
+      },
+      {
+        "id": "multiple_48",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'preferences'. Expected type array, got str. Parameter value: '[\"Pet-friendly\", \"Disabled Access\"]'."
+        ],
+        "output": "[{'library.find_nearby': {'location': 'New York City, NY', 'preferences': '[\"Pet-friendly\", \"Disabled Access\"]'}}]"
+      },
+      {
+        "id": "multiple_51",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'n_rolls' not provided and not marked as optional."
+        ],
+        "output": "[{'dice_roll_probability': {'desired_sum': 7, 'sides_per_die': 6}}]"
+      },
+      {
+        "id": "multiple_53",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'dependent_var': 'house_prices'. Expected one of ['house_price', 'house price']. Case insensitive."
+        ],
+        "output": "[{'linear_regression': {'independent_var': ['interest_rates', 'unemployment_rates'], 'dependent_var': 'house_prices', 'forecast_period': 5}}]"
+      },
+      {
+        "id": "multiple_54",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'years'. Expected type integer, got str. Parameter value: '5'."
+        ],
+        "output": "[{'corporate_finance.dividend_data': {'company': 'Apple Inc', 'years': '5', 'frequency': 'annually'}}]"
+      }
+    ]
+  },
+  "parallel": {
+    "total": 200,
+    "correct": 117,
+    "wrong": 73,
+    "parse_errors": 10,
+    "accuracy": 58.5,
+    "errors": [
+      {
+        "id": "parallel_0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'duration'. Expected type integer, got str. Parameter value: '20'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "spotify.play": {
+                  "artist": "Taylor Swift",
+                  "duration": "20"
+                }
+              },
+              "possible_answer_item": {
+                "spotify.play": {
+                  "artist": [
+                    "Taylor Swift"
+                  ],
+                  "duration": [
+                    20
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'artist': 'Maroon 5'. Expected one of ['Taylor Swift']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "spotify.play": {
+                  "artist": "Maroon 5",
+                  "duration": "15"
+                }
+              },
+              "possible_answer_item": {
+                "spotify.play": {
+                  "artist": [
+                    "Taylor Swift"
+                  ],
+                  "duration": [
+                    20
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'spotify.play': {'artist': 'Taylor Swift', 'duration': '20'}}, {'spotify.play': {'artist': 'Maroon 5', 'duration': '15'}}]"
+      },
+      {
+        "id": "parallel_2",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'calculate_resistance': {'length': 5, 'area': 0.01, 'resistivity': 'copper'}}]"
+      },
+      {
+        "id": "parallel_8",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2, 3] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'year': 2020. Expected one of ['', 2000]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "database_us_census.get_population": {
+                  "area": "New York City, NY",
+                  "type": "city",
+                  "year": 2020
+                }
+              },
+              "possible_answer_item": {
+                "database_us_census.get_population": {
+                  "area": [
+                    "New York City",
+                    "NY",
+                    "New York City, NY",
+                    "NYC"
+                  ],
+                  "type": [
+                    "city"
+                  ],
+                  "year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'area': 'Los Angeles, CA'. Expected one of ['New York City', 'NY', 'New York City, NY', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "database_us_census.get_population": {
+                  "area": "Los Angeles, CA",
+                  "type": "city",
+                  "year": 2020
+                }
+              },
+              "possible_answer_item": {
+                "database_us_census.get_population": {
+                  "area": [
+                    "New York City",
+                    "NY",
+                    "New York City, NY",
+                    "NYC"
+                  ],
+                  "type": [
+                    "city"
+                  ],
+                  "year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Invalid value for parameter 'area': 'Alaska'. Expected one of ['New York City', 'NY', 'New York City, NY', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "database_us_census.get_population": {
+                  "area": "Alaska",
+                  "type": "state",
+                  "year": 2020
+                }
+              },
+              "possible_answer_item": {
+                "database_us_census.get_population": {
+                  "area": [
+                    "New York City",
+                    "NY",
+                    "New York City, NY",
+                    "NYC"
+                  ],
+                  "type": [
+                    "city"
+                  ],
+                  "year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 3": {
+              "sub_error": [
+                "Invalid value for parameter 'area': 'USA'. Expected one of ['New York City', 'NY', 'New York City, NY', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "database_us_census.get_population": {
+                  "area": "USA",
+                  "type": "country",
+                  "year": 2020
+                }
+              },
+              "possible_answer_item": {
+                "database_us_census.get_population": {
+                  "area": [
+                    "New York City",
+                    "NY",
+                    "New York City, NY",
+                    "NYC"
+                  ],
+                  "type": [
+                    "city"
+                  ],
+                  "year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'database_us_census.get_population': {'area': 'New York City, NY', 'type': 'city', 'year': 2020}}, {'database_us_census.get_population': {'area': 'Los Angeles, CA', 'type': 'city', 'year': 2020}}, {"
+      },
+      {
+        "id": "parallel_9",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'find_movie_showing': {'location': 'San Diego, CA', 'movie': '[\"Tenet\", \"No Time To Die\"]', 'time': '[\"5 pm\", \"7:30 pm\"]'}}]"
+      },
+      {
+        "id": "parallel_11",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'size'. Expected type integer, got str. Parameter value: '3000'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "ml.predict_house_price": {
+                  "location": "New York",
+                  "size": "3000"
+                }
+              },
+              "possible_answer_item": {
+                "ml.predict_house_price": {
+                  "location": [
+                    "New York",
+                    "New York, NY",
+                    "NYC"
+                  ],
+                  "size": [
+                    3000
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'Los Angeles'. Expected one of ['New York', 'New York, NY', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "ml.predict_house_price": {
+                  "location": "Los Angeles",
+                  "size": "4000"
+                }
+              },
+              "possible_answer_item": {
+                "ml.predict_house_price": {
+                  "location": [
+                    "New York",
+                    "New York, NY",
+                    "NYC"
+                  ],
+                  "size": [
+                    3000
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'ml.predict_house_price': {'location': 'New York', 'size': '3000'}}, {'ml.predict_house_price': {'location': 'Los Angeles', 'size': '4000'}}]"
+      },
+      {
+        "id": "parallel_17",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'data_points'. Expected type array, got str. Parameter value: \"['price', 'volume']\"."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "get_stock_data": {
+                  "symbol": "AAPL",
+                  "data_points": "['price', 'volume']"
+                }
+              },
+              "possible_answer_item": {
+                "get_stock_data": {
+                  "symbol": [
+                    "AAPL"
+                  ],
+                  "data_points": [
+                    [
+                      "price",
+                      "volume"
+                    ],
+                    [
+                      "volume",
+                      "price"
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'symbol': 'GOOG'. Expected one of ['AAPL']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_stock_data": {
+                  "symbol": "GOOG",
+                  "data_points": "['price', 'volume']"
+                }
+              },
+              "possible_answer_item": {
+                "get_stock_data": {
+                  "symbol": [
+                    "AAPL"
+                  ],
+                  "data_points": [
+                    [
+                      "price",
+                      "volume"
+                    ],
+                    [
+                      "volume",
+                      "price"
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Invalid value for parameter 'symbol': 'MSFT'. Expected one of ['AAPL']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_stock_data": {
+                  "symbol": "MSFT",
+                  "data_points": "['price', 'volume']"
+                }
+              },
+              "possible_answer_item": {
+                "get_stock_data": {
+                  "symbol": [
+                    "AAPL"
+                  ],
+                  "data_points": [
+                    [
+                      "price",
+                      "volume"
+                    ],
+                    [
+                      "volume",
+                      "price"
+                    ]
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_stock_data': {'symbol': 'AAPL', 'data_points': \"['price', 'volume']\"}}, {'get_stock_data': {'symbol': 'GOOG', 'data_points': \"['price', 'volume']\"}}, {'get_stock_data': {'symbol': 'MSFT', 'data"
+      },
+      {
+        "id": "parallel_21",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'year'. Expected type integer, got str. Parameter value: '2019'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "law_crimes.search": {
+                  "crime": "money laundering",
+                  "location": "San Francisco",
+                  "year": "2019"
+                }
+              },
+              "possible_answer_item": {
+                "law_crimes.search": {
+                  "crime": [
+                    "money laundering"
+                  ],
+                  "location": [
+                    "San Francisco",
+                    "SF"
+                  ],
+                  "year": [
+                    2019
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'Texas'. Expected one of ['San Francisco', 'SF']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "law_crimes.search": {
+                  "crime": "money laundering",
+                  "location": "Texas",
+                  "year": "2018"
+                }
+              },
+              "possible_answer_item": {
+                "law_crimes.search": {
+                  "crime": [
+                    "money laundering"
+                  ],
+                  "location": [
+                    "San Francisco",
+                    "SF"
+                  ],
+                  "year": [
+                    2019
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'law_crimes.search': {'crime': 'money laundering', 'location': 'San Francisco', 'year': '2019'}}, {'law_crimes.search': {'crime': 'money laundering', 'location': 'Texas', 'year': '2018'}}]"
+      },
+      {
+        "id": "parallel_22",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'court_info.get_case_status': {'case_number': 'XY1234', 'court': 'Los Angeles County Court', 'details': 'status'}}, {'court_info.get_case_status': {'case_number': 'GH5678', 'court': 'Orange County C"
+      },
+      {
+        "id": "parallel_26",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'court_case.find': {'location': 'New York District', 'case_number': '[\"67813\", \"71249\"]', 'case_type': \"['Civil', 'Criminal']\"}}]"
+      },
+      {
+        "id": "parallel_27",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'proximity'. Expected type integer, got str. Parameter value: '10'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "nature_reserve.find_nearby": {
+                  "location": "Berkeley",
+                  "proximity": "10",
+                  "amenities": "[\"Picnic Tables\", \"Public Restrooms\"]"
+                }
+              },
+              "possible_answer_item": {
+                "nature_reserve.find_nearby": {
+                  "location": [
+                    "Berkeley",
+                    "Berkeley,California",
+                    "CA"
+                  ],
+                  "amenities": [
+                    [
+                      "Picnic Tables",
+                      "Public Restrooms"
+                    ],
+                    [
+                      "Public Restrooms",
+                      "Picnic Tables"
+                    ]
+                  ],
+                  "proximity": [
+                    10
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'Tokyo'. Expected one of ['Berkeley', 'Berkeley,California', 'CA']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "nature_reserve.find_nearby": {
+                  "location": "Tokyo",
+                  "proximity": "5",
+                  "amenities": "[\"Playgrounds\", \"Biking Trails\"]"
+                }
+              },
+              "possible_answer_item": {
+                "nature_reserve.find_nearby": {
+                  "location": [
+                    "Berkeley",
+                    "Berkeley,California",
+                    "CA"
+                  ],
+                  "amenities": [
+                    [
+                      "Picnic Tables",
+                      "Public Restrooms"
+                    ],
+                    [
+                      "Public Restrooms",
+                      "Picnic Tables"
+                    ]
+                  ],
+                  "proximity": [
+                    10
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'nature_reserve.find_nearby': {'location': 'Berkeley', 'proximity': '10', 'amenities': '[\"Picnic Tables\", \"Public Restrooms\"]'}}, {'nature_reserve.find_nearby': {'location': 'Tokyo', 'proximity': '5"
+      },
+      {
+        "id": "parallel_28",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'hours'. Expected type integer, got str. Parameter value: '3'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "get_current_and_future_temperature": {
+                  "location": "Seattle",
+                  "hours": "3"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_and_future_temperature": {
+                  "location": [
+                    "Seattle",
+                    "Seattle, Washington",
+                    "Seattle, WA"
+                  ],
+                  "hours": [
+                    3
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'Los Angeles'. Expected one of ['Seattle', 'Seattle, Washington', 'Seattle, WA']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_current_and_future_temperature": {
+                  "location": "Los Angeles",
+                  "hours": "3"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_and_future_temperature": {
+                  "location": [
+                    "Seattle",
+                    "Seattle, Washington",
+                    "Seattle, WA"
+                  ],
+                  "hours": [
+                    3
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_current_and_future_temperature': {'location': 'Seattle', 'hours': '3'}}, {'get_current_and_future_temperature': {'location': 'Los Angeles', 'hours': '3'}}]"
+      },
+      {
+        "id": "parallel_29",
+        "type": "parse_error",
+        "output": "{ \"name\": \"waste_calculation.calculate\", \"arguments\": { \"population\": { \"adults\": 2, \"children\": 2, \"singles\": 0 }, \"location\": \"Los Angeles\" } } { \"name\": \"waste_calculation.calculate\", \"arguments\": "
+      },
+      {
+        "id": "parallel_32",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'end_year': 1860. Expected one of ['', 2000]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "us_history.events_by_presidency": {
+                  "president_name": "Abraham Lincoln",
+                  "start_year": 0,
+                  "end_year": 1860
+                }
+              },
+              "possible_answer_item": {
+                "us_history.events_by_presidency": {
+                  "president_name": [
+                    "Abraham Lincoln"
+                  ],
+                  "start_year": [
+                    "",
+                    0
+                  ],
+                  "end_year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'president_name': 'George Washington'. Expected one of ['Abraham Lincoln']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "us_history.events_by_presidency": {
+                  "president_name": "George Washington",
+                  "start_year": 0,
+                  "end_year": 1799
+                }
+              },
+              "possible_answer_item": {
+                "us_history.events_by_presidency": {
+                  "president_name": [
+                    "Abraham Lincoln"
+                  ],
+                  "start_year": [
+                    "",
+                    0
+                  ],
+                  "end_year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'us_history.events_by_presidency': {'president_name': 'Abraham Lincoln', 'start_year': 0, 'end_year': 1860}}, {'us_history.events_by_presidency': {'president_name': 'George Washington', 'start_year'"
+      },
+      {
+        "id": "parallel_34",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'religion_history.track': {'region': 'Egypt and Turkey', 'religion': 'Christianity', 'start_year': 100, 'end_year': 1500}}]"
+      },
+      {
+        "id": "parallel_37",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'conversion_type'. Expected type array, got str. Parameter value: '[\"RGB\", \"HEX\"]'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "color_converter.get_color_info": {
+                  "color_name": "navy",
+                  "conversion_type": "[\"RGB\", \"HEX\"]"
+                }
+              },
+              "possible_answer_item": {
+                "color_converter.get_color_info": {
+                  "color_name": [
+                    "navy"
+                  ],
+                  "conversion_type": [
+                    [
+                      "RGB",
+                      "HEX"
+                    ],
+                    [
+                      "HEX",
+                      "RGB"
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'color_name': 'purple'. Expected one of ['navy']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "color_converter.get_color_info": {
+                  "color_name": "purple",
+                  "conversion_type": "[\"RGB\", \"HEX\"]"
+                }
+              },
+              "possible_answer_item": {
+                "color_converter.get_color_info": {
+                  "color_name": [
+                    "navy"
+                  ],
+                  "conversion_type": [
+                    [
+                      "RGB",
+                      "HEX"
+                    ],
+                    [
+                      "HEX",
+                      "RGB"
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Invalid value for parameter 'color_name': 'maroon'. Expected one of ['navy']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "color_converter.get_color_info": {
+                  "color_name": "maroon",
+                  "conversion_type": "[\"RGB\", \"HEX\"]"
+                }
+              },
+              "possible_answer_item": {
+                "color_converter.get_color_info": {
+                  "color_name": [
+                    "navy"
+                  ],
+                  "conversion_type": [
+                    [
+                      "RGB",
+                      "HEX"
+                    ],
+                    [
+                      "HEX",
+                      "RGB"
+                    ]
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'color_converter.get_color_info': {'color_name': 'navy', 'conversion_type': '[\"RGB\", \"HEX\"]'}}, {'color_converter.get_color_info': {'color_name': 'purple', 'conversion_type': '[\"RGB\", \"HEX\"]'}}, {'c"
+      },
+      {
+        "id": "parallel_38",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'shortest_route'. Expected type boolean, got str. Parameter value: 'false'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "calc_distance": {
+                  "start_loc": "New York",
+                  "end_loc": "Washington DC",
+                  "shortest_route": "false"
+                }
+              },
+              "possible_answer_item": {
+                "calc_distance": {
+                  "start_loc": [
+                    "New York",
+                    "New York, NY",
+                    "New York City",
+                    "NYC"
+                  ],
+                  "end_loc": [
+                    "Washington DC",
+                    "Washington D.C."
+                  ],
+                  "shortest_route": [
+                    true
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'start_loc': 'Los Angeles'. Expected one of ['New York', 'New York, NY', 'New York City', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "calc_distance": {
+                  "start_loc": "Los Angeles",
+                  "end_loc": "San Francisco",
+                  "shortest_route": "true"
+                }
+              },
+              "possible_answer_item": {
+                "calc_distance": {
+                  "start_loc": [
+                    "New York",
+                    "New York, NY",
+                    "New York City",
+                    "NYC"
+                  ],
+                  "end_loc": [
+                    "Washington DC",
+                    "Washington D.C."
+                  ],
+                  "shortest_route": [
+                    true
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'calc_distance': {'start_loc': 'New York', 'end_loc': 'Washington DC', 'shortest_route': 'false'}}, {'calc_distance': {'start_loc': 'Los Angeles', 'end_loc': 'San Francisco', 'shortest_route': 'true"
+      },
+      {
+        "id": "parallel_39",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'details'. Expected type array, got str. Parameter value: '[\"Opening hours\", \"Adult tickets\", \"Child tickets\"]'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "museum_info.get_info": {
+                  "location": "Washington D.C.",
+                  "details": "[\"Opening hours\", \"Adult tickets\", \"Child tickets\"]"
+                }
+              },
+              "possible_answer_item": {
+                "museum_info.get_info": {
+                  "location": [
+                    "Washington D.C.",
+                    "Washington DC"
+                  ],
+                  "details": [
+                    [
+                      "Opening hours",
+                      "Adult tickets",
+                      "Child tickets"
+                    ],
+                    [
+                      "Opening hours",
+                      "Child tickets",
+                      "Adult tickets"
+                    ],
+                    [
+                      "Child tickets",
+                      "Opening hours",
+                      "Adult tickets"
+                    ],
+                    [
+                      "Child tickets",
+                      "Adult tickets",
+                      "Opening hours"
+                    ],
+                    [
+                      "Adult tickets",
+                      "Opening hours",
+                      "Child tickets"
+                    ],
+                    [
+                      "Adult tickets",
+                      "Child tickets",
+                      "Opening hours"
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'Paris'. Expected one of ['Washington D.C.', 'Washington DC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "museum_info.get_info": {
+                  "location": "Paris",
+                  "details": "[\"Opening hours\", \"Adult tickets\", \"Child tickets\"]"
+                }
+              },
+              "possible_answer_item": {
+                "museum_info.get_info": {
+                  "location": [
+                    "Washington D.C.",
+                    "Washington DC"
+                  ],
+                  "details": [
+                    [
+                      "Opening hours",
+                      "Adult tickets",
+                      "Child tickets"
+                    ],
+                    [
+                      "Opening hours",
+                      "Child tickets",
+                      "Adult tickets"
+                    ],
+                    [
+                      "Child tickets",
+                      "Opening hours",
+                      "Adult tickets"
+                    ],
+                    [
+                      "Child tickets",
+                      "Adult tickets",
+                      "Opening hours"
+                    ],
+                    [
+                      "Adult tickets",
+                      "Opening hours",
+                      "Child tickets"
+                    ],
+                    [
+                      "Adult tickets",
+                      "Child tickets",
+                      "Opening hours"
+                    ]
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'museum_info.get_info': {'location': 'Washington D.C.', 'details': '[\"Opening hours\", \"Adult tickets\", \"Child tickets\"]'}}, {'museum_info.get_info': {'location': 'Paris', 'details': '[\"Opening hours"
+      },
+      {
+        "id": "parallel_40",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'visitor_type'. Expected type array, got str. Parameter value: '[\"adult\"]'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "museum.exhibition_detail": {
+                  "exhibition_name": "Wonder of Nature",
+                  "museum_name": "Louvre",
+                  "visitor_type": "[\"adult\"]"
+                }
+              },
+              "possible_answer_item": {
+                "museum.exhibition_detail": {
+                  "exhibition_name": [
+                    "Wonder of Nature"
+                  ],
+                  "museum_name": [
+                    "Louvre",
+                    "Louvre Museum"
+                  ],
+                  "visitor_type": [
+                    [
+                      "child",
+                      "adult"
+                    ],
+                    [
+                      "adult",
+                      "child"
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'exhibition_name': 'Age of Reptiles'. Expected one of ['Wonder of Nature']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "museum.exhibition_detail": {
+                  "exhibition_name": "Age of Reptiles",
+                  "museum_name": "British Museum",
+                  "visitor_type": "[\"child\", \"adult\"]"
+                }
+              },
+              "possible_answer_item": {
+                "museum.exhibition_detail": {
+                  "exhibition_name": [
+                    "Wonder of Nature"
+                  ],
+                  "museum_name": [
+                    "Louvre",
+                    "Louvre Museum"
+                  ],
+                  "visitor_type": [
+                    [
+                      "child",
+                      "adult"
+                    ],
+                    [
+                      "adult",
+                      "child"
+                    ]
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'museum.exhibition_detail': {'exhibition_name': 'Wonder of Nature', 'museum_name': 'Louvre', 'visitor_type': '[\"adult\"]'}}, {'museum.exhibition_detail': {'exhibition_name': 'Age of Reptiles', 'museu"
+      },
+      {
+        "id": "parallel_43",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'concert_finder': {'location': 'San Francisco, California', 'music_genre': 'rock', 'time_period': '30'}}, {'concert_finder': {'location': 'New York, New York', 'music_genre': 'jazz', 'time_period': "
+      },
+      {
+        "id": "parallel_44",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'concert.find_nearby': {'location': 'Berlin', 'date': 'next Friday', 'genre': 'classical', 'amenities': \"['Parking']\"}}]"
+      }
+    ]
+  },
+  "parallel_multiple": {
+    "total": 200,
+    "correct": 99,
+    "wrong": 86,
+    "parse_errors": 15,
+    "accuracy": 49.5,
+    "errors": [
+      {
+        "id": "parallel_multiple_0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'multiples'. Expected type array, got str. Parameter value: '[3, 5]'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "math_toolkit.sum_of_multiples": {
+                  "lower_limit": 1,
+                  "upper_limit": 1000,
+                  "multiples": "[3, 5]"
+                }
+              },
+              "possible_answer_item": {
+                "math_toolkit.sum_of_multiples": {
+                  "lower_limit": [
+                    1
+                  ],
+                  "upper_limit": [
+                    1000
+                  ],
+                  "multiples": [
+                    [
+                      3,
+                      5
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'math_toolkit.sum_of_multiples' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "math_toolkit.product_of_primes": {
+                  "count": "5"
+                }
+              },
+              "possible_answer_item": {
+                "math_toolkit.sum_of_multiples": {
+                  "lower_limit": [
+                    1
+                  ],
+                  "upper_limit": [
+                    1000
+                  ],
+                  "multiples": [
+                    [
+                      3,
+                      5
+                    ]
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'math_toolkit.sum_of_multiples': {'lower_limit': 1, 'upper_limit': 1000, 'multiples': '[3, 5]'}}, {'math_toolkit.product_of_primes': {'count': '5'}}]"
+      },
+      {
+        "id": "parallel_multiple_3",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'get_rectangle_property': {'perimeter': 14, 'area': 15, 'property': 'length', 'tolerance': 0}}]"
+      },
+      {
+        "id": "parallel_multiple_7",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'velocity'. Expected type integer, got str. Parameter value: '50'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "kinematics.calculate_time": {
+                  "velocity": "50",
+                  "distance": "600"
+                }
+              },
+              "possible_answer_item": {
+                "kinematics.calculate_time": {
+                  "velocity": [
+                    50
+                  ],
+                  "distance": [
+                    600
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Incorrect type for parameter 'velocity'. Expected type integer, got str. Parameter value: '400'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "kinematics.calculate_time": {
+                  "velocity": "400",
+                  "distance": "1000"
+                }
+              },
+              "possible_answer_item": {
+                "kinematics.calculate_time": {
+                  "velocity": [
+                    50
+                  ],
+                  "distance": [
+                    600
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'kinematics.calculate_time': {'velocity': '50', 'distance': '600'}}, {'kinematics.calculate_time': {'velocity': '400', 'distance': '1000'}}]"
+      },
+      {
+        "id": "parallel_multiple_9",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Incorrect type for parameter 'nights'. Expected type integer, got str. Parameter value: '4'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "hotel_book": {
+                  "location": "Boston",
+                  "nights": "4"
+                }
+              },
+              "possible_answer_item": {
+                "hotel_book": {
+                  "location": [
+                    "Boston",
+                    "Boston, Massachusetts",
+                    "Boston, MA",
+                    "Boston,MA"
+                  ],
+                  "nights": [
+                    4
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'flight_book': {'_from': 'Seattle', 'to': 'Boston', 'airlines': 'American Airlines'}}, {'hotel_book': {'location': 'Boston', 'nights': '4'}}]"
+      },
+      {
+        "id": "parallel_multiple_14",
+        "type": "parse_error",
+        "output": "Here are the results of the requested population sizes and projections:\n\n**Tiger population sizes in Bangladesh and India for the last 5 years:**\n\n```json\n{\n  \"country\": \"Bangladesh\",\n  \"species\": \"ti"
+      },
+      {
+        "id": "parallel_multiple_15",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'New York'. Expected one of ['New York, NY']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "restaurant.search": {
+                  "location": "New York",
+                  "cuisine": "Chinese",
+                  "rating": "4"
+                }
+              },
+              "possible_answer_item": {
+                "restaurant.search": {
+                  "location": [
+                    "New York, NY"
+                  ],
+                  "cuisine": [
+                    "Chinese"
+                  ],
+                  "rating": [
+                    1.0,
+                    ""
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'Los Angeles'. Expected one of ['New York, NY']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "restaurant.search": {
+                  "location": "Los Angeles",
+                  "cuisine": "Italian",
+                  "rating": "4"
+                }
+              },
+              "possible_answer_item": {
+                "restaurant.search": {
+                  "location": [
+                    "New York, NY"
+                  ],
+                  "cuisine": [
+                    "Chinese"
+                  ],
+                  "rating": [
+                    1.0,
+                    ""
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'restaurant.search' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "flight.search": {
+                  "_from": "New York",
+                  "to": "Los Angeles",
+                  "type": "round-trip"
+                }
+              },
+              "possible_answer_item": {
+                "restaurant.search": {
+                  "location": [
+                    "New York, NY"
+                  ],
+                  "cuisine": [
+                    "Chinese"
+                  ],
+                  "rating": [
+                    1.0,
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'restaurant.search': {'location': 'New York', 'cuisine': 'Chinese', 'rating': '4'}}, {'restaurant.search': {'location': 'Los Angeles', 'cuisine': 'Italian', 'rating': '4'}}, {'flight.search': {'_fro"
+      },
+      {
+        "id": "parallel_multiple_17",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'calorie'. Expected type float, got str. Parameter value: '500'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "steps_calorie_calculation": {
+                  "calorie": "500"
+                }
+              },
+              "possible_answer_item": {
+                "steps_calorie_calculation": {
+                  "calorie": [
+                    500.0
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'steps_calorie_calculation' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "hydration_calculator": {
+                  "exercise_time": "2"
+                }
+              },
+              "possible_answer_item": {
+                "steps_calorie_calculation": {
+                  "calorie": [
+                    500.0
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'steps_calorie_calculation': {'calorie': '500'}}, {'hydration_calculator': {'exercise_time': '2'}}]"
+      },
+      {
+        "id": "parallel_multiple_19",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'lower_limit'. Expected type float, got str. Parameter value: '-2'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "math.gaussian_integral": {
+                  "function": "exp(-x^2)",
+                  "lower_limit": "-2",
+                  "upper_limit": "2"
+                }
+              },
+              "possible_answer_item": {
+                "math.gaussian_integral": {
+                  "function": [
+                    "exp(-x**2)",
+                    "lambda x: exp(-x**2)"
+                  ],
+                  "lower_limit": [
+                    -2.0
+                  ],
+                  "upper_limit": [
+                    2.0
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'math.gaussian_integral' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "math.definite_integral": {
+                  "function": "sin(x)",
+                  "lower_limit": "0",
+                  "upper_limit": "3.1416"
+                }
+              },
+              "possible_answer_item": {
+                "math.gaussian_integral": {
+                  "function": [
+                    "exp(-x**2)",
+                    "lambda x: exp(-x**2)"
+                  ],
+                  "lower_limit": [
+                    -2.0
+                  ],
+                  "upper_limit": [
+                    2.0
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'math.gaussian_integral': {'function': 'exp(-x^2)', 'lower_limit': '-2', 'upper_limit': '2'}}, {'math.definite_integral': {'function': 'sin(x)', 'lower_limit': '0', 'upper_limit': '3.1416'}}]"
+      },
+      {
+        "id": "parallel_multiple_20",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'data'. Expected type array, got str. Parameter value: '[3, 4, 5, 2, 8, 5]'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "statistics.median": {
+                  "data": "[3, 4, 5, 2, 8, 5]"
+                }
+              },
+              "possible_answer_item": {
+                "statistics.median": {
+                  "data": [
+                    [
+                      3,
+                      4,
+                      5,
+                      2,
+                      8,
+                      5
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'statistics.median' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "statistics.variance": {
+                  "data": "[3, 4, 5, 2, 8, 5]",
+                  "population": "false"
+                }
+              },
+              "possible_answer_item": {
+                "statistics.median": {
+                  "data": [
+                    [
+                      3,
+                      4,
+                      5,
+                      2,
+                      8,
+                      5
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'statistics.median' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "statistics.mode": {
+                  "data": "[3, 4, 5, 2, 8, 5]"
+                }
+              },
+              "possible_answer_item": {
+                "statistics.median": {
+                  "data": [
+                    [
+                      3,
+                      4,
+                      5,
+                      2,
+                      8,
+                      5
+                    ]
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'statistics.median': {'data': '[3, 4, 5, 2, 8, 5]'}}, {'statistics.variance': {'data': '[3, 4, 5, 2, 8, 5]', 'population': 'false'}}, {'statistics.mode': {'data': '[3, 4, 5, 2, 8, 5]'}}]"
+      },
+      {
+        "id": "parallel_multiple_21",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'linear_regression_fit': {'x': 'data', 'y': 'data', 'return_residuals': 'true'}}]"
+      },
+      {
+        "id": "parallel_multiple_22",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Function name 'financial_ratios.interest_coverage' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "sales_growth.calculate": {
+                  "company": "XYZ",
+                  "years": "3"
+                }
+              },
+              "possible_answer_item": {
+                "financial_ratios.interest_coverage": {
+                  "company_name": [
+                    "XYZ"
+                  ],
+                  "years": [
+                    3
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Incorrect type for parameter 'years'. Expected type integer, got str. Parameter value: '3'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "financial_ratios.interest_coverage": {
+                  "company_name": "XYZ",
+                  "years": "3"
+                }
+              },
+              "possible_answer_item": {
+                "financial_ratios.interest_coverage": {
+                  "company_name": [
+                    "XYZ"
+                  ],
+                  "years": [
+                    3
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'sales_growth.calculate': {'company': 'XYZ', 'years': '3'}}, {'financial_ratios.interest_coverage': {'company_name': 'XYZ', 'years': '3'}}]"
+      },
+      {
+        "id": "parallel_multiple_26",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'bank.get_transaction_history': {'account': '00125648', 'days': '7'}}]"
+      },
+      {
+        "id": "parallel_multiple_27",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'from_account': 'checking_account'. Expected one of ['checking']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "bank_account.transfer": {
+                  "from_account": "checking_account",
+                  "to_account": "saving_account",
+                  "amount": 5000
+                }
+              },
+              "possible_answer_item": {
+                "bank_account.transfer": {
+                  "from_account": [
+                    "checking"
+                  ],
+                  "to_account": [
+                    "saving"
+                  ],
+                  "amount": [
+                    5000.0
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'bank_account.transfer' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "bank_account.calculate_interest": {
+                  "principal": 5000,
+                  "rate": 0.03,
+                  "time": 5
+                }
+              },
+              "possible_answer_item": {
+                "bank_account.transfer": {
+                  "from_account": [
+                    "checking"
+                  ],
+                  "to_account": [
+                    "saving"
+                  ],
+                  "amount": [
+                    5000.0
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'bank_account.transfer': {'from_account': 'checking_account', 'to_account': 'saving_account', 'amount': 5000}}, {'bank_account.calculate_interest': {'principal': 5000, 'rate': 0.03, 'time': 5}}]"
+      },
+      {
+        "id": "parallel_multiple_29",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'court_records.search_cases': {'location': 'New York', 'query': 'Theft', 'year': 2021, 'limit': 5}}]"
+      },
+      {
+        "id": "parallel_multiple_31",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'lawsuit.judge': {'company_name': 'Pacific Gas and Electric', 'lawsuit_id': 123}}]"
+      },
+      {
+        "id": "parallel_multiple_32",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'days'. Expected type integer, got str. Parameter value: '10'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "weather_forecast_temperature": {
+                  "location": "Boston, USA",
+                  "days": "10"
+                }
+              },
+              "possible_answer_item": {
+                "weather_forecast_temperature": {
+                  "location": [
+                    "Boston, USA"
+                  ],
+                  "days": [
+                    10
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'weather_forecast_temperature' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "weather_forecast_humidity": {
+                  "location": "Boston, USA",
+                  "days": "10"
+                }
+              },
+              "possible_answer_item": {
+                "weather_forecast_temperature": {
+                  "location": [
+                    "Boston, USA"
+                  ],
+                  "days": [
+                    10
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'weather_forecast_temperature' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "weather_forecast_precipitation": {
+                  "location": "Rome, Italy",
+                  "days": "10"
+                }
+              },
+              "possible_answer_item": {
+                "weather_forecast_temperature": {
+                  "location": [
+                    "Boston, USA"
+                  ],
+                  "days": [
+                    10
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'weather_forecast_temperature': {'location': 'Boston, USA', 'days': '10'}}, {'weather_forecast_humidity': {'location': 'Boston, USA', 'days': '10'}}, {'weather_forecast_precipitation': {'location': "
+      },
+      {
+        "id": "parallel_multiple_33",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'state': ''. Expected one of ['California', 'CA']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "supermarket.find_in_city": {
+                  "city": "Los Angeles",
+                  "state": "",
+                  "openNow": true
+                }
+              },
+              "possible_answer_item": {
+                "supermarket.find_in_city": {
+                  "city": [
+                    "Los Angeles",
+                    "LA"
+                  ],
+                  "state": [
+                    "California",
+                    "CA"
+                  ],
+                  "openNow": [
+                    "",
+                    true
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'supermarket.find_in_city' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "sightseeing.popular_in_city": {
+                  "city": "Miami",
+                  "state": "",
+                  "kidsFriendly": true
+                }
+              },
+              "possible_answer_item": {
+                "supermarket.find_in_city": {
+                  "city": [
+                    "Los Angeles",
+                    "LA"
+                  ],
+                  "state": [
+                    "California",
+                    "CA"
+                  ],
+                  "openNow": [
+                    "",
+                    true
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'supermarket.find_in_city': {'city': 'Los Angeles', 'state': '', 'openNow': True}}, {'sightseeing.popular_in_city': {'city': 'Miami', 'state': '', 'kidsFriendly': True}}]"
+      },
+      {
+        "id": "parallel_multiple_37",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Incorrect type for parameter 'number'. Expected type integer, got str. Parameter value: '5'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "history.get_important_figures": {
+                  "event": "World War 2",
+                  "number": "5"
+                }
+              },
+              "possible_answer_item": {
+                "history.get_important_figures": {
+                  "event": [
+                    "World War 2",
+                    "WW2",
+                    "World War 2 in Europe"
+                  ],
+                  "number": [
+                    1,
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'history.get_timeline': {'event': 'World War 2', 'region': 'Europe'}}, {'history.get_important_figures': {'event': 'World War 2', 'number': '5'}}]"
+      },
+      {
+        "id": "parallel_multiple_38",
+        "type": "parse_error",
+        "output": "{ \"us_history.life_expectancy\": {\"year\": 1900}, \"us_history.gdp\": {\"year\": 1900}, \"us_history.life_expectancy\": {\"year\": 1950}, \"us_history.gdp\": {\"year\": 1950} }"
+      },
+      {
+        "id": "parallel_multiple_39",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Incorrect type for parameter 'discovery_order'. Expected type integer, got str. Parameter value: '1'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "scientist_info.get_famous_discovery": {
+                  "name": "Nikola Tesla",
+                  "discovery_order": "1"
+                }
+              },
+              "possible_answer_item": {
+                "scientist_info.get_famous_discovery": {
+                  "name": [
+                    "Nikola Tesla"
+                  ],
+                  "discovery_order": [
+                    1,
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'scientist_info.get_birthdate': {'name': 'Nikola Tesla'}}, {'scientist_info.get_famous_discovery': {'name': 'Nikola Tesla', 'discovery_order': '1'}}]"
+      }
+    ]
+  },
+  "irrelevance": {
+    "total": 240,
+    "correct": 153,
+    "wrong": 87,
+    "parse_errors": 0,
+    "accuracy": 63.7,
+    "errors": []
+  }
+}

@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "multiple_0",
+    "response": "{ \"name\": \"triangle_properties.get\", \"arguments\": { \"side1\": 5, \"side2\": 4, \"side3\": 3 } }",
+    "latency_ms": 419.5,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_1",
+    "response": "{ \"name\": \"math.triangle_area_heron\", \"arguments\": { \"side1\": 3, \"side2\": 4, \"side3\": 5 } }",
+    "latency_ms": 449.6,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_2",
+    "response": "{ \"name\": \"country_info.capital\", \"arguments\": {\"country\": \"Brazil\" } }",
+    "latency_ms": 258.5,
+    "num_tokens": 22
+  },
+  {
+    "id": "multiple_3",
+    "response": "{ \"name\": \"EuclideanDistance.calculate\", \"arguments\": { \"pointA\": \"[3, 4]\", \"pointB\": \"[1, 2]\" } }",
+    "latency_ms": 423.7,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_4",
+    "response": "{ \"name\": \"kinematics.calculate_displacement\", \"arguments\": { \"initial_speed\": 20, \"acceleration\": 10, \"time\": 5 } }",
+    "latency_ms": 425.5,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_5",
+    "response": "{ \"name\": \"weather.get_by_coordinates_date\", \"arguments\": { \"coordinates\": \"[46.603354, 1.8883340]\", \"date\": \"2019-12-13\" } }",
+    "latency_ms": 514.1,
+    "num_tokens": 45
+  },
+  {
+    "id": "multiple_6",
+    "response": "{ \"name\": \"capacitance_calculator.calculate\", \"arguments\": { \"A\": 10, \"d\": 0.01, \"K\": 1.0 } }",
+    "latency_ms": 467.7,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_7",
+    "response": "{ \"name\": \"wildlife_population.assess_growth\", \"arguments\": { \"species\": \"deer\", \"location\": \"Washington state\", \"duration\": 10 } } { \"name\": \"ecological_impact.analyze\", \"arguments\": { \"species\": \"deer\", \"ecosystem\": \"woodland\", \"location\": \"Washington state\", \"timeframe\": 10 } }",
+    "latency_ms": 924.1,
+    "num_tokens": 84
+  },
+  {
+    "id": "multiple_8",
+    "response": "{ \"name\": \"realestate.find_properties\", \"arguments\": { \"location\": \"San Diego, CA\", \"propertyType\": \"villa\", \"bedrooms\": \"3\", \"budget\": {\"min\": 300000, \"max\": 400000} } }",
+    "latency_ms": 651.1,
+    "num_tokens": 58
+  },
+  {
+    "id": "multiple_9",
+    "response": "{ \"name\": \"calculate_average\", \"arguments\": { \"gradeDict\": { \"math\": 90, \"science\": 75, \"history\": 82, \"music\": 89 } } }",
+    "latency_ms": 489.4,
+    "num_tokens": 44
+  },
+  {
+    "id": "multiple_10",
+    "response": "{ \"name\": \"database.modify_columns\", \"arguments\": {\"db_name\": \"employees\", \"table\": \"personal_data\", \"operation\": \"delete\", \"columns\": \"[\\\"email\\\", \\\"social_security_number\\\"]\"}}",
+    "latency_ms": 519.4,
+    "num_tokens": 46
+  },
+  {
+    "id": "multiple_11",
+    "response": "{ \"name\": \"math_roots.quadratic\", \"arguments\": {\"a\": 5, \"b\": 20, \"c\": -25}}",
+    "latency_ms": 389.7,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_12",
+    "response": "{\"name\": \"corporate_finance.calculate_YOY_growth_rate\", \"arguments\": {\"company_name\": \"Tech Inc\", \"year1\": 2019, \"year1_revenue\": 1000000, \"year2\": 2020, \"year2_revenue\": 1200000}}",
+    "latency_ms": 734.3,
+    "num_tokens": 65
+  },
+  {
+    "id": "multiple_13",
+    "response": "{ \"name\": \"corporate_finance.revenue_forecast\", \"arguments\": { \"company\": \"XYZ\", \"product\": \"A\", \"sales_units_increase_percentage\": \"10\" } }",
+    "latency_ms": 468.6,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_14",
+    "response": "{ \"name\": \"finance.property_depreciation\", \"arguments\": { \"initial_cost\": 200000, \"depreciation_rate\": 3, \"years\": 5 } }",
+    "latency_ms": 468.6,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_15",
+    "response": "{ \"name\": \"solarFarm.potential\", \"arguments\": { \"panelArea\": 80000, \"month\": \"December\", \"coordinates\": \"[43.653225, -79.383186]\" } }",
+    "latency_ms": 545.3,
+    "num_tokens": 48
+  },
+  {
+    "id": "multiple_16",
+    "response": "{ \"name\": \"population_genetics.calculate_ne\", \"arguments\": { \"species\": \"tiger\", \"generations\": 100, \"probability\": 0.95 } }",
+    "latency_ms": 451.2,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_17",
+    "response": "{\"name\": \"currency_conversion.get_rate\", \"arguments\": {\"from_currency\": \"EUR\", \"to_currency\": \"USD\", \"date\": \"2022-01-01\"}}",
+    "latency_ms": 436.9,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_18",
+    "response": "{ \"name\": \"european_history.battle_details\", \"arguments\": {\"battle\": \"Battle of Stalingrad\"}}",
+    "latency_ms": 295.5,
+    "num_tokens": 26
+  },
+  {
+    "id": "multiple_19",
+    "response": "{ \"name\": \"religion_history.get_schisms\", \"arguments\": {\"religion\": \"Christianity\", \"count\": \"3\" } }",
+    "latency_ms": 380.8,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_20",
+    "response": "{ \"name\": \"sculpture_price.calculate\", \"arguments\": { \"material\": \"marble\", \"size\": 3 } }",
+    "latency_ms": 347.6,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_21",
+    "response": "To generate a sound of 440Hz frequency for 5 seconds, you can use the `generate_sound_wave` function. Here's how you can call it:\n\n```\n{\"name\": \"generate_sound_wave\", \"arguments\": {\"frequency\": 440, \"duration\": 5, \"wave_type\": \"sine\"}}\n```\n\nThis will generate a 440Hz sine wave for 5 seconds and save it as a WAV file.",
+    "latency_ms": 997.6,
+    "num_tokens": 90
+  },
+  {
+    "id": "multiple_22",
+    "response": "{sports_data.basketball.most_points_single_game, {\"league\": \"NBA\"}}",
+    "latency_ms": 242.0,
+    "num_tokens": 20
+  },
+  {
+    "id": "multiple_23",
+    "response": "{ \"name\": \"basketball.player_stats.get\", \"arguments\": { \"player_name\": \"LeBron James\", \"stats_fields\": [\"points\", \"assists\", \"minutes\"] } }",
+    "latency_ms": 471.4,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_24",
+    "response": "{ \"name\": \"route_planner.calculate_route\", \"arguments\": { \"start\": \"London\", \"destination\": \"Edinburgh\", \"method\": \"fastest\" } }",
+    "latency_ms": 431.9,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_25",
+    "response": "{ \"name\": \"video_games.store_price\", \"arguments\": { \"game_title\": \"Assassins Creed Valhalla\", \"platform\": \"PlayStation\", \"region\": \"United States\" } }",
+    "latency_ms": 503.2,
+    "num_tokens": 44
+  },
+  {
+    "id": "multiple_26",
+    "response": "{ \"name\": \"game_rewards.get\", \"arguments\": { \"game\": \"Fortnite\", \"platform\": \"Playstation\", \"mission\": \"\", \"trophy\": \"\" } }",
+    "latency_ms": 449.7,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_27",
+    "response": "{ \"name\": \"maps.shortest_path\", \"arguments\": { \"start_location\": \"Paris, France\", \"end_location\": \"Rome, Italy\", \"mode\": \"transit\" } }",
+    "latency_ms": 478.6,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_28",
+    "response": "{ \"name\": \"solve.quadratic_equation\", \"arguments\": { \"a\": 2, \"b\": 3, \"c\": -4 } }",
+    "latency_ms": 399.4,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_29",
+    "response": "{ \"name\": \"functions.intersect\", \"arguments\": { \"function1\": \"3x+2\", \"function2\": \"2x+3\" } }",
+    "latency_ms": 400.2,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_30",
+    "response": "{ \"name\": \"rectangle.area\", \"arguments\": { \"length\": 12, \"width\": 5 } }",
+    "latency_ms": 304.3,
+    "num_tokens": 26
+  },
+  {
+    "id": "multiple_31",
+    "response": "{ \"name\": \"geometry_rectangle.calculate\", \"arguments\": { \"width\": 7, \"length\": 10 } }",
+    "latency_ms": 343.5,
+    "num_tokens": 27
+  },
+  {
+    "id": "multiple_32",
+    "response": "{ \"name\": \"geometry.calculate_cone_volume\", \"arguments\": { \"radius\": 4, \"height\": 7, \"round_off\": 0 } }",
+    "latency_ms": 468.5,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_33",
+    "response": "{ \"name\": \"calculate_integral\", \"arguments\": { \"func\": \"3x^2\", \"a\": 1, \"b\": 2 } }",
+    "latency_ms": 468.6,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_34",
+    "response": "{ \"name\": \"math.lcm\", \"arguments\": { \"num1\": 18, \"num2\": 12 } }",
+    "latency_ms": 405.9,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_35",
+    "response": "{ \"name\": \"calculate_gcd\", \"arguments\": { \"num1\": 128, \"num2\": 256, \"algorithm\": \"euclidean\" } }",
+    "latency_ms": 468.4,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_36",
+    "response": "{ \"name\": \"kinematics.calculate_speed_from_rest\", \"arguments\": { \"distance\": 20, \"time\": 4, \"initial_speed\": 0 } }",
+    "latency_ms": 465.8,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_37",
+    "response": "{ \"name\": \"kinematics.final_velocity\", \"arguments\": { \"initial_velocity\": \"40\", \"time\": \"6\" } }",
+    "latency_ms": 399.9,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_38",
+    "response": "{\"name\": \"library.search_book\", \"arguments\": {\"book_name\": \"The Alchemist\", \"city\": \"New York\", \"availability\": \"true\", \"genre\": \"\"}}",
+    "latency_ms": 443.3,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_39",
+    "response": "{ \"name\": \"ride_hailing.get_rides\", \"arguments\": { \"source\": \"New York\", \"destination\": \"Philadelphia\", \"max_cost\": 50 } }",
+    "latency_ms": 426.9,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_40",
+    "response": "{ \"name\": \"electromagnetism.biot_savart_law\", \"arguments\": { \"current\": 12, \"distance\": 8, \"mu0\": 0 } }",
+    "latency_ms": 496.4,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_41",
+    "response": "{\"name\": \"magnetic_field.calculate\", \"arguments\": {\"I\": 10, \"r\": 0.01}}",
+    "latency_ms": 347.7,
+    "num_tokens": 27
+  },
+  {
+    "id": "multiple_42",
+    "response": "{ \"name\": \"calculate_final_temperature\", \"arguments\": { \"quantity1\": 2, \"temperature1\": 300, \"quantity2\": 3, \"temperature2\": 400 } }",
+    "latency_ms": 534.1,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_43",
+    "response": "{ \"name\": \"biological.calc_energy\", \"arguments\": { \"mols\": \"5\", \"substance\": \"C6H12O6\", \"joules_per_mol\": \"2800\" } }",
+    "latency_ms": 614.3,
+    "num_tokens": 48
+  },
+  {
+    "id": "multiple_44",
+    "response": "{ \"name\": \"calculate.weight_in_space\", \"arguments\": { \"weight_earth_kg\": 70, \"planet\": \"Mars\" } }",
+    "latency_ms": 409.9,
+    "num_tokens": 34
+  },
+  {
+    "id": "multiple_45",
+    "response": "{ \"name\": \"geology.get_era\", \"arguments\": {\"era_name\": \"Ice age\", \"calculate_years_ago\": \"True\"}}",
+    "latency_ms": 366.2,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_46",
+    "response": "{ \"name\": \"sort_list\", \"arguments\": { \"elements\": [\"Sam\", \"Alice\", \"Jack\"], \"order\": \"asc\" } }",
+    "latency_ms": 380.4,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_47",
+    "response": "{\"name\": \"cosine_similarity.calculate\", \"arguments\": {\"vector1\": \"[3, 2, 1]\", \"vector2\": \"[1, 2, 3]\"}}",
+    "latency_ms": 457.6,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_48",
+    "response": "{ \"name\": \"library.find_nearby\", \"arguments\": { \"location\": \"New York City, NY\", \"preferences\": \"[\\\"Pet-friendly\\\", \\\"Disabled Access\\\"]\" } }",
+    "latency_ms": 461.2,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_49",
+    "response": "{ \"name\": \"calc_Compound_Interest\", \"arguments\": {\"principle_amount\": 1500, \"duration\": 2, \"annual_rate\": 2.5, \"compound_freq\": 1} }",
+    "latency_ms": 555.5,
+    "num_tokens": 48
+  },
+  {
+    "id": "multiple_50",
+    "response": "{ \"name\": \"house_price_forecast\", \"arguments\": { \"location\": \"New York\", \"months\": 1 } }",
+    "latency_ms": 340.8,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_51",
+    "response": "{ \"name\": \"dice_roll_probability\", \"arguments\": { \"desired_sum\": 7, \"sides_per_die\": 6 } }",
+    "latency_ms": 361.1,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_52",
+    "response": "{ \"name\": \"currency_conversion\", \"arguments\": { \"amount\": 100, \"from_currency\": \"EUR\", \"to_currency\": \"USD\" } }",
+    "latency_ms": 459.3,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_53",
+    "response": "{ \"name\": \"linear_regression\", \"arguments\": { \"independent_var\": [\"interest_rates\", \"unemployment_rates\"], \"dependent_var\": \"house_prices\", \"forecast_period\": 5 } }",
+    "latency_ms": 489.8,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_54",
+    "response": "{\"name\": \"corporate_finance.dividend_data\", \"arguments\": {\"company\": \"Apple Inc\", \"years\": \"5\", \"frequency\": \"annually\"}}",
+    "latency_ms": 446.5,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_55",
+    "response": "{\"name\": \"stock_forecast\", \"arguments\": {\"company\": \"Google\", \"days\": \"3\", \"model\": \"regression\"}}",
+    "latency_ms": 389.7,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_56",
+    "response": "{ \"name\": \"avg_closing_price\", \"arguments\": { \"company\": \"Apple\", \"days\": 60, \"data_source\": \"yahoo finance\" } }",
+    "latency_ms": 507.4,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_57",
+    "response": "{ \"name\": \"financial.compound_interest\", \"arguments\": { \"principle\": 1000, \"rate\": 0.05, \"time\": 10, \"n\": 4 } }",
+    "latency_ms": 512.5,
+    "num_tokens": 44
+  },
+  {
+    "id": "multiple_58",
+    "response": "{\"name\": \"lawyer.search\", \"arguments\": {\"location\": \"Los Angeles, CA\", \"expertise\": \"Divorce\"}}",
+    "latency_ms": 330.7,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_59",
+    "response": "{ \"name\": \"lawyer_finder\", \"arguments\": { \"location\": \"New York\", \"specialization\": \"[\\\"criminal law\\\"]\" } }",
+    "latency_ms": 430.4,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_60",
+    "response": "{ \"name\": \"humidity_temperature_forecast\", \"arguments\": { \"location\": \"New York City\", \"days\": 7 } }",
+    "latency_ms": 348.8,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_61",
+    "response": "{ \"name\": \"landscape_architect.find_specialty\", \"arguments\": {\"location\": \"Portland, OR\", \"specialization\": \"small space garden design\", \"years_experience\": \"5\"}}",
+    "latency_ms": 464.7,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_62",
+    "response": "{\"name\": \"nature_park.find_nearby\", \"arguments\": {\"location\": \"Boston, MA\", \"features\": \"[\\\"Camping\\\", \\\"Scenic View\\\"]\"}}",
+    "latency_ms": 417.1,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_63",
+    "response": "{ \"name\": \"air_quality_forecast\", \"arguments\": { \"location\": \"New York\", \"days\": 7 } }",
+    "latency_ms": 337.3,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_64",
+    "response": "{ \"name\": \"uv_index.get_future\", \"arguments\": {\"location\": \"Tokyo\", \"date\": \"06-01-2023\" } }",
+    "latency_ms": 389.6,
+    "num_tokens": 34
+  },
+  {
+    "id": "multiple_65",
+    "response": "{\"name\": \"geodistance.find\", \"arguments\": {\"origin\": \"New York City\", \"destination\": \"Los Angeles\", \"unit\": \"miles\"}}",
+    "latency_ms": 404.5,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_66",
+    "response": "{ \"name\": \"traffic_estimate\", \"arguments\": { \"start_location\": \"Las Vegas\", \"end_location\": \"Los Angeles\", \"time_period\": \"weekend\" } }",
+    "latency_ms": 446.7,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_67",
+    "response": "{\"name\": \"translate\", \"arguments\": {\"text\": \"Hello, how are you?\", \"source_language\": \"en\", \"target_language\": \"fr\"}}",
+    "latency_ms": 389.7,
+    "num_tokens": 34
+  },
+  {
+    "id": "multiple_68",
+    "response": "{\"name\": \"library.search_books\", \"arguments\": {\"location\": \"New York public library\", \"genre\": \"historical fiction\"}}",
+    "latency_ms": 342.3,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_69",
+    "response": "{ \"name\": \"five_factor_model.analyse\", \"arguments\": { \"talkative\": true, \"nervous\": true, \"artistic_interests\": false, \"lazy\": true, \"forgiving\": true } }",
+    "latency_ms": 575.8,
+    "num_tokens": 50
+  },
+  {
+    "id": "multiple_70",
+    "response": "{ \"name\": \"european_history.get_monarchs\", \"arguments\": {\"country\": \"France\", \"century\": \"18\"}}",
+    "latency_ms": 344.2,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_71",
+    "response": "{ \"name\": \"get_population\", \"arguments\": { \"year\": 1954, \"category\": \"veterans\" } }",
+    "latency_ms": 347.0,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_72",
+    "response": "{ \"name\": \"us_history.population_by_state_year\", \"arguments\": {\"state\": \"California\", \"year\": 1970}}",
+    "latency_ms": 331.1,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_73",
+    "response": "{ \"name\": \"religion.get_origin\", \"arguments\": {\"religion\": \"Buddhism\" } }",
+    "latency_ms": 289.5,
+    "num_tokens": 26
+  },
+  {
+    "id": "multiple_74",
+    "response": "{ \"name\": \"art_auction.fetch_artwork_price\", \"arguments\": { \"artwork_name\": \"Starry Night\", \"artist\": \"Vincent Van Gogh\", \"platform\": \"all\" } }",
+    "latency_ms": 511.9,
+    "num_tokens": 46
+  },
+  {
+    "id": "multiple_75",
+    "response": "{ \"name\": \"paint_color.trends\", \"arguments\": { \"room\": \"Living room\" } }",
+    "latency_ms": 286.3,
+    "num_tokens": 24
+  },
+  {
+    "id": "multiple_76",
+    "response": "You can order a custom sculpture using the \"sculpture.create_custom\" function. Here's the JSON object to call the function:\n\n{\"name\": \"sculpture.create_custom\", \"arguments\": {\"item\": \"horse\", \"material\": {\"type\": \"string\", \"enum\": [\"Bronze\", \"Marble\", \"Terracotta\", \"Wood\", \"Stone\"], \"description\": \"Preferred material for the sculpture.\", \"required\": false}}}",
+    "latency_ms": 1021.7,
+    "num_tokens": 93
+  },
+  {
+    "id": "multiple_77",
+    "response": "{\"name\": \"artwork_search.find\", \"arguments\": {\"type\": \"sculpture\", \"location\": \"New York\", \"era\": \"contemporary\"}}",
+    "latency_ms": 404.0,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_78",
+    "response": "{ \"name\": \"museum_info\", \"arguments\": { \"museum\": \"Natural History Museum\", \"city\": \"London\", \"features\": \"timings, exhibitions, accessibility\" } }",
+    "latency_ms": 482.3,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_79",
+    "response": "{\"name\": \"exhibition_info\", \"arguments\": {\"museum_name\": \"Museum of Modern Art, New York\", \"month\": \"1\"}}",
+    "latency_ms": 375.5,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_80",
+    "response": "{ \"name\": \"music_shop.find_nearby\", \"arguments\": {\"location\": \"Nashville, TN\", \"services\": \"[\\\"Guitar Lessons\\\", \\\"Violin Lessons\\\"]\", \"instruments\": \"[\\\"Guitars\\\", \\\"Violins\\\"]\" } }",
+    "latency_ms": 647.6,
+    "num_tokens": 57
+  },
+  {
+    "id": "multiple_81",
+    "response": "{ \"name\": \"concert.book_ticket\", \"arguments\": { \"artist\": \"Eminem\", \"location\": \"New York City\", \"add_ons\": \"[\\\"Backstage Pass\\\"]\" } }",
+    "latency_ms": 498.6,
+    "num_tokens": 44
+  },
+  {
+    "id": "multiple_82",
+    "response": "{ \"name\": \"music.generate\", \"arguments\": { \"key\": \"C Major\", \"tempo\": 120 } }",
+    "latency_ms": 319.7,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_83",
+    "response": "{ \"name\": \"player_stats.get_all_time_goals\", \"arguments\": {\"player_name\": \"Lionel Messi\", \"team_name\": \"Barcelona\", \"competition\": \"\"}}",
+    "latency_ms": 446.5,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_84",
+    "response": "{ \"name\": \"getTopGoalScorers\", \"arguments\": {\"competition\": \"UEFA Champions League\", \"team\": \"Barcelona\", \"number\": \"10\" } }",
+    "latency_ms": 446.5,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_85",
+    "response": "{\"name\": \"soccer_scores.get_scores\", \"arguments\": {\"team\": \"Real Madrid\", \"league\": \"La Liga\", \"rounds\": \"5\"}}",
+    "latency_ms": 394.3,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_86",
+    "response": "{ \"name\": \"BoardGameGeek.recommend\", \"arguments\": {\"numPlayers\": 2, \"category\": \"strategy\"}}",
+    "latency_ms": 335.9,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_87",
+    "response": "{ \"name\": \"games.update.find\", \"arguments\": { \"game\": \"Cyberpunk 2077\", \"platform\": \"Xbox\" } }",
+    "latency_ms": 391.9,
+    "num_tokens": 34
+  },
+  {
+    "id": "multiple_88",
+    "response": "{ \"name\": \"video_games.get_player_count\", \"arguments\": {\"game_title\": \"World of Warcraft\", \"year\": 2020}}",
+    "latency_ms": 352.0,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_89",
+    "response": "{ \"name\": \"recipe_search\", \"arguments\": { \"ingredients\": [ \"chicken\", \"mushrooms\" ], \"calories\": 500, \"meal\": \"lunch\" } }",
+    "latency_ms": 499.5,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_90",
+    "response": "{ \"name\": \"restaurant.find_group\", \"arguments\": { \"location\": \"Seattle, WA\", \"cuisine\": \"Seafood\", \"group_size\": 5 } }",
+    "latency_ms": 439.2,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_91",
+    "response": "{\"name\": \"recipe.find\", \"arguments\": {\"mainIngredient\": \"apple\", \"ingredientLimit\": \"4\"}}",
+    "latency_ms": 291.2,
+    "num_tokens": 25
+  },
+  {
+    "id": "multiple_92",
+    "response": "{ \"name\": \"walmart.vegan_products\", \"arguments\": {\"location\": \"Denver, CO\", \"categories\": \"[\\\"vegetarian\\\", \\\"gluten-free\\\"]\"}}",
+    "latency_ms": 439.1,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_93",
+    "response": "{ \"name\": \"hotel.book\", \"arguments\": { \"location\": \"New York\", \"roomType\": \"deluxe\", \"nights\": 2, \"additional_services\": \"[\\\"breakfast\\\"]\" } }",
+    "latency_ms": 531.6,
+    "num_tokens": 47
+  },
+  {
+    "id": "multiple_94",
+    "response": "{ \"name\": \"hotel_room_pricing.get\", \"arguments\": { \"hotelName\": \"Hilton New York\", \"roomType\": \"suite with queen size bed\", \"nights\": \"3\" } }",
+    "latency_ms": 523.8,
+    "num_tokens": 46
+  },
+  {
+    "id": "multiple_95",
+    "response": "{ \"name\": \"currency_exchange.convert\", \"arguments\": { \"amount\": 200, \"from_currency\": \"EUR\", \"to_currency\": \"USD\", \"live_conversion\": true } }",
+    "latency_ms": 458.2,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_96",
+    "response": "{\"name\": \"solve_quadratic_equation\", \"arguments\": {\"a\": 2, \"b\": 6, \"c\": 5}}",
+    "latency_ms": 374.8,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_97",
+    "response": "{ \"name\": \"geometry.area_circle\", \"arguments\": { \"radius\": 10 } }",
+    "latency_ms": 250.6,
+    "num_tokens": 21
+  },
+  {
+    "id": "multiple_98",
+    "response": "{\"name\": \"geometry.circumference\", \"arguments\": {\"radius\": 3}}",
+    "latency_ms": 256.5,
+    "num_tokens": 20
+  },
+  {
+    "id": "multiple_99",
+    "response": "{ \"name\": \"calculus.derivative\", \"arguments\": {\"function\": \"2x^2\", \"value\": 1, \"function_variable\": \"x\"}}",
+    "latency_ms": 405.5,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_100",
+    "response": "{\"name\": \"math.hcf\", \"arguments\": {\"number1\": 36, \"number2\": 24}}",
+    "latency_ms": 297.8,
+    "num_tokens": 26
+  },
+  {
+    "id": "multiple_101",
+    "response": "{ \"name\": \"math.gcd\", \"arguments\": { \"num1\": 12, \"num2\": 18 } }",
+    "latency_ms": 329.1,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_102",
+    "response": "{ \"name\": \"calculate_displacement\", \"arguments\": { \"initial_velocity\": 10, \"time\": 5, \"acceleration\": 9.8 } }",
+    "latency_ms": 428.3,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_103",
+    "response": "{ \"name\": \"calculate_final_speed\", \"arguments\": { \"initial_velocity\": 0, \"height\": 100, \"gravity\": 9.8 } }",
+    "latency_ms": 434.3,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_104",
+    "response": "{ \"name\": \"get_shortest_driving_distance\", \"arguments\": { \"origin\": \"New York City\", \"destination\": \"Washington D.C.\" } }",
+    "latency_ms": 416.9,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_105",
+    "response": "{ \"name\": \"calculate_magnetic_field\", \"arguments\": { \"current\": 5, \"radius\": 4 } }",
+    "latency_ms": 332.4,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_106",
+    "response": "{\"name\": \"calculate_electric_field_strength\", \"arguments\": {\"charge\": \"0\", \"distance\": \"4\", \"medium\": \"vacuum\"}}",
+    "latency_ms": 398.8,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_107",
+    "response": "You can use the \"calculate_density\" function for this. Here's the function call:\n\n{\"name\": \"calculate_density\", \"arguments\": {\"mass\": 45, \"volume\": 15, \"unit\": \"kg/m\u00b3\"}}",
+    "latency_ms": 543.4,
+    "num_tokens": 49
+  },
+  {
+    "id": "multiple_108",
+    "response": "{ \"name\": \"calc_heat_capacity\", \"arguments\": { \"temp\": 298, \"volume\": 10, \"gas\": \"air\" } }",
+    "latency_ms": 389.2,
+    "num_tokens": 34
+  },
+  {
+    "id": "multiple_109",
+    "response": "{ \"name\": \"cellbio.get_proteins\", \"arguments\": { \"cell_compartment\": \"plasma membrane\" } }",
+    "latency_ms": 342.3,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_110",
+    "response": "{ \"name\": \"mutation_type.find\", \"arguments\": { \"snp_id\": \"rs6034464\", \"species\": \"Homo sapiens\" } }",
+    "latency_ms": 405.0,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_111",
+    "response": "{ \"name\": \"calculate_genotype_frequency\", \"arguments\": {\"allele_frequency\": \"0\", \"genotype\": \"AA\"}}",
+    "latency_ms": 328.4,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_112",
+    "response": "{ \"name\": \"forest_growth_forecast\", \"arguments\": { \"location\": \"Yellowstone National Park\", \"years\": \"5\", \"include_human_impact\": \"true\" } }",
+    "latency_ms": 455.0,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_113",
+    "response": "{ \"name\": \"calculate_fitness\", \"arguments\": { \"trait_values\": \"[0.8, 0.7]\", \"trait_contributions\": \"[0.4, 0.6]\" } }",
+    "latency_ms": 521.0,
+    "num_tokens": 44
+  },
+  {
+    "id": "multiple_114",
+    "response": "{ \"name\": \"prediction.evolution\", \"arguments\": { \"species\": \"Homo Sapiens\", \"years\": \"50\", \"model\": \"Darwin\" } }",
+    "latency_ms": 449.5,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_115",
+    "response": "{ \"name\": \"find_restaurants\", \"arguments\": {\"location\": \"Manhattan\", \"food_type\": \"Thai\", \"number\": \"5\", \"dietary_requirements\": \"[\\\"vegan\\\"]\"}}",
+    "latency_ms": 527.0,
+    "num_tokens": 44
+  },
+  {
+    "id": "multiple_116",
+    "response": "{ \"name\": \"calculate_bmi\", \"arguments\": { \"weight\": 85, \"height\": 180 } }",
+    "latency_ms": 314.2,
+    "num_tokens": 27
+  },
+  {
+    "id": "multiple_117",
+    "response": "{ \"name\": \"calculate_BMI\", \"arguments\": { \"weight_kg\": 70, \"height_m\": 1.75 } }",
+    "latency_ms": 382.0,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_118",
+    "response": "{\"name\": \"imdb.find_movies_by_actor\", \"arguments\": {\"actor_name\": \"Leonardo DiCaprio\", \"year\": \"2010\"}}",
+    "latency_ms": 396.1,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_119",
+    "response": "{\"name\": \"database.query\", \"arguments\": {\"table\": \"user\", \"conditions\": \"[{\\\"field\\\": \\\"age\\\", \\\"operation\\\": \\\">\\\", \\\"value\\\": \\\"25\\\"}, {\\\"field\\\": \\\"job\\\", \\\"operation\\\": \\\"=\\\", \\\"value\\\": \\\"engineer\\\"}]\"}}",
+    "latency_ms": 726.0,
+    "num_tokens": 63
+  },
+  {
+    "id": "multiple_120",
+    "response": "{\"name\": \"light_travel_time\", \"arguments\": {\"distance_in_light_years\": \"4\", \"speed_of_light\": \"299792458\"}}",
+    "latency_ms": 381.0,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_121",
+    "response": "{\"name\": \"geometry.area_triangle\", \"arguments\": {\"base\": 6, \"height\": 10, \"unit\": \"square meters\"}}",
+    "latency_ms": 363.8,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_122",
+    "response": "{ \"name\": \"run_linear_regression\", \"arguments\": { \"predictors\": [\"Age\", \"Income\", \"Education\"], \"target\": \"Purchase_Amount\", \"standardize\": true } }",
+    "latency_ms": 496.2,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_123",
+    "response": "{ \"name\": \"calculate_probability\", \"arguments\": {\"total_outcomes\": 52, \"favorable_outcomes\": 4, \"round_to\": 2} }",
+    "latency_ms": 428.1,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_124",
+    "response": "{\"name\": \"probabilities.calculate_single\", \"arguments\": {\"total_outcomes\": \"52\", \"event_outcomes\": \"4\"}}",
+    "latency_ms": 341.7,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_125",
+    "response": "{ \"name\": \"run_two_sample_ttest\", \"arguments\": { \"group1\": \"[3, 4, 5, 6, 4]\", \"group2\": \"[7, 8, 9, 8, 7]\", \"equal_variance\": \"true\" } }",
+    "latency_ms": 715.9,
+    "num_tokens": 63
+  },
+  {
+    "id": "multiple_126",
+    "response": "{ \"name\": \"t_test\", \"arguments\": { \"dataset_A\": \"[12, 24, 36]\", \"dataset_B\": \"[15, 30, 45]\" }}",
+    "latency_ms": 470.5,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_127",
+    "response": "{ \"name\": \"finance.calculate_quarterly_dividend_per_share\", \"arguments\": { \"total_payout\": 50000000, \"outstanding_shares\": 100000000 } }",
+    "latency_ms": 497.1,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_128",
+    "response": "{\"name\": \"calculate_return_on_equity\", \"arguments\": {\"net_income\": 2000000, \"shareholder_equity\": 10000000, \"dividends_paid\": 200000}}",
+    "latency_ms": 509.7,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_129",
+    "response": "{ \"name\": \"compound_interest\", \"arguments\": { \"principal\": 10000, \"annual_rate\": 0.05, \"compounding_freq\": \"monthly\", \"time_in_years\": 5 } }",
+    "latency_ms": 521.7,
+    "num_tokens": 46
+  },
+  {
+    "id": "multiple_130",
+    "response": "{\"name\": \"calculate_cagr\", \"arguments\": {\"initial_value\": 2000, \"final_value\": 3000, \"period_in_years\": 4}}",
+    "latency_ms": 414.6,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_131",
+    "response": "{\"name\": \"market_performance.get_data\", \"arguments\": {\"indexes\": \"['S&P 500', 'Dow Jones']\", \"days\": \"5\", \"detailed\": \"false\"}}",
+    "latency_ms": 478.7,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_132",
+    "response": "{\"name\": \"finance.calculate_future_value\", \"arguments\": {\"initial_investment\": 20000, \"rate_of_return\": 0.08, \"years\": 5}}",
+    "latency_ms": 440.5,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_133",
+    "response": "{ \"name\": \"calculate_mutual_fund_balance\", \"arguments\": {\"investment_amount\": 50000, \"annual_yield\": 0.05, \"years\": 3} }",
+    "latency_ms": 446.5,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_134",
+    "response": "{ \"name\": \"crime_record.get_record\", \"arguments\": {\"case_number\": \"CA123456\", \"county\": \"San Diego County\", \"details\": \"true\" } }",
+    "latency_ms": 464.2,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_135",
+    "response": "{ \"name\": \"get_case_info\", \"arguments\": {\"docket\": \"2022/AL2562\", \"court\": \"California\", \"info_type\": \"victim\" } }",
+    "latency_ms": 447.3,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_136",
+    "response": "{ \"name\": \"get_crime_rate\", \"arguments\": {\"city\": \"San Francisco\", \"state\": \"California\", \"type\": \"violent crime\", \"year\": 2020} }",
+    "latency_ms": 477.8,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_137",
+    "response": "{lawsuit_search, \"company\": \"Google\", \"start_date\": \"2021-01-01\", \"location\": \"California\", \"status\": \"ongoing\"}}",
+    "latency_ms": 443.0,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_138",
+    "response": "{\"name\": \"legal_case.fetch\", \"arguments\": {\"case_id\": \"R vs Adams\", \"details\": \"true\"}}",
+    "latency_ms": 321.4,
+    "num_tokens": 27
+  },
+  {
+    "id": "multiple_139",
+    "response": "{\"name\": \"lawsuit_details.find\", \"arguments\": {\"company_name\": \"Apple Inc.\", \"year\": 2010}}",
+    "latency_ms": 345.7,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_140",
+    "response": "{\"name\": \"lawsuits_search\", \"arguments\": {\"company_name\": \"Google\", \"location\": \"California\", \"year\": \"2020\"}}",
+    "latency_ms": 372.1,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_141",
+    "response": "{ \"name\": \"lawsuit.check_case\", \"arguments\": { \"case_id\": 1234, \"closed_status\": true } }",
+    "latency_ms": 349.8,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_142",
+    "response": "{ \"name\": \"weather.humidity_forecast\", \"arguments\": { \"location\": \"Miami, Florida\", \"days\": \"7\" } }",
+    "latency_ms": 362.8,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_143",
+    "response": "{ \"name\": \"calculate_slope_gradient\", \"arguments\": { \"point1\": \"[40.7128, -74.0060]\", \"point2\": \"[34.0522, -118.2437]\", \"unit\": \"degree\" } }",
+    "latency_ms": 624.1,
+    "num_tokens": 54
+  },
+  {
+    "id": "multiple_144",
+    "response": "{ \"name\": \"air_quality\", \"arguments\": { \"location\": \"London\", \"date\": \"2022/08/16\" } }",
+    "latency_ms": 361.6,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_145",
+    "response": "To calculate the CO2 emissions, we need to first calculate the amount of fuel consumed per year. \n\nFuel consumption = Total distance / Fuel efficiency\nFuel consumption = 12,000 miles / 20 mpg\nFuel consumption = 600 gallons\n\nSince the fuel type is not specified, we will assume it is gasoline, which has an average CO2 emission of 19.64 pounds per gallon.\n\nAnnual CO2 emissions = Fuel consumption * CO2 emission per gallon\nAnnual CO2 emissions = 600 gallons * 19.64 pounds/gallon\nAnnual CO2 emissions = 11,784 pounds\n\nTo convert this to tons, we divide by 2000 (since 1 ton = 2000 pounds).\n\nAnnual CO2 emissions (tons) = 11,784 / 2000\nAnnual CO2 emissions (tons) = 5.92 tons",
+    "latency_ms": 1952.4,
+    "num_tokens": 177
+  },
+  {
+    "id": "multiple_146",
+    "response": "{\"name\": \"restaurant.find_nearby\", \"arguments\": {\"location\": \"Seattle, WA\", \"cuisine\": \"Chinese\", \"max_distance\": \"10\"}}",
+    "latency_ms": 398.0,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_147",
+    "response": "{ \"name\": \"map_service.get_directions\", \"arguments\": { \"start\": \"New York\", \"end\": \"Los Angeles\", \"avoid\": [ \"highways\", \"tolls\" ] } }",
+    "latency_ms": 516.8,
+    "num_tokens": 45
+  },
+  {
+    "id": "multiple_148",
+    "response": "{ \"name\": \"get_stock_info\", \"arguments\": { \"company_name\": \"Apple Inc.\", \"detail_level\": \"detailed\", \"market\": \"NASDAQ\" } }",
+    "latency_ms": 424.8,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_149",
+    "response": "{\"name\": \"sentiment_analysis\", \"arguments\": {\"text\": \"I love the food here! It\", \"language\": \"en\"}}",
+    "latency_ms": 365.1,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_150",
+    "response": "{ \"name\": \"calculate_neuronal_activity\", \"arguments\": { \"input_synaptic_rate\": 200, \"weight\": 0.5, \"decay_rate\": 0.1 } }",
+    "latency_ms": 511.3,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_151",
+    "response": "{ \"name\": \"social_media_analytics.most_followed\", \"arguments\": {\"topic\": \"psychology\", \"sub_topics\": [\"behaviour\", \"group dynamics\"], \"region\": \"global\" } }",
+    "latency_ms": 515.3,
+    "num_tokens": 45
+  },
+  {
+    "id": "multiple_152",
+    "response": "{ \"name\": \"history.get_key_events\", \"arguments\": {\"country\": \"Germany\", \"start_year\": 1871, \"end_year\": 1945, \"event_type\": \"[\\\"War\\\"]\"}}",
+    "latency_ms": 510.3,
+    "num_tokens": 45
+  },
+  {
+    "id": "multiple_153",
+    "response": "{\"name\": \"get_event_date\", \"arguments\": {\"event\": \"Treaty of Lisbon\", \"location\": \"null\"}}",
+    "latency_ms": 329.0,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_154",
+    "response": "{ \"name\": \"US_president.in_year\", \"arguments\": {\"year\": 1861, \"full_name\": true} }",
+    "latency_ms": 356.2,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_155",
+    "response": "{ \"name\": \"get_discoverer\", \"arguments\": {\"discovery\": \"neutron\", \"detail\": \"true\"}}",
+    "latency_ms": 332.7,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_156",
+    "response": "{ \"name\": \"historical_contrib.get_contrib\", \"arguments\": {\"scientist\": \"Albert Einstein\", \"date\": \"1915-03-17\", \"category\": \"all fields\" } }",
+    "latency_ms": 492.5,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_157",
+    "response": "{\"name\": \"get_earliest_reference\", \"arguments\": {\"name\": \"Jesus Christ\", \"source\": \"historical records\"}}",
+    "latency_ms": 337.0,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_158",
+    "response": "{\"name\": \"religious_history.get_papal_biography\", \"arguments\": {\"papal_name\": \"Innocent III\", \"include_contributions\": true}}",
+    "latency_ms": 434.4,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_159",
+    "response": "{ \"name\": \"calculate_paint_needed\", \"arguments\": { \"coverage_rate\": 400, \"length\": 30, \"height\": 12 } }",
+    "latency_ms": 396.8,
+    "num_tokens": 34
+  },
+  {
+    "id": "multiple_160",
+    "response": "{\"name\": \"get_sculpture_info\", \"arguments\": {\"artist_name\": \"James Plensa\", \"detail\": \"true\"}}",
+    "latency_ms": 363.5,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_161",
+    "response": "{ \"name\": \"find_exhibition\", \"arguments\": { \"location\": \"New York\", \"art_form\": \"sculpture\", \"month\": \"upcoming\", \"user_ratings\": \"high\" } }",
+    "latency_ms": 532.4,
+    "num_tokens": 46
+  },
+  {
+    "id": "multiple_162",
+    "response": "{ \"name\": \"analyze_structure\", \"arguments\": { \"building_id\": \"B1004\", \"floors\": \"[2, 3, 4]\", \"mode\": \"dynamic\" } }",
+    "latency_ms": 485.2,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_163",
+    "response": "{ \"name\": \"metropolitan_museum.get_top_artworks\", \"arguments\": {\"number\": \"5\", \"sort_by\": \"popularity\"}}",
+    "latency_ms": 367.3,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_164",
+    "response": "{\"name\": \"instrument_price.get\", \"arguments\": {\"brand\": \"Fender\", \"model\": \"American Professional II Stratocaster\", \"finish\": \"Rosewood\"}}",
+    "latency_ms": 442.2,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_165",
+    "response": "{\"name\": \"guitar_price.find\", \"arguments\": {\"model\": \"Gibson Les Paul\", \"condition\": \"Excellent\", \"location\": \"Chicago\"}}",
+    "latency_ms": 403.7,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_166",
+    "response": "{\"name\": \"concert.search\", \"arguments\": {\"genre\": \"classical\", \"location\": \"Los Angeles\", \"date\": \"this weekend\", \"price_range\": \"cheap\"}}",
+    "latency_ms": 451.8,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_167",
+    "response": "{\"name\": \"music_generator.generate_melody\", \"arguments\": {\"key\": \"C\", \"start_note\": \"C4\", \"length\": \"16\", \"tempo\": \"120\"}}",
+    "latency_ms": 491.1,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_168",
+    "response": "{\"name\": \"get_song_lyrics\", \"arguments\": {\"song_title\": \"Bohemian Rhapsody\", \"artist_name\": \"Queen\", \"lang\": \"English\"}}",
+    "latency_ms": 442.8,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_169",
+    "response": "{\"name\": \"musical_scale\", \"arguments\": {\"key\": \"C#\", \"scale_type\": \"major\"}}",
+    "latency_ms": 293.1,
+    "num_tokens": 25
+  },
+  {
+    "id": "multiple_170",
+    "response": "{\"name\": \"soccer_stat.get_player_stats\", \"arguments\": {\"player_name\": \"Cristiano Ronaldo\", \"season\": \"2019-2020\"}}",
+    "latency_ms": 425.2,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_171",
+    "response": "{ \"name\": \"game_result.get_winner\", \"arguments\": { \"teams\": \"[\\\"Lakers\\\", \\\"Clippers\\\"]\", \"date\": \"2021-01-28\" } }",
+    "latency_ms": 458.3,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_172",
+    "response": "{\"name\": \"sports_db.find_athlete\", \"parameters\": {\"name\": \"Lebron James\", \"sport\": \"Basketball\"}}",
+    "latency_ms": 359.7,
+    "num_tokens": 29
+  },
+  {
+    "id": "multiple_173",
+    "response": "{ \"name\": \"get_defense_ranking\", \"arguments\": {\"season\": \"2021\", \"top\": \"1\" } }",
+    "latency_ms": 350.1,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_174",
+    "response": "{ \"name\": \"sports_ranking\", \"arguments\": {\"team\": \"Manchester United\", \"league\": \"Premier League\", \"season\": \"2024\"}}",
+    "latency_ms": 400.5,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_175",
+    "response": "{\"name\": \"sports_ranking.get_top_player\", \"arguments\": {\"sport\": \"tennis\", \"gender\": \"women\"}}",
+    "latency_ms": 344.8,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_176",
+    "response": "{\"name\": \"sports_team.get_schedule\", \"arguments\": {\"team_name\": \"Manchester United\", \"num_of_games\": \"6\", \"league\": \"Premier League\"}}",
+    "latency_ms": 457.7,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_177",
+    "response": "{ \"name\": \"board_game.chess.get_top_players\", \"arguments\": {\"location\": \"New York\", \"minimum_rating\": 2300} }",
+    "latency_ms": 384.9,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_178",
+    "response": "{\"name\": \"find_card_in_deck\", \"arguments\": {\"rank\": \"Queen\", \"suit\": \"Hearts\"}}",
+    "latency_ms": 333.1,
+    "num_tokens": 26
+  },
+  {
+    "id": "multiple_179",
+    "response": "{\"name\": \"poker_probability.full_house\", \"arguments\": {\"deck_size\": 52, \"hand_size\": 5}}",
+    "latency_ms": 330.8,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_180",
+    "response": "{\"name\": \"game_stats.fetch_player_statistics\", \"arguments\": {\"game\": \"Zelda\", \"username\": \"Sam\", \"platform\": \"Switch\"}}",
+    "latency_ms": 397.7,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_181",
+    "response": "{\"name\": \"soccer.get_last_match\", \"arguments\": {\"team_name\": \"Liverpool F.C.\", \"include_stats\": \"true\"}}",
+    "latency_ms": 366.8,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_182",
+    "response": "{ \"name\": \"multiplayer_game_finder\", \"arguments\": {\"platform\": \"Windows 10\", \"rating\": \"4.5\"}}",
+    "latency_ms": 376.8,
+    "num_tokens": 30
+  },
+  {
+    "id": "multiple_183",
+    "response": "{ \"name\": \"recipe_info.get_calories\", \"arguments\": {\"website\": \"Foodnetwork.com\", \"recipe\": \"Beef Lasagna Recipe\", \"optional_meal_time\": \"\"}}",
+    "latency_ms": 472.4,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_184",
+    "response": "{ \"name\": \"recipe_search\", \"arguments\": { \"dietary_restriction\": \"Vegetarian\", \"ingredients\": [ \"pasta\", \"cheese\", \"vegetables\" ], \"servings\": 2 } }",
+    "latency_ms": 569.9,
+    "num_tokens": 49
+  },
+  {
+    "id": "multiple_185",
+    "response": "{\"name\": \"restaurant_search.find_closest\", \"arguments\": {\"location\": \"Boston, MA\", \"cuisine\": \"Sushi\", \"amenities\": \"[\\\"Patio\\\"]\"}}",
+    "latency_ms": 516.2,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_186",
+    "response": "{ \"name\": \"find_recipe\", \"arguments\": { \"dietary_restrictions\": \"vegan\", \"recipe_type\": \"dessert\", \"time\": 30 } }",
+    "latency_ms": 433.5,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_187",
+    "response": "{ \"name\": \"whole_foods.check_price\", \"arguments\": {\"location\": \"Los Angeles\", \"items\": \"[\\\"tomatoes\\\", \\\"lettuce\\\"]\" } }",
+    "latency_ms": 500.3,
+    "num_tokens": 37
+  },
+  {
+    "id": "multiple_188",
+    "response": "{\"name\": \"grocery_store.find_best\", \"arguments\": {\"rating\": \"4\", \"products\": \"['tomatoes', 'pet food']\", \"my_location\": \"Berkeley\"}}",
+    "latency_ms": 474.5,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_189",
+    "response": "{ \"name\": \"timezone.convert\", \"arguments\": {\"time\": \"3pm\", \"from_timezone\": \"New York\", \"to_timezone\": \"London\" } }",
+    "latency_ms": 407.7,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_190",
+    "response": "{ \"name\": \"book_hotel\", \"arguments\": { \"hotel_name\": \"Hilton Hotel\", \"location\": \"Chicago\", \"room_type\": \"single\", \"start_date\": \"2022-12-10\", \"nights\": \"2\" } }",
+    "latency_ms": 699.9,
+    "num_tokens": 57
+  },
+  {
+    "id": "multiple_191",
+    "response": "{ \"name\": \"book_hotel\", \"arguments\": { \"hotel_name\": \"Hotel Paradise\", \"location\": \"Las Vegas\", \"room_type\": \"luxury\", \"start_date\": \"05-12-2022\", \"stay_duration\": \"3\", \"view\": \"city\" } }",
+    "latency_ms": 808.1,
+    "num_tokens": 64
+  },
+  {
+    "id": "multiple_192",
+    "response": "{ \"name\": \"currency_conversion.convert\", \"arguments\": { \"amount\": 150, \"from_currency\": \"EUR\", \"to_currency\": \"CAD\" } }",
+    "latency_ms": 423.0,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_193",
+    "response": "{\"name\": \"maps.get_distance_duration\", \"arguments\": {\"start_location\": \"Eiffel Tower\", \"end_location\": \"Louvre Museum\"}}",
+    "latency_ms": 386.9,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_194",
+    "response": "{\"name\": \"get_museum_hours\", \"arguments\": {\"museum_name\": \"Metropolitan Museum of Art\", \"day\": \"Saturday\"}}",
+    "latency_ms": 375.0,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_195",
+    "response": "{ \"name\": \"calc_heat_capacity\", \"arguments\": { \"temp\": 298, \"volume\": 10, \"gas\": \"air\" } }",
+    "latency_ms": 405.6,
+    "num_tokens": 34
+  },
+  {
+    "id": "multiple_196",
+    "response": "{\"name\": \"cellbio.get_proteins\", \"arguments\": {\"cell_compartment\": \"plasma membrane\"}}",
+    "latency_ms": 332.1,
+    "num_tokens": 25
+  },
+  {
+    "id": "multiple_197",
+    "response": "{\"name\": \"mutation_type.find\", \"arguments\": {\"snp_id\": \"rs6034464\", \"species\": \"Homo sapiens\"}}",
+    "latency_ms": 422.3,
+    "num_tokens": 32
+  },
+  {
+    "id": "multiple_198",
+    "response": "{ \"name\": \"calculate_genotype_frequency\", \"arguments\": {\"allele_frequency\": \"0\", \"genotype\": \"AA\"}}",
+    "latency_ms": 371.0,
+    "num_tokens": 28
+  },
+  {
+    "id": "multiple_199",
+    "response": "{ \"name\": \"forest_growth_forecast\", \"arguments\": { \"location\": \"Yellowstone\", \"years\": \"5\", \"include_human_impact\": \"true\" } }",
+    "latency_ms": 456.0,
+    "num_tokens": 39
+  }
+]

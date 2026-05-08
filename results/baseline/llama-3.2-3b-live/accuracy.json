@@ -1,0 +1,1321 @@
+{
+  "live_simple": {
+    "total": 258,
+    "correct": 144,
+    "wrong": 93,
+    "parse_errors": 21,
+    "accuracy": 55.8,
+    "errors": [
+      {
+        "id": "live_simple_1-1-0",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'aligned'. Expected type boolean, got str. Parameter value: 'true'."
+        ],
+        "output": "[{'github_star': {'repos': 'ShishirPatil/gorilla,gorilla-llm/gorilla-cli', 'aligned': 'true'}}]"
+      },
+      {
+        "id": "live_simple_2-2-0",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'time'. Expected type integer, got str. Parameter value: '600'."
+        ],
+        "output": "[{'uber.ride': {'loc': '2020 Addison Street, Berkeley, CA, USA', 'type': 'comfort', 'time': '600'}}]"
+      },
+      {
+        "id": "live_simple_3-2-1",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'time'. Expected type integer, got str. Parameter value: '600'."
+        ],
+        "output": "[{'uber.ride': {'loc': '221B Baker Street, Berkeley, CA, USA', 'type': 'plus', 'time': '600'}}]"
+      },
+      {
+        "id": "live_simple_7-3-3",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'Riga, LV'. Expected one of ['Riga, Latvia']. Case insensitive."
+        ],
+        "output": "[{'get_current_weather': {'location': 'Riga, LV', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_simple_9-3-5",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'Hyderabad, IN'. Expected one of ['Hyderabad, India']. Case insensitive."
+        ],
+        "output": "[{'get_current_weather': {'location': 'Hyderabad, IN', 'unit': 'fahrenheit'}}]"
+      },
+      {
+        "id": "live_simple_10-3-6",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'Yosemite National Park, CA'. Expected one of ['Mariposa, CA']. Case insensitive."
+        ],
+        "output": "[{'get_current_weather': {'location': 'Yosemite National Park, CA', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_simple_13-3-9",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': '\u4e0a\u6d77, China'. Expected one of ['Shanghai, China', '\\\\u4e0a\\\\u6d77,\\\\u4e2d\\\\u56fd']. Case insensitive."
+        ],
+        "output": "[{'get_current_weather': {'location': '\u4e0a\u6d77, China', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_simple_15-3-11",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'Chennai, TN'. Expected one of ['Chennai, Tamil Nadu']. Case insensitive."
+        ],
+        "output": "[{'get_current_weather': {'location': 'Chennai, TN', 'unit': 'fahrenheit'}}]"
+      },
+      {
+        "id": "live_simple_18-3-14",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'Moscow, RU'. Expected one of ['Moscow, Russia']. Case insensitive."
+        ],
+        "output": "[{'get_current_weather': {'location': 'Moscow, RU', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_simple_22-5-0",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'TheFod': 'WHOPPER'. Expected one of ['BURGER']. Case insensitive."
+        ],
+        "output": "[{'ChaFod': {'TheFod': 'WHOPPER'}}]"
+      },
+      {
+        "id": "live_simple_26-6-0",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'loc': '123 \u0110\u01b0\u1eddng \u0110\u1ea1i h\u1ecdc, Berkeley, CA 94704'. Expected one of ['123 \u0110\u01b0\u1eddng \u0110\u1ea1i h\u1ecdc, Berkeley, CA', '123 University Street, Berkeley, CA']. Case insensitive."
+        ],
+        "output": "[{'uber.ride': {'loc': '123 \u0110\u01b0\u1eddng \u0110\u1ea1i h\u1ecdc, Berkeley, CA 94704', 'type': 'plus', 'time': '10'}}]"
+      },
+      {
+        "id": "live_simple_27-7-0",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'items'. Expected type array, got str. Parameter value: '[\"burgers\", \"chicken wings\"]'."
+        ],
+        "output": "[{'uber.eat.order': {'restaurant': 'Uber Pitada', 'items': '[\"burgers\", \"chicken wings\"]', 'quantities': '[5, 6]'}}]"
+      },
+      {
+        "id": "live_simple_28-7-1",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'items'. Expected type array, got str. Parameter value: '[\"\u9ea6\u8fa3\u9e21\u817f\u5821\", \"\u53ef\u53e3\u53ef\u4e50\", \"\u6cb9\u70b8\u9e21\u7fc5\", \"\u85af\u6761\"]'."
+        ],
+        "output": "[{'uber.eat.order': {'restaurant': '\u80af\u5fb7\u57fa', 'items': '[\"\u9ea6\u8fa3\u9e21\u817f\u5821\", \"\u53ef\u53e3\u53ef\u4e50\", \"\u6cb9\u70b8\u9e21\u7fc5\", \"\u85af\u6761\"]', 'quantities': '[10, 50, 30, 90]'}}]"
+      },
+      {
+        "id": "live_simple_29-7-2",
+        "type": "parse_error",
+        "output": "I think there may be a misunderstanding. The function \"uber.eat.order\" is for ordering food delivery through Uber Eats, but you mentioned you want to go to McDonald's and buy a pizza. McDonald's is a "
+      },
+      {
+        "id": "live_simple_30-8-0",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'maxResults'. Expected type integer, got str. Parameter value: '50'."
+        ],
+        "output": "[{'aws.lexv2_models.list_exports': {'botId': 'my-bot-id', 'botVersion': 'v2', 'sortBy': 'ASC', 'maxResults': '50'}}]"
+      },
+      {
+        "id": "live_simple_38-15-0",
+        "type": "parse_error",
+        "output": "{ \"name\": \"get_current_weather\", \"arguments\": { \"location\": \"Mariposa, CA\", \"unit\": \"fahrenheit\", \"parameters\": { \"lat\": \"37.8651\", \"lon\": \"-119.5383\" } } }"
+      },
+      {
+        "id": "live_simple_39-16-0",
+        "type": "simple_function_checker:unexpected_param",
+        "error": [
+          "Unexpected parameter: 'start_date'."
+        ],
+        "output": "[{'fetch_weather_data': {'latitude': 37.8651, 'longitude': -119.5383, 'units': 'metric', 'language': 'en', 'start_date': '2024-04-22', 'end_date': '2024-04-31', 'hourly': True}}]"
+      },
+      {
+        "id": "live_simple_40-17-0",
+        "type": "simple_function_checker:wrong_func_name",
+        "error": [
+          "Function name 'ThinQ_Connect' not found in model output."
+        ],
+        "output": "[{'body': {'airConJobMode': 'AIR_CLEAN', 'windStrength': 'HIGH', 'monitoringEnabled': True, 'airCleanOperationMode': 'POWER_ON', 'powerSaveEnabled': False, 'coolTargetTemperature': None, 'targetTemper"
+      },
+      {
+        "id": "live_simple_41-17-1",
+        "type": "simple_function_checker:wrong_func_name",
+        "error": [
+          "Function name 'ThinQ_Connect' not found in model output."
+        ],
+        "output": "[{'body': {'airConJobMode': 'AIR_DRY', 'windStrength': 'MID'}}]"
+      },
+      {
+        "id": "live_simple_42-17-2",
+        "type": "simple_function_checker:wrong_func_name",
+        "error": [
+          "Function name 'ThinQ_Connect' not found in model output."
+        ],
+        "output": "[{'body': {'airConJobMode': 'AIR_CLEAN', 'windStrength': 'MID', 'coolTargetTemperature': 22, 'powerSaveEnabled': False}}]"
+      }
+    ]
+  },
+  "live_multiple": {
+    "total": 1053,
+    "correct": 559,
+    "wrong": 456,
+    "parse_errors": 38,
+    "accuracy": 53.1,
+    "errors": [
+      {
+        "id": "live_multiple_0-0-0",
+        "type": "parse_error",
+        "output": "{ \"name\": \"ChaDri.change_drink\", \"arguments\": { \"new_preferences\": { \"size\": \"large\", \"temperature\": \"hot\", \"sweetness_level\": \"extra\", \"milk_type\": \"coconut\", \"special_instructions\": \"boiling hot\" },"
+      },
+      {
+        "id": "live_multiple_1-0-1",
+        "type": "parse_error",
+        "output": "{ \"name\": \"ChaDri.change_drink\", \"arguments\": { \"drink_id\": \"1234\", \"new_preferences\": { \"temperature\": \"hot\", \"sweetness_level\": \"none\" } } }"
+      },
+      {
+        "id": "live_multiple_4-2-1",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'loc': '123 Hanoi Street, H\u00e0 N\u1ed9i'. Expected one of ['123 Hanoi Street']. Case insensitive."
+        ],
+        "output": "[{'uber.ride': {'loc': '123 Hanoi Street, H\u00e0 N\u1ed9i', 'type': 'plus', 'time': '10'}}]"
+      },
+      {
+        "id": "live_multiple_8-4-0",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'keyword': 'steak Indian style'. Expected one of ['steak']. Case insensitive."
+        ],
+        "output": "[{'cookbook.search_recipe': {'keyword': 'steak Indian style'}}]"
+      },
+      {
+        "id": "live_multiple_9-4-1",
+        "type": "simple_function_checker:wrong_func_name",
+        "error": [
+          "Function name 'HNA_WQA.search' not found in model output."
+        ],
+        "output": "[{'HNA_NEWS.search': {'keyword': 'Imjin war', 'category': 'null', 'date_range': 'null', 'sort_by': 'null', 'language': 'null'}}]"
+      },
+      {
+        "id": "live_multiple_11-4-3",
+        "type": "simple_function_checker:wrong_func_name",
+        "error": [
+          "Function name 'HNA_WQA.search' not found in model output."
+        ],
+        "output": "[{'HNA_NEWS.search': {'keyword': 'ji sung park', 'category': 'null', 'date_range': 'null', 'sort_by': 'null', 'language': 'null'}}]"
+      },
+      {
+        "id": "live_multiple_12-4-4",
+        "type": "simple_function_checker:wrong_func_name",
+        "error": [
+          "Function name 'HNA_WQA.search' not found in model output."
+        ],
+        "output": "[{'HNA_NEWS.search': {'keyword': 'park ji sung'}}]"
+      },
+      {
+        "id": "live_multiple_13-4-5",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'Big Sur, California'. Expected one of ['Santa Cruz, USA']. Case insensitive."
+        ],
+        "output": "[{'OpenWeatherMap.get_current_weather': {'location': 'Big Sur, California', 'units': 'imperial', 'api_key': 'YOUR_API_KEY_HERE'}}]"
+      },
+      {
+        "id": "live_multiple_15-4-7",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'keyword': 'Son'. Expected one of [\"Son's latest goal\"]. Case insensitive."
+        ],
+        "output": "[{'HNA_NEWS.search': {'keyword': 'Son', 'category': 'Sports', 'date_range': 'null', 'sort_by': 'date', 'language': 'EN'}}]"
+      },
+      {
+        "id": "live_multiple_16-4-8",
+        "type": "parse_error",
+        "output": "{'name': 'HNA_NEWS.search', 'arguments': {'keyword': '\\ub2e4\\ud558\\uc138\\uc694\\uc138\\uc694', 'category': 'General', 'date_range': 'null','sort_by': 'date', 'language': 'KO'}}"
+      },
+      {
+        "id": "live_multiple_17-4-9",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'cuisine': 'Korean'. Expected one of ['', 'Italian']. Case insensitive."
+        ],
+        "output": "[{'cookbook.search_recipe': {'keyword': 'sikhae', 'cuisine': 'Korean', 'max_results': 10}}]"
+      },
+      {
+        "id": "live_multiple_18-4-10",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'keyword': 'airtificial intelligence'. Expected one of ['artificial intelligence', 'ai']. Case insensitive."
+        ],
+        "output": "[{'HNA_NEWS.search': {'keyword': 'airtificial intelligence', 'category': 'General', 'date_range': '2023-10-01 to 2023-10-07', 'sort_by': 'date', 'language': 'EN'}}]"
+      },
+      {
+        "id": "live_multiple_19-4-11",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'command': '\uc2e4\ud589, \uc5d0\uc5b4\ucee8, \uc2e4\ud589'. Expected one of ['\uac70\uc2e4, \uc5d0\uc5b4\ucee8, \uc2e4\ud589']. Case insensitive."
+        ],
+        "output": "[{'ControlAppliance.execute': {'command': '\uc2e4\ud589, \uc5d0\uc5b4\ucee8, \uc2e4\ud589'}}]"
+      },
+      {
+        "id": "live_multiple_20-4-12",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'command': '\ud655\uc778, \uc5d0\uc5b4\ucee8, \uc2e4\ud589'. Expected one of ['\ub2e4\uc6a9\ub3c4\uc2e4, \ud1b5\ub3cc\uc774, \uc911\uc9c0']. Case insensitive."
+        ],
+        "output": "[{'ControlAppliance.execute': {'command': '\ud655\uc778, \uc5d0\uc5b4\ucee8, \uc2e4\ud589'}}]"
+      },
+      {
+        "id": "live_multiple_21-4-13",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'keyword': '\uc548\ub155\ud558'. Expected one of ['\uc2a4\ud14c\uc774\ud06c']. Case insensitive."
+        ],
+        "output": "[{'cookbook.search_recipe': {'keyword': '\uc548\ub155\ud558', 'cuisine': 'null', 'max_results': '10'}}]"
+      },
+      {
+        "id": "live_multiple_22-4-14",
+        "type": "parse_error",
+        "output": "{'name': 'HNA_NEWS.search', 'arguments': {'keyword': '\\uc548\\ub155\\uc138\\uc694\\uc138\\uc694', 'category': 'General', 'date_range': 'null','sort_by': 'date', 'language': 'KO'}}"
+      },
+      {
+        "id": "live_multiple_23-5-0",
+        "type": "type_error:simple",
+        "error": [
+          "Incorrect type for parameter 'price_min'. Expected type float, got NoneType. Parameter value: None."
+        ],
+        "output": "[{'search_products': {'category': 'shoes', 'size': '8', 'color': 'red', 'price_min': None, 'price_max': None, 'brand': None}}]"
+      },
+      {
+        "id": "live_multiple_24-5-1",
+        "type": "parse_error",
+        "output": "Saya tidak memiliki akses ke fitur untuk memeriksa stok produk tertentu. Namun, saya dapat menyarankan Anda untuk menggunakan fitur `search_products` untuk mencari produk dengan ukuran XL dan kemudian"
+      },
+      {
+        "id": "live_multiple_25-6-0",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'query': 'shishir'. Expected one of [\"when is shishir's birthday\", \"when's shishir's birthday\", 'shishir birthday', \"shishir's birthday\"]. Case insensitive."
+        ],
+        "output": "[{'recall_memory_search': {'query': 'shishir', 'page': '0', 'request_heartbeat': 'true'}}]"
+      },
+      {
+        "id": "live_multiple_26-6-1",
+        "type": "parse_error",
+        "output": "I'm excited to interact with you. I don't have any information about Shishir Patil's birthday. I'll need to search my recall memory to find that out. \n\nI'll send a message to Shishir Patil to wish him"
+      }
+    ]
+  },
+  "live_parallel": {
+    "total": 16,
+    "correct": 6,
+    "wrong": 9,
+    "parse_errors": 1,
+    "accuracy": 37.5,
+    "errors": [
+      {
+        "id": "live_parallel_0-0-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'get_current_weather': {'location': '\u5317\u4eac, China', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_parallel_3-0-3",
+        "type": "parse_error",
+        "output": "\u00a1Claro que s\u00ed! Puedo ayudarte con eso. Aqu\u00ed te dejo la informaci\u00f3n actualizada sobre el clima en cada uno de esos lugares:\n\n**Canc\u00fan, QR**\n\nNo tengo acceso a informaci\u00f3n en tiempo real, pero puedo pro"
+      },
+      {
+        "id": "live_parallel_5-2-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'unit': 'celsius'. Expected one of ['', 'fahrenheit']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_current_weather": {
+                  "location": "Boston, MA",
+                  "unit": "celsius"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_weather": {
+                  "location": [
+                    "Boston, MA"
+                  ],
+                  "unit": [
+                    "",
+                    "fahrenheit"
+                  ],
+                  "url": [
+                    "",
+                    "https://api.open-meteo.com/v1/forecast"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'San Francisco, CA'. Expected one of ['Boston, MA']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_current_weather": {
+                  "location": "San Francisco, CA",
+                  "unit": "celsius"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_weather": {
+                  "location": [
+                    "Boston, MA"
+                  ],
+                  "unit": [
+                    "",
+                    "fahrenheit"
+                  ],
+                  "url": [
+                    "",
+                    "https://api.open-meteo.com/v1/forecast"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_current_weather': {'location': 'Boston, MA', 'unit': 'celsius'}}, {'get_current_weather': {'location': 'San Francisco, CA', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_parallel_6-3-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'unit': 'celsius'. Expected one of ['', 'fahrenheit']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_snow_report": {
+                  "location": "Paris, France",
+                  "unit": "celsius"
+                }
+              },
+              "possible_answer_item": {
+                "get_snow_report": {
+                  "location": [
+                    "Paris, France"
+                  ],
+                  "unit": [
+                    "",
+                    "fahrenheit"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'Bordeaux, France'. Expected one of ['Paris, France']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_snow_report": {
+                  "location": "Bordeaux, France",
+                  "unit": "celsius"
+                }
+              },
+              "possible_answer_item": {
+                "get_snow_report": {
+                  "location": [
+                    "Paris, France"
+                  ],
+                  "unit": [
+                    "",
+                    "fahrenheit"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_snow_report': {'location': 'Paris, France', 'unit': 'celsius'}}, {'get_snow_report': {'location': 'Bordeaux, France', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_parallel_9-5-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'get_aws_pricing': {'memory': 2, 'cpu': 'single', 'region': 'us-east-1', 'operating_system': 'Linux'}}]"
+      },
+      {
+        "id": "live_parallel_10-6-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'adults'. Expected type integer, got str. Parameter value: '2'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "hotel_booking_book": {
+                  "hotel_name": "Sheraton Hotel",
+                  "location": "New York, NY",
+                  "check_in": "2022-05-01",
+                  "check_out": "2022-05-05",
+                  "adults": "2",
+                  "children": "1"
+                }
+              },
+              "possible_answer_item": {
+                "hotel_booking_book": {
+                  "hotel_name": [
+                    "Sheraton Hotel",
+                    "Sheraton",
+                    "Hotel Sheraton"
+                  ],
+                  "location": [
+                    "New York, NY"
+                  ],
+                  "check_in": [
+                    "2022-05-01"
+                  ],
+                  "check_out": [
+                    "2022-05-05"
+                  ],
+                  "adults": [
+                    2
+                  ],
+                  "children": [
+                    1
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'hotel_name': 'Marriott'. Expected one of ['Sheraton Hotel', 'Sheraton', 'Hotel Sheraton']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "hotel_booking_book": {
+                  "hotel_name": "Marriott",
+                  "location": "Los Angeles, CA",
+                  "check_in": "2022-06-01",
+                  "check_out": "2022-06-10",
+                  "adults": "1",
+                  "children": "2"
+                }
+              },
+              "possible_answer_item": {
+                "hotel_booking_book": {
+                  "hotel_name": [
+                    "Sheraton Hotel",
+                    "Sheraton",
+                    "Hotel Sheraton"
+                  ],
+                  "location": [
+                    "New York, NY"
+                  ],
+                  "check_in": [
+                    "2022-05-01"
+                  ],
+                  "check_out": [
+                    "2022-05-05"
+                  ],
+                  "adults": [
+                    2
+                  ],
+                  "children": [
+                    1
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'hotel_booking_book': {'hotel_name': 'Sheraton Hotel', 'location': 'New York, NY', 'check_in': '2022-05-01', 'check_out': '2022-05-05', 'adults': '2', 'children': '1'}}, {'hotel_booking_book': {'hot"
+      },
+      {
+        "id": "live_parallel_11-7-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'log_food': {'food_name': 'frozen mango', 'portion_amount': 8, 'portion_unit': 'piece', 'meal_type': 'snack', 'log_date': '2023-03-09T14:30:00Z'}}, {'log_food': {'food_name': 'pepperoni pizza', 'por"
+      },
+      {
+        "id": "live_parallel_12-8-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2, 3, 4, 5] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'portion_amount'. Expected type float, got str. Parameter value: '12'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "log_food": {
+                  "food_name": "iced coffee",
+                  "portion_amount": "12",
+                  "portion_unit": "ounces",
+                  "meal_name": "breakfast"
+                }
+              },
+              "possible_answer_item": {
+                "log_food": {
+                  "food_name": [
+                    "iced coffee"
+                  ],
+                  "portion_amount": [
+                    12.0
+                  ],
+                  "portion_unit": [
+                    "ounces"
+                  ],
+                  "meal_name": [
+                    "breakfast"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'food_name': 'banana'. Expected one of ['iced coffee']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "log_food": {
+                  "food_name": "banana",
+                  "portion_amount": "1",
+                  "portion_unit": "piece",
+                  "meal_name": "breakfast"
+                }
+              },
+              "possible_answer_item": {
+                "log_food": {
+                  "food_name": [
+                    "iced coffee"
+                  ],
+                  "portion_amount": [
+                    12.0
+                  ],
+                  "portion_unit": [
+                    "ounces"
+                  ],
+                  "meal_name": [
+                    "breakfast"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Invalid value for parameter 'food_name': 'quesadilla'. Expected one of ['iced coffee']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "log_food": {
+                  "food_name": "quesadilla",
+                  "portion_amount": "1",
+                  "meal_name": "lunch"
+                }
+              },
+              "possible_answer_item": {
+                "log_food": {
+                  "food_name": [
+                    "iced coffee"
+                  ],
+                  "portion_amount": [
+                    12.0
+                  ],
+                  "portion_unit": [
+                    "ounces"
+                  ],
+                  "meal_name": [
+                    "breakfast"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 3": {
+              "sub_error": [
+                "Invalid value for parameter 'food_name': 'asparagus'. Expected one of ['iced coffee']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "log_food": {
+                  "food_name": "asparagus",
+                  "portion_amount": "4",
+                  "portion_unit": "ounces",
+                  "meal_name": "breakfast"
+                }
+              },
+              "possible_answer_item": {
+                "log_food": {
+                  "food_name": [
+                    "iced coffee"
+                  ],
+                  "portion_amount": [
+                    12.0
+                  ],
+                  "portion_unit": [
+                    "ounces"
+                  ],
+                  "meal_name": [
+                    "breakfast"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 4": {
+              "sub_error": [
+                "Invalid value for parameter 'food_name': 'eggs'. Expected one of ['iced coffee']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "log_food": {
+                  "food_name": "eggs",
+                  "portion_amount": "2",
+                  "portion_unit": "pieces",
+                  "meal_name": "breakfast"
+                }
+              },
+              "possible_answer_item": {
+                "log_food": {
+                  "food_name": [
+                    "iced coffee"
+                  ],
+                  "portion_amount": [
+                    12.0
+                  ],
+                  "portion_unit": [
+                    "ounces"
+                  ],
+                  "meal_name": [
+                    "breakfast"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 5": {
+              "sub_error": [
+                "Invalid value for parameter 'food_name': 'gluten free bread'. Expected one of ['iced coffee']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "log_food": {
+                  "food_name": "gluten free bread",
+                  "portion_amount": "1",
+                  "portion_unit": "piece",
+                  "meal_name": "breakfast"
+                }
+              },
+              "possible_answer_item": {
+                "log_food": {
+                  "food_name": [
+                    "iced coffee"
+                  ],
+                  "portion_amount": [
+                    12.0
+                  ],
+                  "portion_unit": [
+                    "ounces"
+                  ],
+                  "meal_name": [
+                    "breakfast"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'log_food': {'food_name': 'iced coffee', 'portion_amount': '12', 'portion_unit': 'ounces', 'meal_name': 'breakfast'}}, {'log_food': {'food_name': 'banana', 'portion_amount': '1', 'portion_unit': 'pi"
+      },
+      {
+        "id": "live_parallel_13-9-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'unit': 'celsius'. Expected one of ['', 'fahrenheit']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_current_weather": {
+                  "location": "Boston, MA",
+                  "unit": "celsius"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_weather": {
+                  "location": [
+                    "Boston, MA"
+                  ],
+                  "unit": [
+                    "",
+                    "fahrenheit"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': 'San Francisco, CA'. Expected one of ['Boston, MA']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_current_weather": {
+                  "location": "San Francisco, CA",
+                  "unit": "celsius"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_weather": {
+                  "location": [
+                    "Boston, MA"
+                  ],
+                  "unit": [
+                    "",
+                    "fahrenheit"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_current_weather': {'location': 'Boston, MA', 'unit': 'celsius'}}, {'get_current_weather': {'location': 'San Francisco, CA', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_parallel_15-11-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'cmd_controller.execute': {'command': 'dir C:', 'unit': 'N/A'}}]"
+      }
+    ]
+  },
+  "live_parallel_multiple": {
+    "total": 24,
+    "correct": 7,
+    "wrong": 17,
+    "parse_errors": 0,
+    "accuracy": 29.2,
+    "errors": [
+      {
+        "id": "live_parallel_multiple_0-0-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'ChaFod': {'foodItem': 'Caesar salad', 'removeIngredients': 'anchovies'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_1-1-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'location': '\u4e2d\u56fd'. Expected one of ['Guangzhou, China']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_current_weather": {
+                  "location": "\u4e2d\u56fd",
+                  "unit": "metric"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_weather": {
+                  "location": [
+                    "Guangzhou, China"
+                  ],
+                  "unit": [
+                    "metric"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'location': '\u5e02\u5317\u5e02'. Expected one of ['Guangzhou, China']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_current_weather": {
+                  "location": "\u5e02\u5317\u5e02",
+                  "unit": "metric"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_weather": {
+                  "location": [
+                    "Guangzhou, China"
+                  ],
+                  "unit": [
+                    "metric"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_current_weather': {'location': '\u4e2d\u56fd', 'unit': 'metric'}}, {'get_current_weather': {'location': '\u5e02\u5317\u5e02', 'unit': 'metric'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_2-2-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'ControlAppliance.execute': {'command': '\ud655\uc778, \uc5d0\uc5b4\ucee8, \uc2e4\ud589'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_3-2-1",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1, 2] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'command': '\uc5d0\uc5b4\ucee8, \ub2e4\uc6a9\ub3c4\uc2e4, \uc2e4\ud589'. Expected one of ['\uac70\uc2e4, \uc5d0\uc5b4\ucee8, \uc2e4\ud589']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "ControlAppliance.execute": {
+                  "command": "\uc5d0\uc5b4\ucee8, \ub2e4\uc6a9\ub3c4\uc2e4, \uc2e4\ud589"
+                }
+              },
+              "possible_answer_item": {
+                "ControlAppliance.execute": {
+                  "command": [
+                    "\uac70\uc2e4, \uc5d0\uc5b4\ucee8, \uc2e4\ud589"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'ControlAppliance.execute' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "HNA_NEWS.search": {
+                  "keyword": "Imjin War",
+                  "category": "History",
+                  "date_range": "null",
+                  "sort_by": "relevance",
+                  "language": "EN"
+                }
+              },
+              "possible_answer_item": {
+                "ControlAppliance.execute": {
+                  "command": [
+                    "\uac70\uc2e4, \uc5d0\uc5b4\ucee8, \uc2e4\ud589"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'OpenWeatherMap.get_current_weather': {'location': 'Seoul, South Korea', 'units': 'metric'}}, {'ControlAppliance.execute': {'command': '\uc5d0\uc5b4\ucee8, \ub2e4\uc6a9\ub3c4\uc2e4, \uc2e4\ud589'}}, {'HNA_NEWS.search': {'keyword': 'Imjin War',"
+      },
+      {
+        "id": "live_parallel_multiple_4-3-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'get_news_report': {'location': 'Paris, France', 'category': 'Technology', 'language': 'en'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_8-7-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'clone_repo': {'repo_url': 'git@github.com:zelarhq/nodejs-welcome.git'}}, {'analyse_repo_contents': {'directory_name': '.'}}, {'create_a_docker_file': {'directory_name': 'nodejs-welcome'}}, {'create"
+      },
+      {
+        "id": "live_parallel_multiple_9-8-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'prompt': 'significant events, news articles, and developments since October 2021'. Expected one of ['significant events, news articles, and developments that since October 2021']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "search_engine.query": {
+                  "prompt": "significant events, news articles, and developments since October 2021",
+                  "include_after_year": true
+                }
+              },
+              "possible_answer_item": {
+                "search_engine.query": {
+                  "prompt": [
+                    "significant events, news articles, and developments that since October 2021"
+                  ],
+                  "include_after_year": [
+                    true
+                  ],
+                  "source": [
+                    "",
+                    "Google"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'search_engine.query' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "generate_image": {
+                  "prompt": "a digital painting of a masked woman with bright peacock feathers, complex and elegant, with green highlighted lines and complex patterns, reminiscent of cyberpunk Alphonse Mucha",
+                  "resolution": "1280x720",
+                  "color_mode": "RGB",
+                  "image_quality": 80
+                }
+              },
+              "possible_answer_item": {
+                "search_engine.query": {
+                  "prompt": [
+                    "significant events, news articles, and developments that since October 2021"
+                  ],
+                  "include_after_year": [
+                    true
+                  ],
+                  "source": [
+                    "",
+                    "Google"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'search_engine.query': {'prompt': 'significant events, news articles, and developments since October 2021', 'include_after_year': True}}, {'generate_image': {'prompt': 'a digital painting of a maske"
+      },
+      {
+        "id": "live_parallel_multiple_10-9-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'recall_memory_search': {'query': 'Shishir', 'page': '0', 'request_heartbeat': 'true'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_11-10-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'get_relevant_classes': {'search_string': 'CellResult', 'case_sensitive': False, 'include_subdirectories': True}}, {'get_class_info': {'class_name': 'AbstractCellHandler', 'include_private': True}}]"
+      },
+      {
+        "id": "live_parallel_multiple_12-10-1",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'get_class_info': {'class_name': 'Weather', 'include_private': False}}]"
+      },
+      {
+        "id": "live_parallel_multiple_13-11-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'a': 36. Expected one of [48]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "math_gcd": {
+                  "a": 36,
+                  "b": 48
+                }
+              },
+              "possible_answer_item": {
+                "math_gcd": {
+                  "a": [
+                    48
+                  ],
+                  "b": [
+                    36
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'math_gcd' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "estimate_derivative": {
+                  "function": "lambda x: x**2",
+                  "x": 5,
+                  "dx": 0.0001,
+                  "method": "central"
+                }
+              },
+              "possible_answer_item": {
+                "math_gcd": {
+                  "a": [
+                    48
+                  ],
+                  "b": [
+                    36
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'math_gcd': {'a': 36, 'b': 48}}, {'estimate_derivative': {'function': 'lambda x: x**2', 'x': 5, 'dx': 0.0001, 'method': 'central'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_14-12-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'a': 36. Expected one of [48]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "math_gcd": {
+                  "a": 36,
+                  "b": 48
+                }
+              },
+              "possible_answer_item": {
+                "math_gcd": {
+                  "a": [
+                    48
+                  ],
+                  "b": [
+                    36
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'math_gcd' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "estimate_derivative": {
+                  "function": "lambda x: x**2",
+                  "x": 5,
+                  "dx": 0.001,
+                  "method": "central"
+                }
+              },
+              "possible_answer_item": {
+                "math_gcd": {
+                  "a": [
+                    48
+                  ],
+                  "b": [
+                    36
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'math_gcd': {'a': 36, 'b': 48}}, {'estimate_derivative': {'function': 'lambda x: x**2', 'x': 5, 'dx': 0.001, 'method': 'central'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_16-14-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'unit': 'celsius'. Expected one of ['', 'fahrenheit']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_current_weather": {
+                  "location": "Queenstown, Singapore",
+                  "unit": "celsius"
+                }
+              },
+              "possible_answer_item": {
+                "get_current_weather": {
+                  "location": [
+                    "Queenstown, Singapore"
+                  ],
+                  "unit": [
+                    "",
+                    "fahrenheit"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_area_of_square': {'size': 5}}, {'get_current_weather': {'location': 'Queenstown, Singapore', 'unit': 'celsius'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_17-15-0",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Incorrect type for parameter 'degrees'. Expected type integer, got str. Parameter value: '20'."
+              ],
+              "sub_error_type": "type_error:simple",
+              "model_output_item": {
+                "rotateImageAction": {
+                  "degrees": "20",
+                  "image_format": "JPEG",
+                  "keep_original": "false"
+                }
+              },
+              "possible_answer_item": {
+                "rotateImageAction": {
+                  "degrees": [
+                    20
+                  ],
+                  "image_format": [
+                    "",
+                    "JPEG"
+                  ],
+                  "keep_original": [
+                    "",
+                    true
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'rotateImageAction' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "flipImageAction": {
+                  "flip_direction": "horizontal"
+                }
+              },
+              "possible_answer_item": {
+                "rotateImageAction": {
+                  "degrees": [
+                    20
+                  ],
+                  "image_format": [
+                    "",
+                    "JPEG"
+                  ],
+                  "keep_original": [
+                    "",
+                    true
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'rotateImageAction': {'degrees': '20', 'image_format': 'JPEG', 'keep_original': 'false'}}, {'flipImageAction': {'flip_direction': 'horizontal'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_18-16-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'Events_3_FindEvents': {'event_type': 'Music', 'city': 'San Diego, CA', 'date': '2023-03-01'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_19-16-1",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'Events_3_FindEvents': {'event_type': 'Music', 'city': 'Los Angeles', 'date': '2023-03-10'}}]"
+      },
+      {
+        "id": "live_parallel_multiple_23-20-0",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'user.mandates': {'name': 'parath', 'status': 'pending'}}, {'user.mandates': {'name': 'bhanu', 'status': 'active'}}]"
+      }
+    ]
+  },
+  "live_irrelevance": {
+    "total": 884,
+    "correct": 502,
+    "wrong": 382,
+    "parse_errors": 0,
+    "accuracy": 56.8,
+    "errors": []
+  }
+}

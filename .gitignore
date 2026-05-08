@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data (large files)
+data/raw/
+data/cache/
+data/hidden_states/
+data/finetune/*/train_*.jsonl
+/models/
+
+# Claude Code session lockfile
+.claude/
+*.h5
+
+# Artifacts
+*.pkl
+*.ckpt
+*.pt
+*.safetensors
+wandb/
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Third party clones
+third_party/

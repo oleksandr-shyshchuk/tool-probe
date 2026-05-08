@@ -1,0 +1,95 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "layer": 26,
+  "template": "sysprompt",
+  "device": "cuda",
+  "results": {
+    "short": {
+      "seq_len": 201,
+      "probe_ms": {
+        "mean": 21.23,
+        "median": 20.86,
+        "std": 0.53,
+        "p95": 22.21,
+        "p99": 22.66,
+        "min": 20.8,
+        "max": 22.85,
+        "prompt_tokens": 201,
+        "n_runs": 50,
+        "warmup": 10
+      },
+      "gen_ms": {
+        "mean": 295.66,
+        "median": 295.52,
+        "std": 1.57,
+        "p95": 298.17,
+        "p99": 300.23,
+        "min": 293.36,
+        "max": 300.85,
+        "prompt_tokens": 201,
+        "generate_max_tokens": 128,
+        "n_runs": 25,
+        "warmup": 5
+      },
+      "speedup_median": 14.2
+    },
+    "medium": {
+      "seq_len": 342,
+      "probe_ms": {
+        "mean": 28.47,
+        "median": 28.41,
+        "std": 0.18,
+        "p95": 28.87,
+        "p99": 29.19,
+        "min": 28.37,
+        "max": 29.24,
+        "prompt_tokens": 342,
+        "n_runs": 50,
+        "warmup": 10
+      },
+      "gen_ms": {
+        "mean": 538.46,
+        "median": 538.37,
+        "std": 0.64,
+        "p95": 539.32,
+        "p99": 539.43,
+        "min": 536.91,
+        "max": 539.46,
+        "prompt_tokens": 342,
+        "generate_max_tokens": 128,
+        "n_runs": 25,
+        "warmup": 5
+      },
+      "speedup_median": 19.0
+    },
+    "long": {
+      "seq_len": 2048,
+      "probe_ms": {
+        "mean": 134.83,
+        "median": 134.42,
+        "std": 0.61,
+        "p95": 135.82,
+        "p99": 136.41,
+        "min": 134.31,
+        "max": 136.64,
+        "prompt_tokens": 2048,
+        "n_runs": 50,
+        "warmup": 10
+      },
+      "gen_ms": {
+        "mean": 1391.44,
+        "median": 1391.03,
+        "std": 1.0,
+        "p95": 1393.21,
+        "p99": 1393.29,
+        "min": 1390.09,
+        "max": 1393.31,
+        "prompt_tokens": 2048,
+        "generate_max_tokens": 128,
+        "n_runs": 25,
+        "warmup": 5
+      },
+      "speedup_median": 10.3
+    }
+  }
+}

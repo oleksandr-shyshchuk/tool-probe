@@ -1,0 +1,146 @@
+[
+  {
+    "id": "live_parallel_multiple_0-0-0",
+    "response": "<tool_call>\n{\"name\": \"ChaFod\", \"arguments\": {\"foodItem\": \"Caesar Salad\", \"removeIngredients\": \"anchovies\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"ChaDri.change_drink\", \"arguments\": {\"drink_id\": \"order123\", \"new_preferences\": {\"size\": \"large\", \"temperature\": \"hot\", \"sweetness_level\": \"regular\", \"milk_type\": \"almond\", \"special_instructions\": \"\"}}}\n</tool_call>",
+    "latency_ms": 1252.1,
+    "num_tokens": 100
+  },
+  {
+    "id": "live_parallel_multiple_1-1-0",
+    "response": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Guangzhou, China\", \"unit\": \"metric\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Beijing, China\", \"unit\": \"metric\"}}\n</tool_call>",
+    "latency_ms": 779.0,
+    "num_tokens": 61
+  },
+  {
+    "id": "live_parallel_multiple_2-2-0",
+    "response": "<tool_call>\n{\"name\": \"ControlAppliance.execute\", \"arguments\": {\"command\": \"\uac70\uc2e4, \uc5d0\uc5b4\ucee8, \uc2e4\ud589\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"ControlAppliance.execute\", \"arguments\": {\"command\": \"\uce68\uc2e4, \uacf5\uae30\uccad\uc815\uae30, \uc911\uc9c0\"}}\n</tool_call>",
+    "latency_ms": 783.0,
+    "num_tokens": 61
+  },
+  {
+    "id": "live_parallel_multiple_3-2-1",
+    "response": "<tool_call>\n{\"name\": \"OpenWeatherMap.get_current_weather\", \"arguments\": {\"location\": \"Seoul, South Korea\", \"units\": \"metric\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"ControlAppliance.execute\", \"arguments\": {\"command\": \"\uac70\uc2e4, \uc5d0\uc5b4\ucee8, \ub0c9\ubc29 \uc2e4\ud589\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"HNA_WQA.search\", \"arguments\": {\"keyword\": \"Imjin War\", \"language\": \"EN\", \"max_results\": 5}}\n</tool_call>",
+    "latency_ms": 1319.5,
+    "num_tokens": 105
+  },
+  {
+    "id": "live_parallel_multiple_4-3-0",
+    "response": "<tool_call>\n{\"name\": \"get_news_report\", \"arguments\": {\"location\": \"Paris, France\", \"category\": \"Technology\", \"language\": \"en\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_news_report\", \"arguments\": {\"location\": \"Letterkenny, Ireland\", \"category\": \"Technology\", \"language\": \"en\"}}\n</tool_call>",
+    "latency_ms": 876.0,
+    "num_tokens": 72
+  },
+  {
+    "id": "live_parallel_multiple_5-4-0",
+    "response": "<tool_call>\n{\"name\": \"get_news_report\", \"arguments\": {\"location\": \"Paris, France\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Letterkenny, Ireland\", \"unit\": \"celsius\"}}\n</tool_call>",
+    "latency_ms": 662.3,
+    "num_tokens": 55
+  },
+  {
+    "id": "live_parallel_multiple_6-5-0",
+    "response": "<tool_call>\n{\"name\": \"get_interviewer_list\", \"arguments\": {\"skill\": \"Python\", \"experience_level\": \"Mid-Level\", \"availability\": true}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_interviewer_list\", \"arguments\": {\"skill\": \"Java\", \"experience_level\": \"Mid-Level\", \"availability\": true}}\n</tool_call>",
+    "latency_ms": 862.7,
+    "num_tokens": 72
+  },
+  {
+    "id": "live_parallel_multiple_7-6-0",
+    "response": "<tool_call>\n{\"name\": \"get_aws_pricing\", \"arguments\": {\"memory\": 4, \"cpu\": 2}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_gcp_pricing\", \"arguments\": {\"memory_gb\": 4, \"cpu_count\": 2}}\n</tool_call>",
+    "latency_ms": 757.2,
+    "num_tokens": 60
+  },
+  {
+    "id": "live_parallel_multiple_8-7-0",
+    "response": "<tool_call>\n{\"name\": \"clone_repo\", \"arguments\": {\"repo_url\": \"git@github.com:zelarhq/nodejs-welcome.git\", \"destination\": \".\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"analyse_repo_contents\", \"arguments\": {\"directory_name\": \"nodejs-welcome\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"create_a_docker_file\", \"arguments\": {\"directory_name\": \"nodejs-welcome\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"create_kubernetes_yaml_file\", \"arguments\": {\"directory_name\": \"nodejs-welcome\", \"replicas\": 3, \"port\": 8080, \"service_type\": \"LoadBalancer\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"push_git_changes_to_github\", \"arguments\": {\"directory_name\": \"nodejs-welcome\", \"commit_message\": \"Initial setup for nodejs-welcome\", \"branch_name\": \"main\", \"force_push\": false}}\n</tool_call>",
+    "latency_ms": 2357.8,
+    "num_tokens": 196
+  },
+  {
+    "id": "live_parallel_multiple_9-8-0",
+    "response": "<tool_call>\n{\"name\": \"search_engine.query\", \"arguments\": {\"prompt\": \"significant events, news articles, and developments since October 2021\", \"include_after_year\": true}}\n</tool_call>\n<tool_call>\n{\"name\": \"generate_image\", \"arguments\": {\"prompt\": \"a digital painting of a masked woman with bright peacock feathers, complex and elegant, with green highlighted lines and complex patterns, reminiscent of cyberpunk Alphonse Mucha's style.\", \"resolution\": \"1920x1080\", \"color_mode\": \"RGB\", \"image_quality\": 100}}\n</tool_call>",
+    "latency_ms": 1590.0,
+    "num_tokens": 127
+  },
+  {
+    "id": "live_parallel_multiple_10-9-0",
+    "response": "<tool_call>\n{\"name\": \"recall_memory_search\", \"arguments\": {\"query\": \"Shishir birthday\", \"request_heartbeat\": true}}\n</tool_call>",
+    "latency_ms": 451.3,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_parallel_multiple_11-10-0",
+    "response": "<tool_call>\n{\"name\": \"get_relevant_classes\", \"arguments\": {\"search_string\": \"CellResult\", \"include_subdirectories\": true}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_signature\", \"arguments\": {\"class_name\": \"AbstractCellHandler\", \"method_name\": \"setCellValue\", \"include_private\": false}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_signature\", \"arguments\": {\"class_name\": \"AbstractCellHandler\", \"method_name\": \"getCellValue\", \"include_private\": false}}\n</tool_call>",
+    "latency_ms": 1214.2,
+    "num_tokens": 104
+  },
+  {
+    "id": "live_parallel_multiple_12-10-1",
+    "response": "<tool_call>\n{\"name\": \"get_class_info\", \"arguments\": {\"class_name\": \"Weather\", \"include_private\": true}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_signature\", \"arguments\": {\"class_name\": \"Weather\", \"method_name\": \"get_weather\", \"include_private\": true}}\n</tool_call>",
+    "latency_ms": 750.9,
+    "num_tokens": 63
+  },
+  {
+    "id": "live_parallel_multiple_13-11-0",
+    "response": "<tool_call>\n{\"name\": \"math_gcd\", \"arguments\": {\"a\": 36, \"b\": 48}}\n</tool_call>\n<tool_call>\n{\"name\": \"estimate_derivative\", \"arguments\": {\"function\": \"lambda x: x ** 2\", \"x\": 5, \"dx\": 0.0001, \"method\": \"central\"}}\n</tool_call>",
+    "latency_ms": 956.3,
+    "num_tokens": 78
+  },
+  {
+    "id": "live_parallel_multiple_14-12-0",
+    "response": "<tool_call>\n{\"name\": \"math_gcd\", \"arguments\": {\"a\": 36, \"b\": 48}}\n</tool_call>\n<tool_call>\n{\"name\": \"estimate_derivative\", \"arguments\": {\"function\": \"lambda x: x ** 2\", \"x\": 5, \"dx\": 0.001, \"method\": \"central\"}}\n</tool_call>",
+    "latency_ms": 946.2,
+    "num_tokens": 77
+  },
+  {
+    "id": "live_parallel_multiple_15-13-0",
+    "response": "<tool_call>\n{\"name\": \"sum\", \"arguments\": {\"a\": 1, \"b\": 2}}\n</tool_call>\n<tool_call>\n{\"name\": \"getCurrentTime\", \"arguments\": {\"timezone\": \"Europe/Berlin\", \"include_date\": true}}\n</tool_call>",
+    "latency_ms": 659.0,
+    "num_tokens": 54
+  },
+  {
+    "id": "live_parallel_multiple_16-14-0",
+    "response": "<tool_call>\n{\"name\": \"get_area_of_square\", \"arguments\": {\"size\": 5}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Queenstown Singapore\"}}\n</tool_call>",
+    "latency_ms": 550.6,
+    "num_tokens": 45
+  },
+  {
+    "id": "live_parallel_multiple_17-15-0",
+    "response": "<tool_call>\n{\"name\": \"rotateImageAction\", \"arguments\": {\"degrees\": 20}}\n</tool_call>\n<tool_call>\n{\"name\": \"flipImageAction\", \"arguments\": {\"flip_direction\": \"horizontal\"}}\n</tool_call>",
+    "latency_ms": 555.1,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_parallel_multiple_18-16-0",
+    "response": "<tool_call>\n{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"San Diego, CA\", \"date\": \"2023-03-01\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Theater\", \"city\": \"San Diego, CA\", \"date\": \"2023-03-01\"}}\n</tool_call>",
+    "latency_ms": 1202.8,
+    "num_tokens": 97
+  },
+  {
+    "id": "live_parallel_multiple_19-16-1",
+    "response": "<tool_call>\n{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"Los Angeles, CA\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Theater\", \"city\": \"Los Angeles, CA\"}}\n</tool_call>",
+    "latency_ms": 860.6,
+    "num_tokens": 67
+  },
+  {
+    "id": "live_parallel_multiple_20-17-0",
+    "response": "<tool_call>\n{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"New York, NY\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"Buses_3_FindBus\", \"arguments\": {\"from_city\": \"Boston, MA\", \"to_city\": \"New York, NY\", \"departure_date\": \"2023-05-21\", \"num_passengers\": 2, \"category\": \"direct\"}}\n</tool_call>",
+    "latency_ms": 1295.0,
+    "num_tokens": 100
+  },
+  {
+    "id": "live_parallel_multiple_21-18-0",
+    "response": "<tool_call>\n{\"name\": \"Services_1_FindProvider\", \"arguments\": {\"city\": \"Sunnyvale, CA\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"Services_1.BookAppointment\", \"arguments\": {\"stylist_name\": \"Elegant Styles\", \"appointment_time\": \"15:00\", \"appointment_date\": \"2023-05-10\"}}\n</tool_call>",
+    "latency_ms": 937.1,
+    "num_tokens": 81
+  },
+  {
+    "id": "live_parallel_multiple_22-19-0",
+    "response": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Boston, MA\", \"unit\": \"fahrenheit\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"San Francisco, CA\", \"unit\": \"fahrenheit\"}}\n</tool_call>",
+    "latency_ms": 767.6,
+    "num_tokens": 61
+  },
+  {
+    "id": "live_parallel_multiple_23-20-0",
+    "response": "<tool_call>\n{\"name\": \"user.mandates\", \"arguments\": {\"name\": \"parath\", \"status\": \"pending\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"user.mandates\", \"arguments\": {\"name\": \"parath\", \"status\": \"active\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"user.mandates\", \"arguments\": {\"name\": \"bhanu\", \"status\": \"pending\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"user.mandates\", \"arguments\": {\"name\": \"bhanu\", \"status\": \"active\"}}\n</tool_call>",
+    "latency_ms": 1339.1,
+    "num_tokens": 118
+  }
+]

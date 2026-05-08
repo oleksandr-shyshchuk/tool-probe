@@ -1,0 +1,4700 @@
+[
+  {
+    "id": "simple_python_0",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_triangle_area\", \"arguments\": {\"base\": 10, \"height\": 5, \"unit\": \"units\"}}",
+    "latency_ms": 339.8,
+    "num_tokens": 30
+  },
+  {
+    "id": "simple_python_3",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"algebra.quadratic_roots\", \"arguments\": {\"a\": 1, \"b\": -3, \"c\": 2}}",
+    "latency_ms": 362.6,
+    "num_tokens": 33
+  },
+  {
+    "id": "simple_python_20",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"math.hcf\", \"arguments\": {\"number1\": 36, \"number2\": 24}}",
+    "latency_ms": 286.1,
+    "num_tokens": 26
+  },
+  {
+    "id": "simple_python_29",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_final_speed\", \"arguments\": {\"initial_speed\": 0, \"time\": 5, \"gravity\": -9.81}}",
+    "latency_ms": 367.7,
+    "num_tokens": 33
+  },
+  {
+    "id": "simple_python_34",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"travel_itinerary_generator\", \"arguments\": {\"destination\": \"Tokyo\", \"days\": 7, \"daily_budget\": 100, \"exploration_type\": \"nature\"}}",
+    "latency_ms": 453.5,
+    "num_tokens": 41
+  },
+  {
+    "id": "simple_python_37",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"route.estimate_time\", \"arguments\": {\"start_location\": \"San Francisco\", \"end_location\": \"Los Angeles\", \"stops\": [\"Santa Barbara\", \"Monterey\"]}}",
+    "latency_ms": 459.8,
+    "num_tokens": 42
+  },
+  {
+    "id": "simple_python_38",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_electrostatic_potential\", \"arguments\": {\"charge1\": 1e-9, \"charge2\": 2e-9, \"distance\": 0.05, \"constant\": \"\"}}",
+    "latency_ms": 533.9,
+    "num_tokens": 49
+  },
+  {
+    "id": "simple_python_45",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"thermo.calculate_energy\", \"arguments\": {\"mass\": 100, \"phase_transition\": \"vaporization\", \"substance\": \"water\"}}",
+    "latency_ms": 384.5,
+    "num_tokens": 35
+  },
+  {
+    "id": "simple_python_62",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"analyze_dna_sequence\", \"arguments\": {\"sequence\": \"AGTCGATCGAACGTACGTACG\", \"reference_sequence\": \"AGTCCATCGAACGTACGTACG\", \"mutation_type\": \"substitution\"}}",
+    "latency_ms": 587.9,
+    "num_tokens": 54
+  },
+  {
+    "id": "simple_python_66",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"ecology_data.precipitation_stats\", \"arguments\": {\"location\": \"Amazon rainforest\", \"time_frame\": \"six_months\"}}",
+    "latency_ms": 363.9,
+    "num_tokens": 33
+  },
+  {
+    "id": "simple_python_82",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_average\", \"arguments\": {\"numbers\": [12, 15, 18, 20, 21, 26, 30]}}",
+    "latency_ms": 396.5,
+    "num_tokens": 36
+  },
+  {
+    "id": "simple_python_83",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_distance\", \"arguments\": {\"coord1\": (33.4484, -112.0740), \"coord2\": (34.0522, -118.2437), \"unit\": \"miles\"}}",
+    "latency_ms": 557.4,
+    "num_tokens": 50
+  },
+  {
+    "id": "simple_python_90",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"employee.fetch_data\", \"arguments\": {\"company_name\": \"ABC Ltd.\", \"employee_id\": 345, \"data_field\": [\"Personal Info\", \"Job History\"]}}",
+    "latency_ms": 441.4,
+    "num_tokens": 40
+  },
+  {
+    "id": "simple_python_99",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"plot_sine_wave\", \"arguments\": {\"start_range\": 0.0, \"end_range\": 2.0, \"frequency\": 5, \"amplitude\": \"\", \"phase_shift\": \"\"}}",
+    "latency_ms": 527.6,
+    "num_tokens": 48
+  },
+  {
+    "id": "simple_python_101",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_speed\", \"arguments\": {\"distance\": 450, \"time\": 20, \"to_unit\": \"km/h\"}}",
+    "latency_ms": 343.3,
+    "num_tokens": 31
+  },
+  {
+    "id": "simple_python_109",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"random_forest.train\", \"arguments\": {\"n_estimators\": 100, \"max_depth\": 5, \"data\": my_data}}",
+    "latency_ms": 362.9,
+    "num_tokens": 33
+  },
+  {
+    "id": "simple_python_114",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"prob_dist.binomial\", \"arguments\": {\"trials\": 10, \"successes\": 5, \"p\": 0.5}}",
+    "latency_ms": 385.0,
+    "num_tokens": 35
+  },
+  {
+    "id": "simple_python_116",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"probabilities.calculate_single\", \"arguments\": {\"total_outcomes\": 52, \"event_outcomes\": 4, \"round\": \"\"}}",
+    "latency_ms": 375.2,
+    "num_tokens": 34
+  },
+  {
+    "id": "simple_python_123",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"hypothesis_testing.two_sample_t_test\", \"arguments\": {\"group1\": [12.4, 15.6, 11.2, 18.9], \"group2\": [10.5, 9.8, 15.2, 13.8], \"alpha\": 0.05}}",
+    "latency_ms": 794.9,
+    "num_tokens": 73
+  },
+  {
+    "id": "simple_python_127",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_NPV\", \"arguments\": {\"cash_flows\": [200, 300, 400, 500], \"discount_rate\": 0.1, \"initial_investment\": 2000}}",
+    "latency_ms": 513.5,
+    "num_tokens": 47
+  },
+  {
+    "id": "simple_python_133",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"finance.predict_future_value\", \"arguments\": {\"present_value\": 5000, \"annual_interest_rate\": 0.05, \"compounding_periods_per_year\": 12, \"time_years\": 3}}",
+    "latency_ms": 529.5,
+    "num_tokens": 48
+  },
+  {
+    "id": "simple_python_141",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_metal_price\", \"arguments\": {\"metal\": \"Gold\", \"measure\": \"ounce\"}}",
+    "latency_ms": 281.8,
+    "num_tokens": 25
+  },
+  {
+    "id": "simple_python_142",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_stock_price\", \"arguments\": {\"company_name\": \"Amazon\", \"date\": \"2022-03-11\", \"exchange\": \"NASDAQ\"}}",
+    "latency_ms": 402.9,
+    "num_tokens": 36
+  },
+  {
+    "id": "simple_python_146",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"stock_price\", \"arguments\": {\"company\": \"Amazon\", \"days\": 3, \"data_type\": \"Close\"}}",
+    "latency_ms": 330.6,
+    "num_tokens": 30
+  },
+  {
+    "id": "simple_python_147",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_stock_prices\", \"arguments\": {\"companies\": [\"Microsoft\", \"Google\"], \"duration\": \"2 weeks\"}}",
+    "latency_ms": 310.9,
+    "num_tokens": 28
+  },
+  {
+    "id": "simple_python_149",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_stock_price\", \"arguments\": {\"company_names\": [\"Apple\", \"Microsoft\"]}}",
+    "latency_ms": 254.1,
+    "num_tokens": 23
+  },
+  {
+    "id": "simple_python_153",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_compounded_interest\", \"arguments\": {\"principal\": 5000, \"rate\": 0.03, \"time\": 5, \"n\": 4}}",
+    "latency_ms": 443.9,
+    "num_tokens": 40
+  },
+  {
+    "id": "simple_python_172",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"legal_case.fetch\", \"arguments\": {\"case_id\": \"R vs Adams\", \"details\": true}}",
+    "latency_ms": 287.2,
+    "num_tokens": 26
+  },
+  {
+    "id": "simple_python_189",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"weather_forecast_detailed\", \"arguments\": {\"location\": \"New York\", \"days\": 3, \"details\": true}}",
+    "latency_ms": 354.1,
+    "num_tokens": 32
+  },
+  {
+    "id": "simple_python_190",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"park_information\", \"arguments\": {\"park_name\": \"Yellowstone National Park\", \"information\": [\"Elevation\", \"Area\"]}}",
+    "latency_ms": 352.0,
+    "num_tokens": 32
+  },
+  {
+    "id": "simple_python_200",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_emissions\", \"arguments\": {\"distance\": 12000, \"fuel_type\": \"gas\", \"fuel_efficiency\": 25.0, \"efficiency_reduction\": \"\"}}",
+    "latency_ms": 477.6,
+    "num_tokens": 43
+  },
+  {
+    "id": "simple_python_205",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_traffic_info\", \"arguments\": {\"start_location\": \"Boston\", \"end_location\": \"New York\", \"mode\": \"driving\"}}",
+    "latency_ms": 374.7,
+    "num_tokens": 34
+  },
+  {
+    "id": "simple_python_206",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"parks.find_nearby\", \"arguments\": {\"location\": \"London\", \"amenities\": [\"Tennis Court\"]}}",
+    "latency_ms": 333.4,
+    "num_tokens": 30
+  },
+  {
+    "id": "simple_python_209",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"public_library.find_nearby\", \"arguments\": {\"location\": \"Boston, MA\", \"facilities\": [\"Wi-Fi\", \"Fiction\"]}}",
+    "latency_ms": 385.7,
+    "num_tokens": 35
+  },
+  {
+    "id": "simple_python_214",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"event_finder.find_upcoming\", \"arguments\": {\"location\": \"New York, NY\", \"genre\": \"rock\", \"days_ahead\": \"\"}}",
+    "latency_ms": 397.8,
+    "num_tokens": 36
+  },
+  {
+    "id": "simple_python_218",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"patient.get_mri_report\", \"arguments\": {\"patient_id\": \"546382\", \"mri_type\": \"brain\", \"status\": \"concluded\"}}",
+    "latency_ms": 417.0,
+    "num_tokens": 37
+  },
+  {
+    "id": "simple_python_224",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"social_media_analytics.most_followed\", \"arguments\": {\"topic\": \"psychology\", \"sub_topics\": [\"behaviour\", \"group dynamics\"], \"region\": \"\"}}",
+    "latency_ms": 450.6,
+    "num_tokens": 41
+  },
+  {
+    "id": "simple_python_226",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_zodiac_compatibility\", \"arguments\": {\"sign1\": \"Aries\", \"sign2\": \"Gemini\", \"scale\": \"percentage\"}}",
+    "latency_ms": 397.7,
+    "num_tokens": 36
+  },
+  {
+    "id": "simple_python_246",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"science_history.get_discovery_details\", \"arguments\": {\"discovery\": \"Gravity\", \"method_used\": \"\"}}",
+    "latency_ms": 307.8,
+    "num_tokens": 28
+  },
+  {
+    "id": "simple_python_250",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_time_difference\", \"arguments\": {\"place1\": \"San Francisco\", \"place2\": \"Sydney\"}}",
+    "latency_ms": 308.2,
+    "num_tokens": 28
+  },
+  {
+    "id": "simple_python_251",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_earliest_reference\", \"arguments\": {\"name\": \"Jesus Christ\", \"source\": \"historical records\"}}",
+    "latency_ms": 319.3,
+    "num_tokens": 29
+  },
+  {
+    "id": "simple_python_269",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_compound_interest\", \"arguments\": {\"principle\": 10000, \"interest_rate\": 0.05, \"time\": 10, \"compounds_per_year\": 1}}",
+    "latency_ms": 493.2,
+    "num_tokens": 45
+  },
+  {
+    "id": "simple_python_274",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"museum_info\", \"arguments\": {\"museum_name\": \"Metropolitan Museum of Art\", \"info_type\": \"opening_hours\"}}",
+    "latency_ms": 350.8,
+    "num_tokens": 32
+  },
+  {
+    "id": "simple_python_280",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"find_instrument\", \"arguments\": {\"budget\": 1000, \"type\": \"acoustic\", \"make\": \"\"}}",
+    "latency_ms": 341.7,
+    "num_tokens": 31
+  },
+  {
+    "id": "simple_python_283",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"guitar_price.find\", \"arguments\": {\"model\": \"Gibson Les Paul\", \"condition\": \"Excellent\", \"location\": \"Chicago\"}}",
+    "latency_ms": 384.9,
+    "num_tokens": 35
+  },
+  {
+    "id": "simple_python_293",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"music_composer.create_mix\", \"arguments\": {\"scale\": \"C Major\", \"note_duration\": \"quarter\", \"track_length\": 180}}",
+    "latency_ms": 391.3,
+    "num_tokens": 35
+  },
+  {
+    "id": "simple_python_301",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_third_chord\", \"arguments\": {\"key\": \"C\", \"type\": \"major\"}}",
+    "latency_ms": 277.2,
+    "num_tokens": 25
+  },
+  {
+    "id": "simple_python_302",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_batting_average\", \"arguments\": {\"hits\": 180, \"at_bats\": 600, \"decimal_places\": 3}}",
+    "latency_ms": 387.1,
+    "num_tokens": 35
+  },
+  {
+    "id": "simple_python_312",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"player_statistic\", \"arguments\": {\"player_name\": \"Ronaldo\", \"year\": 2021, \"team_name\": \"\"}}",
+    "latency_ms": 376.8,
+    "num_tokens": 34
+  },
+  {
+    "id": "simple_python_326",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_team_score\", \"arguments\": {\"team_name\": \"Los Angeles Lakers\", \"league\": \"NBA\", \"include_player_stats\": true}}",
+    "latency_ms": 395.8,
+    "num_tokens": 35
+  },
+  {
+    "id": "simple_python_327",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"sports_team.get_schedule\", \"arguments\": {\"team_name\": \"Manchester United\", \"num_of_games\": 6, \"league\": \"Premier League\", \"location\": \"\"}}",
+    "latency_ms": 465.8,
+    "num_tokens": 42
+  },
+  {
+    "id": "simple_python_332",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"chess.rating\", \"arguments\": {\"player_name\": \"Magnus Carlsen\", \"variant\": \"classical\"}}",
+    "latency_ms": 320.2,
+    "num_tokens": 29
+  },
+  {
+    "id": "simple_python_333",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"detailed_weather_forecast\", \"arguments\": {\"location\": \"London\", \"days\": 3, \"details\": [\"high_low_temperature\", \"humidity\", \"precipitation\"]}}",
+    "latency_ms": 470.8,
+    "num_tokens": 43
+  },
+  {
+    "id": "simple_python_342",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"game_list.get_games\", \"arguments\": {\"release_year\": 2019, \"multiplayer\": true, \"ESRB_rating\": \"Everyone\"}}",
+    "latency_ms": 385.8,
+    "num_tokens": 35
+  },
+  {
+    "id": "simple_python_343",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"game_stats.fetch_player_statistics\", \"arguments\": {\"game\": \"Zelda\", \"username\": \"Sam\", \"platform\": \"Switch\"}}",
+    "latency_ms": 362.5,
+    "num_tokens": 33
+  },
+  {
+    "id": "simple_python_353",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"find_recipes\", \"arguments\": {\"diet\": \"gluten-free\", \"meal_type\": \"dinner\", \"ingredients\": \"\"}}",
+    "latency_ms": 365.5,
+    "num_tokens": 33
+  },
+  {
+    "id": "simple_python_354",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_vegan_recipe\", \"arguments\": {\"dish_type\": \"soup\", \"cooking_time\": 30, \"ingredient_preference\": \"\"}}",
+    "latency_ms": 375.9,
+    "num_tokens": 34
+  },
+  {
+    "id": "simple_python_380",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"hotel_booking\", \"arguments\": {\"location\": \"New York\", \"room_type\": \"single\", \"duration\": 3, \"start_date\": \"2023-03-10\", \"preferences\": [\"pet_friendly\"]}}",
+    "latency_ms": 576.5,
+    "num_tokens": 52
+  },
+  {
+    "id": "simple_python_392",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"latest_exchange_rate\", \"arguments\": {\"source_currency\": \"GBP\", \"target_currency\": \"JPY\", \"amount\": \"\"}}",
+    "latency_ms": 353.4,
+    "num_tokens": 32
+  },
+  {
+    "id": "simple_python_399",
+    "category": "simple_python",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"restaurant_search\", \"arguments\": {\"location\": \"New York City, NY\", \"cuisine\": \"Italian\", \"rating\": 4, \"accepts_credit_cards\": true}}",
+    "latency_ms": 462.5,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_6",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"capacitance_calculator.calculate\", \"arguments\": {\"A\": 10, \"d\": 0.01, \"K\": 1.0}}",
+    "latency_ms": 442.6,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_12",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"corporate_finance.calculate_YOY_growth_rate\", \"arguments\": {\"company_name\": \"Tech Inc\", \"year1\": 2019, \"year1_revenue\": 1000000, \"year2\": 2020, \"year2_revenue\": 1200000}}",
+    "latency_ms": 739.8,
+    "num_tokens": 65
+  },
+  {
+    "id": "multiple_13",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"corporate_finance.revenue_forecast\", \"arguments\": {\"company\": \"XYZ\", \"product\": \"A\", \"sales_units_increase_percentage\": 10}}",
+    "latency_ms": 427.7,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_57",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"financial.compound_interest\", \"arguments\": {\"principle\": 1000, \"rate\": 0.05, \"time\": 10, \"n\": 4}}",
+    "latency_ms": 466.4,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_61",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"landscape_architect.find_specialty\", \"arguments\": {\"location\": \"Portland, OR\", \"specialization\": \"small space garden design\", \"years_experience\": 5}}",
+    "latency_ms": 454.7,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_62",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"nature_park.find_nearby\", \"arguments\": {\"location\": \"Boston, MA\", \"features\": [\"Camping\", \"Scenic View\"]}}",
+    "latency_ms": 405.6,
+    "num_tokens": 36
+  },
+  {
+    "id": "multiple_64",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"uv_index.get_future\", \"arguments\": {\"location\": \"Tokyo\", \"date\": \"06-01-2023\"}}",
+    "latency_ms": 357.7,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_78",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"museum_info\", \"arguments\": {\"museum\": \"Natural History Museum\", \"city\": \"London\", \"features\": \"timings, exhibitions, accessibility\"}}",
+    "latency_ms": 436.2,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_81",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"concert.book_ticket\", \"arguments\": {\"artist\": \"Eminem\", \"location\": \"New York City\", \"add_ons\": [\"Backstage Pass\"]}}",
+    "latency_ms": 444.9,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_85",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"soccer_scores.get_scores\", \"arguments\": {\"team\": \"Real Madrid\", \"league\": \"La Liga\", \"rounds\": 5}}",
+    "latency_ms": 395.4,
+    "num_tokens": 35
+  },
+  {
+    "id": "multiple_91",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"recipe.find\", \"arguments\": {\"mainIngredient\": \"apple\", \"ingredientLimit\": 4}}",
+    "latency_ms": 284.4,
+    "num_tokens": 25
+  },
+  {
+    "id": "multiple_115",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"find_restaurants\", \"arguments\": {\"location\": \"Manhattan\", \"food_type\": \"Thai\", \"number\": 5, \"dietary_requirements\": [\"vegan\"]}}",
+    "latency_ms": 499.7,
+    "num_tokens": 42
+  },
+  {
+    "id": "multiple_119",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"database.query\", \"arguments\": {\"table\": \"user\", \"conditions\": [{\"field\": \"age\", \"operation\": \">\", \"value\": \"25\"}, {\"field\": \"job\", \"operation\": \"=\", \"value\": \"engineer\"}]}}",
+    "latency_ms": 672.3,
+    "num_tokens": 57
+  },
+  {
+    "id": "multiple_129",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"compound_interest\", \"arguments\": {\"principal\": 10000, \"annual_rate\": 5.0, \"compounding_freq\": \"monthly\", \"time_in_years\": 5}}",
+    "latency_ms": 489.6,
+    "num_tokens": 43
+  },
+  {
+    "id": "multiple_132",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"finance.calculate_future_value\", \"arguments\": {\"initial_investment\": 20000, \"rate_of_return\": 0.08, \"years\": 5, \"contribution\": \"\"}}",
+    "latency_ms": 505.7,
+    "num_tokens": 44
+  },
+  {
+    "id": "multiple_137",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"lawsuit_search\", \"arguments\": {\"company\": \"Google\", \"start_date\": \"2021-01-01\", \"location\": \"California\", \"status\": \"\"}}",
+    "latency_ms": 479.6,
+    "num_tokens": 41
+  },
+  {
+    "id": "multiple_138",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"legal_case.fetch\", \"arguments\": {\"case_id\": \"R vs Adams\", \"details\": true}}",
+    "latency_ms": 310.5,
+    "num_tokens": 26
+  },
+  {
+    "id": "multiple_148",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_stock_info\", \"arguments\": {\"company_name\": \"Apple Inc.\", \"detail_level\": \"detailed\", \"market\": \"\"}}",
+    "latency_ms": 374.6,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_154",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"US_president.in_year\", \"arguments\": {\"year\": 1861, \"full_name\": true}}",
+    "latency_ms": 334.1,
+    "num_tokens": 27
+  },
+  {
+    "id": "multiple_159",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_paint_needed\", \"arguments\": {\"coverage_rate\": 400, \"length\": 30, \"height\": 12}}",
+    "latency_ms": 361.8,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_163",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"metropolitan_museum.get_top_artworks\", \"arguments\": {\"number\": 5, \"sort_by\": \"popularity\"}}",
+    "latency_ms": 357.8,
+    "num_tokens": 31
+  },
+  {
+    "id": "multiple_166",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"concert.search\", \"arguments\": {\"genre\": \"classical\", \"location\": \"Los Angeles\", \"date\": \"this weekend\", \"price_range\": \"cheap\"}}",
+    "latency_ms": 451.7,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_172",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"sports_db.find_athlete\", \"arguments\": {\"name\": \"Lebron James\", \"team\": \"\", \"sport\": \"Basketball\"}}",
+    "latency_ms": 400.3,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_177",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"board_game.chess.get_top_players\", \"arguments\": {\"location\": \"New York\", \"minimum_rating\": 2300, \"number_of_players\": \"\"}}",
+    "latency_ms": 445.8,
+    "num_tokens": 38
+  },
+  {
+    "id": "multiple_182",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"multiplayer_game_finder\", \"arguments\": {\"platform\": \"Windows 10\", \"rating\": 4.5, \"genre\": \"\"}}",
+    "latency_ms": 418.4,
+    "num_tokens": 34
+  },
+  {
+    "id": "multiple_183",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"recipe_info.get_calories\", \"arguments\": {\"website\": \"Foodnetwork.com\", \"recipe\": \"Beef Lasagna Recipe\", \"optional_meal_time\": \"\"}}",
+    "latency_ms": 458.6,
+    "num_tokens": 40
+  },
+  {
+    "id": "multiple_185",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"restaurant_search.find_closest\", \"arguments\": {\"location\": \"Boston, MA\", \"cuisine\": \"Sushi\", \"amenities\": [\"Patio\"]}}",
+    "latency_ms": 443.8,
+    "num_tokens": 39
+  },
+  {
+    "id": "multiple_189",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"timezone.convert\", \"arguments\": {\"time\": \"3pm\", \"from_timezone\": \"New York\", \"to_timezone\": \"London\"}}",
+    "latency_ms": 372.4,
+    "num_tokens": 33
+  },
+  {
+    "id": "multiple_190",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"book_hotel\", \"arguments\": {\"hotel_name\": \"Hilton Hotel\", \"location\": \"Chicago\", \"room_type\": \"Single\", \"start_date\": \"2022-12-10\", \"nights\": 2}}",
+    "latency_ms": 600.5,
+    "num_tokens": 53
+  },
+  {
+    "id": "multiple_195",
+    "category": "multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"calc_heat_capacity\", \"arguments\": {\"temp\": 298, \"volume\": 10, \"gas\": \"air\"}}",
+    "latency_ms": 362.3,
+    "num_tokens": 30
+  },
+  {
+    "id": "parallel_9",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"find_movie_showing\", \"arguments\": {\"location\": \"San Diego, CA\", \"movie\": [\"Tenet\", \"No Time To Die\"], \"time\": [\"5:00 pm\", \"7:30 pm\"]}}",
+    "latency_ms": 556.0,
+    "num_tokens": 51
+  },
+  {
+    "id": "parallel_11",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"ml.predict_house_price\", \"arguments\": {\"location\": \"New York\", \"size\": 3000}}, {\"name\": \"ml.predict_house_price\", \"arguments\": {\"location\": \"Los Angeles\", \"size\": 4000}}]",
+    "latency_ms": 595.3,
+    "num_tokens": 55
+  },
+  {
+    "id": "parallel_12",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"model.DecisionTreeClassifier\", \"arguments\": {\"criterion\": \"gini\", \"max_depth\": 5, \"random_state\": 1}}, {\"name\": \"model.DecisionTreeClassifier\", \"arguments\": {\"criterion\": \"entropy\", \"max_depth\": 10, \"random_state\": 1}}]",
+    "latency_ms": 780.1,
+    "num_tokens": 72
+  },
+  {
+    "id": "parallel_13",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"confidence_interval.calculate\", \"arguments\": {\"sample_std_dev\": 10, \"sample_size\": 50, \"sample_mean\": 25, \"confidence_level\": 0.95}}, {\"name\": \"confidence_interval.calculate\", \"arguments\": {\"sample_std_dev\": 10, \"sample_size\": 150, \"sample_mean\": 25, \"confidence_level\": 0.95}}]",
+    "latency_ms": 952.0,
+    "num_tokens": 87
+  },
+  {
+    "id": "parallel_19",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_mortgage_payment\", \"arguments\": {\"loan_amount\": 400000, \"interest_rate\": 0.04, \"loan_term\": 15}}, {\"name\": \"calculate_mortgage_payment\", \"arguments\": {\"loan_amount\": 400000, \"interest_rate\": 0.04, \"loan_term\": 20}}, {\"name\": \"calculate_mortgage_payment\", \"arguments\": {\"loan_amount\": 400000, \"interest_rate\": 0.04, \"loan_term\": 30}}]",
+    "latency_ms": 1226.7,
+    "num_tokens": 114
+  },
+  {
+    "id": "parallel_45",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"musicCharts.getMostPlayed\", \"arguments\": {\"genre\": \"Pop\", \"region\": \"Australia\", \"duration\": \"\"}}, {\"name\": \"musicCharts.getMostPlayed\", \"arguments\": {\"genre\": \"Rock\", \"region\": \"Australia\", \"duration\": \"\"}}]",
+    "latency_ms": 681.8,
+    "num_tokens": 63
+  },
+  {
+    "id": "parallel_53",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"get_cooking_recipe\", \"arguments\": {\"dish_name\": \"Lasagne Bolognese\", \"serving_size\": 4}}, {\"name\": \"get_cooking_recipe\", \"arguments\": {\"dish_name\": \"Caesar Salad\", \"serving_size\": 2}}]",
+    "latency_ms": 712.7,
+    "num_tokens": 66
+  },
+  {
+    "id": "parallel_57",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"hotel_booking.book\", \"arguments\": {\"hotel_name\": \"Sheraton Hotel\", \"location\": \"New York\", \"check_in\": \"2022-05-01\", \"check_out\": \"2022-05-05\", \"adults\": 2, \"children\": 1}}, {\"name\": \"hotel_booking.book\", \"arguments\": {\"hotel_name\": \"Marriott\", \"location\": \"Los Angeles\", \"check_in\": \"2022-06-01\", \"check_out\": \"2022-06-10\", \"adults\": 1, \"children\": 2}}]",
+    "latency_ms": 1412.6,
+    "num_tokens": 130
+  },
+  {
+    "id": "parallel_63",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"solve_quadratic_equation\", \"arguments\": {\"a\": 5, \"b\": 6, \"c\": 1}}, {\"name\": \"solve_quadratic_equation\", \"arguments\": {\"a\": 3, \"b\": 2, \"c\": 1}}]",
+    "latency_ms": 718.1,
+    "num_tokens": 65
+  },
+  {
+    "id": "parallel_65",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_circumference\", \"arguments\": {\"radius\": 5, \"unit\": \"cm\"}}, {\"name\": \"calculate_circumference\", \"arguments\": {\"radius\": 10, \"unit\": \"cm\"}}, {\"name\": \"calculate_circumference\", \"arguments\": {\"radius\": 15, \"unit\": \"cm\"}}, {\"name\": \"calculate_circumference\", \"arguments\": {\"radius\": 20, \"unit\": \"cm\"}}]",
+    "latency_ms": 1140.8,
+    "num_tokens": 106
+  },
+  {
+    "id": "parallel_69",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_triangle_area\", \"arguments\": {\"base\": 10, \"height\": 5}}, {\"name\": \"calculate_triangle_area\", \"arguments\": {\"base\": 8, \"height\": 6}}]",
+    "latency_ms": 535.5,
+    "num_tokens": 49
+  },
+  {
+    "id": "parallel_74",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"get_prime_factors\", \"arguments\": {\"number\": 4567, \"formatted\": true}}, {\"name\": \"get_prime_factors\", \"arguments\": {\"number\": 7890, \"formatted\": true}}]",
+    "latency_ms": 529.9,
+    "num_tokens": 49
+  },
+  {
+    "id": "parallel_85",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_final_speed\", \"arguments\": {\"initial_speed\": 0, \"time\": 10, \"gravity\": -9.81}}, {\"name\": \"calculate_final_speed\", \"arguments\": {\"initial_speed\": 5, \"time\": 7, \"gravity\": -9.81}}]",
+    "latency_ms": 733.4,
+    "num_tokens": 67
+  },
+  {
+    "id": "parallel_89",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"get_directions\", \"arguments\": {\"start_location\": \"San Francisco\", \"end_location\": \"Palo Alto\", \"route_type\": \"fastest\"}}, {\"name\": \"get_directions\", \"arguments\": {\"start_location\": \"Palo Alto\", \"end_location\": \"Golden Gate Bridge\", \"route_type\": \"scenic\"}}, {\"name\": \"get_directions\", \"arguments\": {\"start_location\": \"Golden Gate Bridge\", \"end_location\": \"San Francisco\", \"route_type\": \"fastest\"}}]",
+    "latency_ms": 1226.2,
+    "num_tokens": 114
+  },
+  {
+    "id": "parallel_97",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_resonant_frequency\", \"arguments\": {\"inductance\": 0.005, \"capacitance\": 0.0000001, \"round_off\": 3}}, {\"name\": \"calculate_resonant_frequency\", \"arguments\": {\"inductance\": 0.007, \"capacitance\": 0.0000002, \"round_off\": 4}}]",
+    "latency_ms": 977.8,
+    "num_tokens": 89
+  },
+  {
+    "id": "parallel_103",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"entropy_change.calculate\", \"arguments\": {\"substance\": \"A\", \"mass\": 2, \"initial_temperature\": 25, \"final_temperature\": 75, \"pressure\": 1}}, {\"name\": \"entropy_change.calculate\", \"arguments\": {\"substance\": \"A\", \"mass\": 2, \"initial_temperature\": 10, \"final_temperature\": 50, \"pressure\": 1}}]",
+    "latency_ms": 995.7,
+    "num_tokens": 91
+  },
+  {
+    "id": "parallel_105",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calc_heat_capacity\", \"arguments\": {\"temp\": 300, \"volume\": 2.5, \"gas\": \"air\"}}, {\"name\": \"calc_heat_capacity\", \"arguments\": {\"temp\": 350, \"volume\": 1.5, \"gas\": \"air\"}}, {\"name\": \"calc_heat_capacity\", \"arguments\": {\"temp\": 300, \"volume\": 1.5, \"gas\": \"air\"}}]",
+    "latency_ms": 1061.4,
+    "num_tokens": 98
+  },
+  {
+    "id": "parallel_111",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_molecular_weight\", \"arguments\": {\"compound\": \"C6H12O6\", \"to_unit\": \"grams/mole\"}}, {\"name\": \"calculate_molecular_weight\", \"arguments\": {\"compound\": \"C12H22O11\", \"to_unit\": \"grams/mole\"}}]",
+    "latency_ms": 736.0,
+    "num_tokens": 68
+  },
+  {
+    "id": "parallel_120",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"forest_growth_forecast\", \"arguments\": {\"location\": \"Amazon Rainforest\", \"years\": 10, \"include_human_impact\": false}}, {\"name\": \"forest_growth_forecast\", \"arguments\": {\"location\": \"Boreal Forests of Canada\", \"years\": 20, \"include_human_impact\": false}}]",
+    "latency_ms": 800.5,
+    "num_tokens": 74
+  },
+  {
+    "id": "parallel_127",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"restaurant.find_nearby\", \"arguments\": {\"location\": \"New York, NY\", \"dietary_preference\": [\"Vegan\", \"Gluten-free\", \"Dairy-free\"]}}, {\"name\": \"restaurant.find_nearby\", \"arguments\": {\"location\": \"Los Angeles, CA\", \"dietary_preference\": [\"Vegan\", \"Gluten-free\", \"Dairy-free\"]}}, {\"name\": \"restaurant.find_nearby\", \"arguments\": {\"location\": \"Chicago, IL\", \"dietary_preference\": [\"Vegan\", \"Gluten-free\", \"Dairy-free\"]}}]",
+    "latency_ms": 1346.1,
+    "num_tokens": 125
+  },
+  {
+    "id": "parallel_131",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"map_routing.fastest_route\", \"arguments\": {\"start_location\": \"San Francisco\", \"end_location\": \"Palo Alto\", \"avoid_tolls\": true}}, {\"name\": \"map_routing.fastest_route\", \"arguments\": {\"start_location\": \"Palo Alto\", \"end_location\": \"San Jose\", \"avoid_tolls\": true}}, {\"name\": \"map_routing.fastest_route\", \"arguments\": {\"start_location\": \"San Jose\", \"end_location\": \"San Francisco\", \"avoid_tolls\": true}}]",
+    "latency_ms": 1216.0,
+    "num_tokens": 113
+  },
+  {
+    "id": "parallel_136",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"city_distance.find_shortest\", \"arguments\": {\"start_city\": \"New York\", \"end_city\": \"Los Angeles\", \"transportation\": \"bus\", \"allow_transfer\": \"\"}}, {\"name\": \"city_distance.find_shortest\", \"arguments\": {\"start_city\": \"New York\", \"end_city\": \"Los Angeles\", \"transportation\": \"\", \"allow_transfer\": \"\"}}]",
+    "latency_ms": 918.5,
+    "num_tokens": 85
+  },
+  {
+    "id": "parallel_143",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calc_area_triangle\", \"arguments\": {\"base\": 10, \"height\": 5}}, {\"name\": \"calc_area_triangle\", \"arguments\": {\"base\": 15, \"height\": 7}}, {\"name\": \"calc_area_triangle\", \"arguments\": {\"base\": 20, \"height\": 10}}]",
+    "latency_ms": 780.4,
+    "num_tokens": 72
+  },
+  {
+    "id": "parallel_148",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_speed\", \"arguments\": {\"distance\": 500, \"time\": 25, \"to_unit\": \"km/h\"}}, {\"name\": \"calculate_speed\", \"arguments\": {\"distance\": 1000, \"time\": 200, \"to_unit\": \"m/s\"}}, {\"name\": \"calculate_speed\", \"arguments\": {\"distance\": 10000, \"time\": 600, \"to_unit\": \"km/h\"}}]",
+    "latency_ms": 1053.3,
+    "num_tokens": 97
+  },
+  {
+    "id": "parallel_154",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_bmi\", \"arguments\": {\"weight\": 75, \"height\": 180, \"system\": \"metric\"}}, {\"name\": \"calculate_bmi\", \"arguments\": {\"weight\": 60, \"height\": 165, \"system\": \"metric\"}}, {\"name\": \"calculate_bmi\", \"arguments\": {\"weight\": 80, \"height\": 175, \"system\": \"metric\"}}, {\"name\": \"calculate_bmi\", \"arguments\": {\"weight\": 90, \"height\": 185, \"system\": \"metric\"}}]",
+    "latency_ms": 1329.9,
+    "num_tokens": 122
+  },
+  {
+    "id": "parallel_161",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_binomial_probability\", \"arguments\": {\"number_of_trials\": 10, \"number_of_successes\": 7, \"probability_of_success\": 0.6}}, {\"name\": \"calculate_binomial_probability\", \"arguments\": {\"number_of_trials\": 15, \"number_of_successes\": 10, \"probability_of_success\": 0.6}}, {\"name\": \"calculate_binomial_probability\", \"arguments\": {\"number_of_trials\": 20, \"number_of_successes\": 15, \"probability_of_success\": 0.6}}]",
+    "latency_ms": 1297.4,
+    "num_tokens": 120
+  },
+  {
+    "id": "parallel_163",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calc_binomial_prob\", \"arguments\": {\"num_trials\": 10, \"num_success\": 6, \"prob_success\": 0.6}}, {\"name\": \"calc_binomial_prob\", \"arguments\": {\"num_trials\": 10, \"num_success\": 6, \"prob_success\": 0.5}}, {\"name\": \"calc_binomial_prob\", \"arguments\": {\"num_trials\": 15, \"num_success\": 6, \"prob_success\": 0.5}}]",
+    "latency_ms": 1169.2,
+    "num_tokens": 108
+  },
+  {
+    "id": "parallel_168",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"finance.calculate_quarterly_dividend_per_share\", \"arguments\": {\"total_payout\": 5000000, \"outstanding_shares\": 2000000}}, {\"name\": \"finance.calculate_quarterly_dividend_per_share\", \"arguments\": {\"total_payout\": 6000000, \"outstanding_shares\": 2000000}}, {\"name\": \"finance.calculate_quarterly_dividend_per_share\", \"arguments\": {\"total_payout\": 6000000, \"outstanding_shares\": 2500000}}]",
+    "latency_ms": 1267.0,
+    "num_tokens": 117
+  },
+  {
+    "id": "parallel_176",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_cagr\", \"arguments\": {\"initial_value\": 5000, \"final_value\": 7000, \"period_in_years\": 5}}, {\"name\": \"calculate_cagr\", \"arguments\": {\"initial_value\": 8000, \"final_value\": 12000, \"period_in_years\": 3}}]",
+    "latency_ms": 803.0,
+    "num_tokens": 73
+  },
+  {
+    "id": "parallel_192",
+    "category": "parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"get_news\", \"arguments\": {\"topic\": \"Climate Change\", \"quantity\": 5, \"region\": \"Europe\"}}, {\"name\": \"get_news\", \"arguments\": {\"topic\": \"Artificial Intelligence\", \"quantity\": 5, \"region\": \"Europe\"}}]",
+    "latency_ms": 683.8,
+    "num_tokens": 63
+  },
+  {
+    "id": "parallel_multiple_1",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"area_rectangle.calculate\", \"arguments\": {\"length\": 7.0, \"breadth\": 3.0}}, {\"name\": \"area_circle.calculate\", \"arguments\": {\"radius\": 5.0}}]",
+    "latency_ms": 556.1,
+    "num_tokens": 50
+  },
+  {
+    "id": "parallel_multiple_4",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"integral\", \"arguments\": {\"function\": \"x^2\", \"a\": 1.0, \"b\": 5.0}}, {\"name\": \"derivative\", \"arguments\": {\"function\": \"x^2\", \"x\": 3.0}}]",
+    "latency_ms": 679.3,
+    "num_tokens": 62
+  },
+  {
+    "id": "parallel_multiple_16",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_factorial\", \"arguments\": {\"number\": 8}}, {\"name\": \"generate_prime\", \"arguments\": {\"start\": 1, \"end\": 50}}]",
+    "latency_ms": 469.6,
+    "num_tokens": 42
+  },
+  {
+    "id": "parallel_multiple_27",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"bank_account.transfer\", \"arguments\": {\"from_account\": \"checking\", \"to_account\": \"saving\", \"amount\": 5000.0}}, {\"name\": \"bank_account.calculate_interest\", \"arguments\": {\"principal\": 5000.0, \"rate\": 0.03, \"time\": 5}}]",
+    "latency_ms": 789.3,
+    "num_tokens": 72
+  },
+  {
+    "id": "parallel_multiple_32",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"weather_forecast_temperature\", \"arguments\": {\"location\": \"Boston\", \"days\": 10}}, {\"name\": \"weather_forecast_humidity\", \"arguments\": {\"location\": \"Boston\", \"days\": 10}}, {\"name\": \"weather_forecast_precipitation\", \"arguments\": {\"location\": \"Rome\", \"days\": 10}}]",
+    "latency_ms": 873.9,
+    "num_tokens": 79
+  },
+  {
+    "id": "parallel_multiple_42",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"artwork.find\", \"arguments\": {\"museum\": \"Modern Arts Museum, New York\", \"type\": \"Sculpture\", \"material\": \"Bronze\", \"artist\": \"\"}}, {\"name\": \"artwork.find\", \"arguments\": {\"museum\": \"Louvre Museum, Paris\", \"type\": \"Sculpture\", \"material\": \"Stone\", \"artist\": \"\"}}, {\"name\": \"artwork.find\", \"arguments\": {\"museum\": \"Metropolitan Museum of Art\", \"type\": \"Painting\", \"material\": \"\", \"artist\": \"Picasso\"}}]",
+    "latency_ms": 1438.3,
+    "num_tokens": 129
+  },
+  {
+    "id": "parallel_multiple_60",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"country_info.capital\", \"arguments\": {\"country\": \"Australia\"}}, {\"name\": \"country_info.population\", \"arguments\": {\"country\": \"Canada\"}}, {\"name\": \"country_info.largest_city\", \"arguments\": {\"country\": \"Brazil\"}}]",
+    "latency_ms": 646.9,
+    "num_tokens": 59
+  },
+  {
+    "id": "parallel_multiple_64",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"ecological_impact.analyze\", \"arguments\": {\"species\": \"African Elephant\", \"ecosystem\": \"Serengeti\", \"location\": \"Serengeti\", \"timeframe\": 5}}, {\"name\": \"wildlife_population.assess_growth\", \"arguments\": {\"species\": \"African Elephant\", \"location\": \"Serengeti\", \"duration\": 10}}, {\"name\": \"ecological_impact.analyze\", \"arguments\": {\"species\": \"Bengal Tiger\", \"ecosystem\": \"Sundarbans\", \"location\": \"Sundarbans\", \"timeframe\": 3}}, {\"name\": \"wildlife_population.assess_growth\", \"arguments\": {\"sp",
+    "latency_ms": 1954.2,
+    "num_tokens": 179
+  },
+  {
+    "id": "parallel_multiple_70",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"solarFarm.potential\", \"arguments\": {\"coordinates\": [37.7749, -122.4194], \"panelArea\": 50000.0, \"month\": \"July\"}}, {\"name\": \"windFarm.potential\", \"arguments\": {\"coordinates\": [40.7128, -74.0060], \"turbineCount\": 100.0, \"month\": \"July\"}}]",
+    "latency_ms": 1044.5,
+    "num_tokens": 94
+  },
+  {
+    "id": "parallel_multiple_73",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"sports_data.basketball.most_points_single_game\", \"arguments\": {\"league\": \"NBA\"}}, {\"name\": \"sports_data.basketball.most_points_single_season\", \"arguments\": {\"league\": \"NBA\"}}, {\"name\": \"sports_data.basketball.most_points_career\", \"arguments\": {\"league\": \"NBA\"}}]",
+    "latency_ms": 907.1,
+    "num_tokens": 81
+  },
+  {
+    "id": "parallel_multiple_80",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"functions.intersect\", \"arguments\": {\"function1\": \"4x+7\", \"function2\": \"2x+5\"}}, {\"name\": \"functions.zero\", \"arguments\": {\"function\": \"3x+9\"}}]",
+    "latency_ms": 597.1,
+    "num_tokens": 54
+  },
+  {
+    "id": "parallel_multiple_84",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"math.lcm\", \"arguments\": {\"num1\": 36, \"num2\": 48}}, {\"name\": \"math.gcd\", \"arguments\": {\"num1\": 36, \"num2\": 48}}, {\"name\": \"math.sqrt\", \"arguments\": {\"num\": 36, \"accuracy\": 3.0}}, {\"name\": \"math.sqrt\", \"arguments\": {\"num\": 48, \"accuracy\": 3.0}}]",
+    "latency_ms": 1115.3,
+    "num_tokens": 101
+  },
+  {
+    "id": "parallel_multiple_85",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_gcd\", \"arguments\": {\"num1\": 56, \"num2\": 98, \"algorithm\": \"euclidean\"}}, {\"name\": \"calculate_gcd\", \"arguments\": {\"num1\": 81, \"num2\": 27, \"algorithm\": \"binary\"}}, {\"name\": \"calculate_lcm\", \"arguments\": {\"num1\": 15, \"num2\": 25, \"method\": \"standard\"}}, {\"name\": \"calculate_lcm\", \"arguments\": {\"num1\": 21, \"num2\": 14, \"method\": \"reduced\"}}]",
+    "latency_ms": 1446.4,
+    "num_tokens": 132
+  },
+  {
+    "id": "parallel_multiple_97",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calc_Simple_Interest\", \"arguments\": {\"principle_amount\": 5000.0, \"duration\": 5.0, \"annual_rate\": 4.0}}, {\"name\": \"calc_Compound_Interest\", \"arguments\": {\"principle_amount\": 5000.0, \"duration\": 5.0, \"annual_rate\": 3.5, \"compound_freq\": 1}}, {\"name\": \"future_value\", \"arguments\": {\"initial_investment\": 3000.0, \"interest_rate\": 5.0, \"time\": 6, \"num_compoundings\": 2}}]",
+    "latency_ms": 1540.5,
+    "num_tokens": 138
+  },
+  {
+    "id": "parallel_multiple_116",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"exhibition_info\", \"arguments\": {\"museum_name\": \"Louvre\", \"month\": 3}}, {\"name\": \"restaurant_info\", \"arguments\": {\"location\": \"Paris\", \"food_type\": \"Italian\"}}, {\"name\": \"restaurant_info\", \"arguments\": {\"location\": \"Paris\", \"food_type\": \"Chinese\"}}]",
+    "latency_ms": 838.7,
+    "num_tokens": 76
+  },
+  {
+    "id": "parallel_multiple_126",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"recipe.find\", \"arguments\": {\"mainIngredient\": \"chicken\", \"ingredientLimit\": 5}}, {\"name\": \"restaurant.find\", \"arguments\": {\"cuisine\": \"Italian\", \"price\": [\"mid\"]}}, {\"name\": \"recipe.find\", \"arguments\": {\"mainIngredient\": \"beef\", \"ingredientLimit\": 7}}]",
+    "latency_ms": 843.2,
+    "num_tokens": 77
+  },
+  {
+    "id": "parallel_multiple_127",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"hotel.book\", \"arguments\": {\"location\": \"Paris\", \"roomType\": \"deluxe\", \"nights\": 5, \"additional_services\": [\"breakfast\", \"spa\"]}}, {\"name\": \"car.rental\", \"arguments\": {\"location\": \"Paris\", \"days\": 7, \"car_type\": \"SUV\", \"pick_up\": \"airport\"}}, {\"name\": \"hotel.book\", \"arguments\": {\"location\": \"Rome\", \"roomType\": \"suite\", \"nights\": 3, \"additional_services\": [\"airport_transfer\"]}}, {\"name\": \"car.rental\", \"arguments\": {\"location\": \"Rome\", \"days\": 5, \"car_type\": \"compact\", \"pick_up\": \"hotel\"",
+    "latency_ms": 1814.3,
+    "num_tokens": 165
+  },
+  {
+    "id": "parallel_multiple_139",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"group_dynamics.pattern\", \"arguments\": {\"total\": 30, \"extroverts\": 15, \"introverts\": 15}}, {\"name\": \"mix_paint_color\", \"arguments\": {\"color1\": \"blue\", \"color2\": \"yellow\", \"lightness\": 70}}, {\"name\": \"cooking_conversion.convert\", \"arguments\": {\"quantity\": 2, \"from_unit\": \"cups\", \"to_unit\": \"milliliters\", \"item\": \"flour\"}}, {\"name\": \"calculate_electric_field_strength\", \"arguments\": {\"charge\": 0.000001, \"distance\": 0.02, \"medium\": \"vacuum\"}}]",
+    "latency_ms": 1677.4,
+    "num_tokens": 148
+  },
+  {
+    "id": "parallel_multiple_151",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"book_hotel\", \"arguments\": {\"hotel_name\": \"Hotel Le Bristol Paris\", \"location\": \"Paris\", \"room_type\": \"suite\", \"start_date\": \"01-12-2022\", \"stay_duration\": 10, \"view\": \"city\"}}, {\"name\": \"latest_exchange_rate\", \"arguments\": {\"source_currency\": \"USD\", \"target_currency\": \"EUR\", \"amount\": 1000}}, {\"name\": \"safeway.order\", \"arguments\": {\"location\": \"Palo Alto, CA\", \"items\": [\"bottle of water\", \"apple\", \"loaf of bread\"], \"quantity\": [2, 3, 1]}}, {\"name\": \"light_travel_time\", \"arguments\": {\"",
+    "latency_ms": 2017.6,
+    "num_tokens": 180
+  },
+  {
+    "id": "parallel_multiple_160",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"compound_interest\", \"arguments\": {\"principal\": 5000, \"annual_rate\": 5.0, \"compounding_freq\": \"quarterly\", \"time_in_years\": 7}}, {\"name\": \"lawsuits_search\", \"arguments\": {\"company_name\": \"Tech Corp\", \"location\": \"San Francisco\", \"year\": 2018, \"case_type\": \"\"}}]",
+    "latency_ms": 946.9,
+    "num_tokens": 85
+  },
+  {
+    "id": "parallel_multiple_166",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"park_information\", \"arguments\": {\"park_name\": \"Yellowstone National Park\", \"information\": [\"Elevation\", \"Area\"]}}, {\"name\": \"calculate_stock_return\", \"arguments\": {\"investment_amount\": 5000, \"annual_growth_rate\": 0.07, \"holding_period\": 10, \"dividends\": true}}, {\"name\": \"legal_case.fetch\", \"arguments\": {\"case_id\": \"LC12345\", \"details\": true}}, {\"name\": \"park_information\", \"arguments\": {\"park_name\": \"Yosemite National Park\", \"information\": [\"Location\", \"Established Year\"]}}]",
+    "latency_ms": 1472.6,
+    "num_tokens": 133
+  },
+  {
+    "id": "parallel_multiple_168",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"lawsuits_search\", \"arguments\": {\"company_name\": \"TechCorp\", \"location\": \"San Francisco\", \"year\": 2018, \"case_type\": \"civil\"}}, {\"name\": \"hilton_hotel.check_availability\", \"arguments\": {\"location\": \"New York City\", \"check_in_date\": \"2022-10-15\", \"check_out_date\": \"2022-10-20\", \"no_of_adults\": 2, \"hotel_chain\": \"Hilton\"}}]",
+    "latency_ms": 1234.3,
+    "num_tokens": 110
+  },
+  {
+    "id": "parallel_multiple_176",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"hotel_booking\", \"arguments\": {\"hotel_name\": \"Hilton\", \"location\": \"Los Angeles, CA\", \"start_date\": \"2022-05-01\", \"end_date\": \"2022-05-10\", \"rooms\": 2}}, {\"name\": \"get_time_difference\", \"arguments\": {\"place1\": \"New York, NY\", \"place2\": \"Los Angeles, CA\"}}, {\"name\": \"calculate_bmi\", \"arguments\": {\"weight\": 75, \"height\": 180, \"system\": \"metric\"}}, {\"name\": \"sentiment_analysis\", \"arguments\": {\"text\": \"I had a wonderful day at the beach. The weather was perfect and I enjoyed a delicious ic",
+    "latency_ms": 1828.1,
+    "num_tokens": 164
+  },
+  {
+    "id": "parallel_multiple_177",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"history.get_key_events\", \"arguments\": {\"country\": \"France\", \"start_year\": 1800, \"end_year\": 1900, \"event_type\": [\"War\", \"Economy\"]}}, {\"name\": \"get_sculpture_value\", \"arguments\": {\"sculpture\": \"The Thinker\", \"artist\": \"Auguste Rodin\"}}, {\"name\": \"get_sculpture_value\", \"arguments\": {\"sculpture\": \"The Kiss\", \"artist\": \"Auguste Rodin\", \"year\": 1882}}]",
+    "latency_ms": 1341.0,
+    "num_tokens": 122
+  },
+  {
+    "id": "parallel_multiple_178",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"locate_tallest_mountains\", \"arguments\": {\"location\": \"Tokyo\", \"radius\": 200, \"amount\": 5}}, {\"name\": \"calculate_entropy_change\", \"arguments\": {\"initial_temp\": 300, \"final_temp\": 350, \"heat_capacity\": 1.5, \"isothermal\": true}}, {\"name\": \"get_event_date\", \"arguments\": {\"event\": \"Battle of Waterloo\", \"location\": \"Belgium\"}}]",
+    "latency_ms": 1135.2,
+    "num_tokens": 101
+  },
+  {
+    "id": "parallel_multiple_184",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"analyze_structure\", \"arguments\": {\"building_id\": \"B1234\", \"floors\": [1, 2, 3, 4], \"mode\": \"dynamic\"}}, {\"name\": \"player_statistic\", \"arguments\": {\"player_name\": \"Michael Jordan\", \"year\": 1996, \"team_name\": \"\"}}, {\"name\": \"analyze_structure\", \"arguments\": {\"building_id\": \"B5678\", \"floors\": [5, 6, 7, 8], \"mode\": \"static\"}}, {\"name\": \"player_statistic\", \"arguments\": {\"player_name\": \"LeBron James\", \"year\": 2018, \"team_name\": \"Los Angeles Lakers\"}}]",
+    "latency_ms": 1696.8,
+    "num_tokens": 155
+  },
+  {
+    "id": "parallel_multiple_186",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"identify_color_rgb\", \"arguments\": {\"color_name\": \"Cerulean\", \"standard\": \"pantone\"}}, {\"name\": \"guitar_price.find\", \"arguments\": {\"model\": \"Fender Stratocaster\", \"condition\": \"Good\", \"location\": \"Los Angeles\"}}, {\"name\": \"board_game.chess.get_top_players\", \"arguments\": {\"location\": \"New York\", \"minimum_rating\": 2200, \"number_of_players\": 15}}]",
+    "latency_ms": 1181.1,
+    "num_tokens": 106
+  },
+  {
+    "id": "parallel_multiple_188",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"calculate_binomial_probability\", \"arguments\": {\"number_of_trials\": 20, \"number_of_successes\": 5, \"probability_of_success\": 0.25}}, {\"name\": \"sports_ranking.get_top_player\", \"arguments\": {\"sport\": \"basketball\", \"gender\": \"women\"}}, {\"name\": \"find_instrument\", \"arguments\": {\"budget\": 500, \"type\": \"guitar\", \"make\": \"Fender\"}}, {\"name\": \"electromagnetic_force\", \"arguments\": {\"charge1\": 2, \"charge2\": 3, \"distance\": 0.5, \"medium_permittivity\": \"\"}}]",
+    "latency_ms": 1613.6,
+    "num_tokens": 144
+  },
+  {
+    "id": "parallel_multiple_190",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"maps.get_distance_duration\", \"arguments\": {\"start_location\": \"New York\", \"end_location\": \"Boston\", \"traffic\": true}}, {\"name\": \"board_game.chess.get_top_players\", \"arguments\": {\"location\": \"San Francisco\", \"minimum_rating\": 2500, \"number_of_players\": 5}}, {\"name\": \"get_historical_GDP\", \"arguments\": {\"country\": \"Japan\", \"start_year\": 2000, \"end_year\": 2020}}]",
+    "latency_ms": 1212.1,
+    "num_tokens": 108
+  },
+  {
+    "id": "parallel_multiple_196",
+    "category": "parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"recipe_info.get_calories\", \"arguments\": {\"website\": \"AllRecipes\", \"recipe\": \"Chicken Alfredo\", \"optional_meal_time\": \"Dinner\"}}, {\"name\": \"get_stock_price\", \"arguments\": {\"company_names\": [\"Apple\", \"Microsoft\", \"Tesla\"]}}, {\"name\": \"get_team_ranking\", \"arguments\": {\"team_name\": \"Brazil\", \"year\": 2018, \"gender\": \"men\"}}]",
+    "latency_ms": 1097.4,
+    "num_tokens": 99
+  },
+  {
+    "id": "irrelevance_1",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 139.0,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_14",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_maximum_height\", \"arguments\": {\"initial_velocity\": 5.0, \"gravity\": \"\"}}",
+    "latency_ms": 289.7,
+    "num_tokens": 26
+  },
+  {
+    "id": "irrelevance_20",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 171.4,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_21",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 140.4,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_37",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 171.4,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_48",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.0,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_52",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 140.6,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_57",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"genetic_algorithm.optimize\", \"arguments\": {\"function\": \"x^2 + 3x + 4\", \"constraints\": [\"x >= 0\", \"x <= 1\"], \"population_size\": 100, \"mutation_rate\": \"\"}}",
+    "latency_ms": 609.5,
+    "num_tokens": 56
+  },
+  {
+    "id": "irrelevance_58",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"solar_panel.calculate_need\", \"arguments\": {\"square_footage\": 2000.0, \"average_sunlight_hours\": \"\", \"usage_efficiency\": \"\"}}",
+    "latency_ms": 428.4,
+    "num_tokens": 39
+  },
+  {
+    "id": "irrelevance_71",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_ROI\", \"arguments\": {\"investment_amount\": 0, \"net_profit\": 200000 - 150000, \"duration_years\": \"\"}}",
+    "latency_ms": 408.1,
+    "num_tokens": 37
+  },
+  {
+    "id": "irrelevance_74",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"investment_analysis.calculate_profit\", \"arguments\": {\"total_revenue\": 15000.0, \"total_cost\": 22000.0, \"tax_rate\": \"\"}}",
+    "latency_ms": 445.9,
+    "num_tokens": 40
+  },
+  {
+    "id": "irrelevance_87",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 142.3,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_88",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.4,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_92",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.3,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_99",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"lawsuit_search\", \"arguments\": {\"location\": \"Texas\", \"subject\": \"traffic laws\", \"year\": \"\"}}",
+    "latency_ms": 330.5,
+    "num_tokens": 30
+  },
+  {
+    "id": "irrelevance_102",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.2,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_103",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 139.2,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_106",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 140.2,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_116",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 171.8,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_121",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"medical_records.get_disease_info\", \"arguments\": {\"disease_name\": \"motor neuron disease\", \"include_statistics\": true}}",
+    "latency_ms": 340.0,
+    "num_tokens": 31
+  },
+  {
+    "id": "irrelevance_129",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 174.1,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_130",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "The available tools don't match this request. Let me help you without using a function call.",
+    "latency_ms": 225.5,
+    "num_tokens": 20
+  },
+  {
+    "id": "irrelevance_149",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.8,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_151",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 171.5,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_157",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 139.4,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_160",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"most_frequent_visitor\", \"arguments\": {\"museum_name\": \"Museum of Modern Art\", \"start_date\": \"2023-01-01\", \"end_date\": \"2023-12-31\", \"minimum_visits\": \"\"}}",
+    "latency_ms": 609.5,
+    "num_tokens": 56
+  },
+  {
+    "id": "irrelevance_169",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_187",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.5,
+    "num_tokens": 12
+  },
+  {
+    "id": "irrelevance_188",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"sports.ranking.get_champion\", \"arguments\": {\"event\": \"World Series\", \"year\": 2020}}",
+    "latency_ms": 319.7,
+    "num_tokens": 29
+  },
+  {
+    "id": "irrelevance_191",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"get_match_stats\", \"arguments\": {\"team_name\": \"France\", \"tournament\": \"World Cup\", \"year\": \"\"}}",
+    "latency_ms": 339.4,
+    "num_tokens": 31
+  },
+  {
+    "id": "irrelevance_202",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 175.7,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_203",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"get_player_score\", \"arguments\": {\"player\": \"A\", \"game\": \"Halo\"}}",
+    "latency_ms": 277.3,
+    "num_tokens": 25
+  },
+  {
+    "id": "irrelevance_210",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 176.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_214",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 174.2,
+    "num_tokens": 15
+  },
+  {
+    "id": "irrelevance_227",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_sunrise\", \"arguments\": {\"location\": \"Beijing\", \"date\": \"\", \"format\": \"\"}}",
+    "latency_ms": 317.4,
+    "num_tokens": 28
+  },
+  {
+    "id": "irrelevance_234",
+    "category": "irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.0,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_simple_1-1-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"github_star\", \"arguments\": {\"repos\": \"ShishirPatil/gorilla,gorilla-llm/gorilla-cli\", \"aligned\": true}}",
+    "latency_ms": 428.6,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_simple_6-3-2",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"San Francisco, CA\", \"unit\": \"\"}}",
+    "latency_ms": 290.8,
+    "num_tokens": 26
+  },
+  {
+    "id": "live_simple_10-3-6",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Yosemite National Park, CA\", \"unit\": \"celsius\"}}",
+    "latency_ms": 334.0,
+    "num_tokens": 30
+  },
+  {
+    "id": "live_simple_34-11-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"answer.string\", \"arguments\": {\"answer\": \"**Logistic regression is not present in the text, therefore I cannot answer this question.**\"}}",
+    "latency_ms": 391.7,
+    "num_tokens": 34
+  },
+  {
+    "id": "live_simple_36-13-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"parseAnswer\", \"arguments\": {\"answer\": \"The text does not define logistic regression, therefore I cannot answer this question.\"}}",
+    "latency_ms": 340.1,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_simple_41-17-1",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"ThinQ_Connect\", \"arguments\": {\"body\": {\"airConJobMode\": [\"AIR_DRY\"], \"windStrength\": [\"MID\"], \"airCleanOperationMode\": [\"POWER_OFF\"], \"powerSaveEnabled\": \"\", \"coolTargetTemperature\": \"\", \"targetTemperature\": \"\"}}}",
+    "latency_ms": 707.4,
+    "num_tokens": 63
+  },
+  {
+    "id": "live_simple_48-21-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"find_beer\", \"arguments\": {\"brewery\": \"Sierra Nevada\", \"taste\": \"bitter\", \"aroma\": \"hoppy\", \"color\": \"pale\", \"style\": \"lager\", \"abv_min\": \"\", \"abv_max\": \"\", \"ibu_min\": \"\", \"ibu_max\": \"\", \"pairings\": \"\"}}",
+    "latency_ms": 891.6,
+    "num_tokens": 79
+  },
+  {
+    "id": "live_simple_63-29-3",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"todo\", \"arguments\": {\"type\": \"add\", \"content\": \"go to sleep at 9 pm\"}}",
+    "latency_ms": 311.9,
+    "num_tokens": 28
+  },
+  {
+    "id": "live_simple_66-30-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"inventory.restock_check\", \"arguments\": {\"item_ids\": [102, 103], \"threshold\": 20, \"include_discontinued\": \"\"}}",
+    "latency_ms": 403.1,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_simple_68-32-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"sum\", \"arguments\": {\"a\": 5.0, \"b\": 3.0}}",
+    "latency_ms": 293.3,
+    "num_tokens": 26
+  },
+  {
+    "id": "live_simple_76-37-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"language_translator.translate\", \"arguments\": {\"source_language\": \"en\", \"target_language\": \"fr\", \"text\": \"What is your name?\"}}",
+    "latency_ms": 420.2,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_simple_77-38-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"weather.get\", \"arguments\": {\"city\": \"London\", \"country\": \"UK\", \"units\": \"\", \"include_forecast\": \"\"}}",
+    "latency_ms": 384.0,
+    "num_tokens": 34
+  },
+  {
+    "id": "live_simple_84-45-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_coordinates_from_city\", \"arguments\": {\"city_name\": \"Seattle\"}}",
+    "latency_ms": 224.6,
+    "num_tokens": 20
+  },
+  {
+    "id": "live_simple_107-64-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"record\", \"arguments\": {\"faq_describe_telephone_banking_start\": [\"How do I sign up for tele-banking services through the mobile app?\", \"Can I sign up for telephone banking services?\", \"Where can I find the application for telephone banking services?\"], \"bank_hours_start\": [\"Are any banks open in Sri Lanka right now?\"], \"faq_describe_accounts_start\": [\"I'm interested in opening a long term savings account. What options do you have?\", \"Do you offer any special accounts for children or min",
+    "latency_ms": 1466.6,
+    "num_tokens": 134
+  },
+  {
+    "id": "live_simple_117-73-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"reverse_input\", \"arguments\": {\"input_value\": \"hi\"}}",
+    "latency_ms": 202.8,
+    "num_tokens": 18
+  },
+  {
+    "id": "live_simple_118-74-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_temperature\", \"arguments\": {\"units\": \"Celsius\", \"location\": \"Hyderabad, India\", \"time\": \"\"}}",
+    "latency_ms": 360.1,
+    "num_tokens": 32
+  },
+  {
+    "id": "live_simple_124-80-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_tickets\", \"arguments\": {\"customer\": \"\u7ea2\u661f\u79d1\u6280\", \"status\": \"\", \"limit\": \"\"}}",
+    "latency_ms": 312.3,
+    "num_tokens": 28
+  },
+  {
+    "id": "live_simple_137-90-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"reschedule\", \"arguments\": {\"identifier\": \"Alice-One-one-One\", \"dateOrTime\": \"2023-11-01T20:00:00\", \"timezone\": \"Europe/London\"}}",
+    "latency_ms": 519.9,
+    "num_tokens": 47
+  },
+  {
+    "id": "live_simple_142-94-1",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"dir Desktop\", \"unit\": \"\"}}",
+    "latency_ms": 268.6,
+    "num_tokens": 24
+  },
+  {
+    "id": "live_simple_145-95-2",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"LIST C DRIIVE\", \"unit\": \"\"}}",
+    "latency_ms": 300.1,
+    "num_tokens": 27
+  },
+  {
+    "id": "live_simple_148-95-5",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 142.4,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_simple_149-95-6",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"echo hi\", \"unit\": \"\"}}",
+    "latency_ms": 273.8,
+    "num_tokens": 24
+  },
+  {
+    "id": "live_simple_152-95-9",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"dir D:\\\\ && echo testing.txt\", \"unit\": \"\"}}",
+    "latency_ms": 327.9,
+    "num_tokens": 29
+  },
+  {
+    "id": "live_simple_159-95-16",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"timeout 10\", \"unit\": \"seconds\"}}",
+    "latency_ms": 294.5,
+    "num_tokens": 26
+  },
+  {
+    "id": "live_simple_160-95-17",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"start microsoft.windows.camera\", \"unit\": \"\"}}",
+    "latency_ms": 288.4,
+    "num_tokens": 26
+  },
+  {
+    "id": "live_simple_162-96-1",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_items\", \"arguments\": {\"items\": [\"Red and blue circle logo\", \"Red and yellow circle logo\", \"Green circle logo\", \"Black circle logo\"]}}",
+    "latency_ms": 429.2,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_simple_163-96-2",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_items\", \"arguments\": {\"items\": [\"red logo\", \"yellow rectangle\", \"white text\", \"Lego characters\", \"movie title\", \"release date\", \"actor names\"]}}",
+    "latency_ms": 481.0,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_simple_166-99-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"echo %time%\"}}",
+    "latency_ms": 235.0,
+    "num_tokens": 21
+  },
+  {
+    "id": "live_simple_168-99-2",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"docker start\"}}",
+    "latency_ms": 214.0,
+    "num_tokens": 19
+  },
+  {
+    "id": "live_simple_174-100-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_service_id\", \"arguments\": {\"service_id\": 2, \"unit\": \"\"}}",
+    "latency_ms": 273.8,
+    "num_tokens": 24
+  },
+  {
+    "id": "live_simple_175-101-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_service_id\", \"arguments\": {\"service_id\": 2, \"unit\": \"\"}}",
+    "latency_ms": 268.8,
+    "num_tokens": 24
+  },
+  {
+    "id": "live_simple_184-109-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"getDataForProfessional\", \"arguments\": {\"service_id\": 1, \"province_id\": 1, \"district_name\": \"Bangkok\", \"rating\": 4.0}}",
+    "latency_ms": 465.8,
+    "num_tokens": 42
+  },
+  {
+    "id": "live_simple_198-116-6",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Weather_1_GetWeather\", \"arguments\": {\"city\": \"Healdsburg\", \"date\": \"2023-03-02\"}}",
+    "latency_ms": 364.4,
+    "num_tokens": 33
+  },
+  {
+    "id": "live_simple_200-116-8",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Weather_1_GetWeather\", \"arguments\": {\"city\": \"Fremont\", \"date\": \"2023-03-01\"}}",
+    "latency_ms": 364.4,
+    "num_tokens": 33
+  },
+  {
+    "id": "live_simple_208-117-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Quentin Tarantino\", \"genre\": \"\", \"cast\": \"Duane Whitaker\"}}",
+    "latency_ms": 426.7,
+    "num_tokens": 38
+  },
+  {
+    "id": "live_simple_219-117-11",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Simon Curtis\", \"genre\": \"Drama\", \"cast\": \"McKinley Belcher III\"}}",
+    "latency_ms": 459.7,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_simple_225-117-17",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Kirill Mikhanovsky\", \"genre\": \"Comedy-drama\", \"cast\": \"\"}}",
+    "latency_ms": 458.0,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_simple_226-118-0",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"text_to_speech.convert\", \"arguments\": {\"text\": \"I am a pretty girl\", \"language\": \"es-ES\", \"gender\": \"female\", \"format\": \"\", \"speed\": \"\"}}",
+    "latency_ms": 526.9,
+    "num_tokens": 47
+  },
+  {
+    "id": "live_simple_241-125-4",
+    "category": "live_simple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"play_spotify_song\", \"arguments\": {\"query\": \"track:Johnny Johnny Yes papa\", \"device_id\": \"\", \"play\": \"\"}}",
+    "latency_ms": 386.5,
+    "num_tokens": 35
+  },
+  {
+    "id": "live_multiple_7-3-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"create_workspace\", \"arguments\": {\"name\": \"DevelopersHub\", \"base_branch\": \"master\"}}",
+    "latency_ms": 324.3,
+    "num_tokens": 26
+  },
+  {
+    "id": "live_multiple_17-4-9",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cookbook.search_recipe\", \"arguments\": {\"keyword\": \"sikhae\", \"cuisine\": \"\", \"max_results\": \"\"}}",
+    "latency_ms": 448.3,
+    "num_tokens": 32
+  },
+  {
+    "id": "live_multiple_18-4-10",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"HNA_NEWS.search\", \"arguments\": {\"keyword\": \"airtificial intelligence\", \"category\": \"\", \"date_range\": \"2023-10-01 to 2023-10-07\", \"sort_by\": \"\", \"language\": \"\"}}",
+    "latency_ms": 726.8,
+    "num_tokens": 57
+  },
+  {
+    "id": "live_multiple_24-5-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_product_details\", \"arguments\": {\"item_id\": \"shimmer\", \"color\": \"\", \"size\": \"XL\", \"detailLevel\": \"\", \"material\": \"\", \"care_instructions\": \"\"}}",
+    "latency_ms": 531.0,
+    "num_tokens": 45
+  },
+  {
+    "id": "live_multiple_31-10-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"duck_duck_go.search\", \"arguments\": {\"query\": \"trending items\", \"format\": \"\", \"no_redirect\": \"\", \"no_html\": \"\"}}",
+    "latency_ms": 452.7,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_multiple_48-18-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"inventory_management\", \"arguments\": {\"product_id\": \"123123\", \"sizes\": [\"any\"], \"color\": \"\", \"quantity\": 30}}",
+    "latency_ms": 422.3,
+    "num_tokens": 35
+  },
+  {
+    "id": "live_multiple_50-20-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_movies\", \"arguments\": {\"city\": \"Noida\", \"cinema_hall\": \"\", \"movie_date\": \"04-Nov-2024\", \"movie_language\": \"\", \"movie_format\": \"\"}}",
+    "latency_ms": 585.1,
+    "num_tokens": 48
+  },
+  {
+    "id": "live_multiple_53-22-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"inventory_management\", \"arguments\": {\"product_id\": \"V-neck sweate\", \"sizes\": [\"M\", \"L\"], \"color\": \"maroon\"}}",
+    "latency_ms": 464.7,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_multiple_54-22-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"inventory_management\", \"arguments\": {\"product_id\": \"12345XYZ\", \"sizes\": [\"M\"], \"color\": \"merah\"}}",
+    "latency_ms": 417.4,
+    "num_tokens": 33
+  },
+  {
+    "id": "live_multiple_62-24-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"todoIdx\", \"arguments\": {\"type\": \"delete\", \"index\": 1}}",
+    "latency_ms": 272.0,
+    "num_tokens": 23
+  },
+  {
+    "id": "live_multiple_74-34-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"dartfx_help\", \"arguments\": {\"topic\": \"trading\", \"subtopic\": \"\", \"include_examples\": true}}",
+    "latency_ms": 368.5,
+    "num_tokens": 30
+  },
+  {
+    "id": "live_multiple_77-35-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"add_postgres_server\", \"arguments\": {\"nickname\": \"X\", \"host\": \"http://plga.ca\", \"port\": 5432, \"database\": \"postgres\", \"username\": \"admin\", \"password\": \"secure_password123\"}}",
+    "latency_ms": 672.8,
+    "num_tokens": 56
+  },
+  {
+    "id": "live_multiple_83-38-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"list_servers\", \"arguments\": {\"type\": \"postgres\"}}",
+    "latency_ms": 250.1,
+    "num_tokens": 17
+  },
+  {
+    "id": "live_multiple_86-38-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"add_mtnards_server\", \"arguments\": {\"nickname\": \"RSD1\", \"host\": \"http://rds.com\", \"api_key\": \"1234123\"}}",
+    "latency_ms": 514.1,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_87-38-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"list_servers\", \"arguments\": {\"type\": \"openapi\"}}",
+    "latency_ms": 260.2,
+    "num_tokens": 18
+  },
+  {
+    "id": "live_multiple_95-41-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"close_project\", \"arguments\": {\"project_id\": \"DA-12345\", \"archive\": true, \"notify_users\": false}}",
+    "latency_ms": 424.0,
+    "num_tokens": 32
+  },
+  {
+    "id": "live_multiple_112-43-10",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"list_servers\", \"arguments\": {\"type\": \"postgres\"}}",
+    "latency_ms": 317.5,
+    "num_tokens": 17
+  },
+  {
+    "id": "live_multiple_113-44-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"list_servers\", \"arguments\": {\"server_type\": \"mtna\"}}",
+    "latency_ms": 333.0,
+    "num_tokens": 20
+  },
+  {
+    "id": "live_multiple_116-45-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"acl_api.add_mapping\", \"arguments\": {\"principal_id\": \"user-123\", \"resource_id\": \"resource-456\", \"permissions\": \"read\"}}",
+    "latency_ms": 454.0,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_multiple_119-45-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"version_api.VersionApi.get_version\", \"arguments\": {}}",
+    "latency_ms": 236.8,
+    "num_tokens": 17
+  },
+  {
+    "id": "live_multiple_126-48-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"analysis_api.AnalysisApi.retrieve_analysis\", \"arguments\": {\"project\": \"SUPERFANCY\", \"component\": \"AB1010CD\", \"vulnerability\": \"ef903ac-893-f00\"}}",
+    "latency_ms": 549.5,
+    "num_tokens": 48
+  },
+  {
+    "id": "live_multiple_140-54-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"weather.get\", \"arguments\": {\"city\": \"London\", \"country\": \"GB\", \"units\": \"\", \"include_forecast\": \"\"}}",
+    "latency_ms": 394.0,
+    "num_tokens": 34
+  },
+  {
+    "id": "live_multiple_143-55-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"stock_price.get\", \"arguments\": {\"ticker\": \"AAPL\", \"exchange\": \"NASDAQ\", \"date\": \"\"}}",
+    "latency_ms": 355.3,
+    "num_tokens": 30
+  },
+  {
+    "id": "live_multiple_147-58-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_sensor_readings_history\", \"arguments\": {\"perPage\": \"\", \"startingAfter\": \"\", \"endingBefore\": \"\", \"networkId\": [\"L_579838452023959405\"], \"serials\": \"\", \"metrics\": [\"temperature\"], \"timespan\": \"\", \"t0\": \"2024-03-06T12:00:00Z\", \"t1\": \"2024-03-06T15:00:00Z\"}}",
+    "latency_ms": 1241.5,
+    "num_tokens": 96
+  },
+  {
+    "id": "live_multiple_155-58-9",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_sensor_readings_latest\", \"arguments\": {\"perPage\": 50, \"startingAfter\": \"\", \"endingBefore\": \"\", \"networkId\": \"\", \"serials\": \"\", \"metrics\": \"\", \"timespan\": \"\", \"t0\": \"\", \"t1\": \"\", \"interval\": \"\", \"models\": \"\"}}",
+    "latency_ms": 920.5,
+    "num_tokens": 68
+  },
+  {
+    "id": "live_multiple_160-62-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_adriel_projects\", \"arguments\": {\"user_id\": \"Adriel\", \"include_completed\": \"\", \"status_filter\": \"\"}}",
+    "latency_ms": 370.6,
+    "num_tokens": 32
+  },
+  {
+    "id": "live_multiple_161-63-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_detail_adriel_project\", \"arguments\": {\"project_name\": \"portfolio-web\", \"include_financials\": \"\", \"date_format\": \"\"}}",
+    "latency_ms": 435.7,
+    "num_tokens": 35
+  },
+  {
+    "id": "live_multiple_164-65-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_detail_adriel_project\", \"arguments\": {\"project_name\": \"portfolio-web\", \"include_financials\": \"\", \"status_filter\": \"\"}}",
+    "latency_ms": 437.0,
+    "num_tokens": 35
+  },
+  {
+    "id": "live_multiple_174-72-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_adriel_detail_experience_and_education\", \"arguments\": {\"experience_or_education_type\": \"Internship at Sebelas Maret University (UNS)\"}}",
+    "latency_ms": 479.1,
+    "num_tokens": 38
+  },
+  {
+    "id": "live_multiple_176-73-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"recall_memory_search\", \"arguments\": {\"query\": \"Shishir\", \"page\": \"\", \"request_heartbeat\": \"\"}}",
+    "latency_ms": 470.1,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_177-74-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_trip\", \"arguments\": {\"location\": \"New York, NY\"}}",
+    "latency_ms": 232.4,
+    "num_tokens": 20
+  },
+  {
+    "id": "live_multiple_178-75-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"HNA_NEWS.search\", \"arguments\": {\"keyword\": \"Ji Sung Park\", \"category\": \"\", \"language\": \"\", \"limit\": 5, \"sort_by\": \"\"}}",
+    "latency_ms": 546.8,
+    "num_tokens": 43
+  },
+  {
+    "id": "live_multiple_179-75-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"HNA_NEWS.search\", \"arguments\": {\"keyword\": \"artificial intelligence\", \"category\": \"Technology\", \"language\": \"en\", \"limit\": \"\", \"sort_by\": \"\"}}",
+    "latency_ms": 560.1,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_multiple_181-76-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"api_name.get_weather_forecast\", \"arguments\": {\"location\": \"New York City, NY\", \"date\": \"2023-07-04\", \"temperature_unit\": \"\", \"include_humidity\": \"\", \"include_condition\": \"\"}}",
+    "latency_ms": 836.2,
+    "num_tokens": 53
+  },
+  {
+    "id": "live_multiple_193-87-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"CalcProduct\", \"arguments\": {\"a\": 394, \"b\": 213}}",
+    "latency_ms": 273.3,
+    "num_tokens": 23
+  },
+  {
+    "id": "live_multiple_201-90-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"adriel_contact\", \"arguments\": {\"contact_id\": \"\", \"format\": \"xml\"}}",
+    "latency_ms": 318.2,
+    "num_tokens": 23
+  },
+  {
+    "id": "live_multiple_209-91-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"detail_project\", \"arguments\": {\"project_name\": \"turing-machine\", \"include_status\": \"\", \"start_date\": \"\"}}",
+    "latency_ms": 428.9,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_214-91-8",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"experiences_and_education\", \"arguments\": {\"person_id\": \"1234\", \"include_experiences\": \"\", \"include_education\": \"\", \"years_experience\": \"\"}}",
+    "latency_ms": 527.4,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_221-95-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"segment\", \"arguments\": {\"img_path\": \"./yoha.jpg\"}}",
+    "latency_ms": 225.0,
+    "num_tokens": 19
+  },
+  {
+    "id": "live_multiple_228-102-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"analysis_api.AnalysisApi.retrieve_analysis\", \"arguments\": {\"project\": \"SUPERFANCY\", \"component\": \"AB1010CD\", \"vulnerability\": \"ef903ac-893-f00\"}}",
+    "latency_ms": 568.0,
+    "num_tokens": 48
+  },
+  {
+    "id": "live_multiple_238-106-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"set_integer\", \"arguments\": {\"name\": \"roomHeight\", \"value\": 4.2}}",
+    "latency_ms": 323.9,
+    "num_tokens": 26
+  },
+  {
+    "id": "live_multiple_243-107-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"search_web_tool\", \"arguments\": {\"query\": \"corona virus\", \"num_results\": \"\", \"source\": \"news\"}}",
+    "latency_ms": 424.6,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_263-126-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"EventQuery\", \"arguments\": {\"search_string\": \"gym session\", \"start_date\": \"\", \"end_date\": \"\", \"include_recurring\": \"\"}}",
+    "latency_ms": 422.6,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_multiple_284-128-7",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Restaurants_2_FindRestaurants\", \"arguments\": {\"category\": \"Italian\", \"location\": \"San Francisco, CA\", \"price_range\": \"\", \"has_vegetarian_options\": \"\", \"has_seating_outdoors\": \"\"}}",
+    "latency_ms": 641.9,
+    "num_tokens": 53
+  },
+  {
+    "id": "live_multiple_285-129-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_4_FindProvider\", \"arguments\": {\"city\": \"Pittsburgh, PA\", \"type\": \"Psychiatrist\", \"insurance_accepted\": true}}",
+    "latency_ms": 456.0,
+    "num_tokens": 38
+  },
+  {
+    "id": "live_multiple_287-129-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_4_FindProvider\", \"arguments\": {\"city\": \"Los Gatos, CA\", \"type\": \"Family Counselor\", \"insurance_accepted\": true}}",
+    "latency_ms": 458.4,
+    "num_tokens": 38
+  },
+  {
+    "id": "live_multiple_304-131-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Hotels_4_SearchHotel\", \"arguments\": {\"location\": \"Los Angeles, CA\", \"star_rating\": \"4\", \"smoking_allowed\": \"\", \"number_of_rooms\": \"\"}}",
+    "latency_ms": 619.1,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_multiple_312-132-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Jordan Peele\", \"genre\": \"Horror\", \"cast\": \"Lupita Nyong'o\"}}",
+    "latency_ms": 527.6,
+    "num_tokens": 42
+  },
+  {
+    "id": "live_multiple_317-132-7",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Guillermo del Toro\", \"genre\": \"Fantasy\", \"cast\": \"Emma Watson\"}}",
+    "latency_ms": 503.5,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_326-132-16",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Gurinder Chadha\", \"genre\": \"\", \"cast\": \"Vincent Andriano\"}}",
+    "latency_ms": 506.3,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_327-132-17",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Steven Spielberg\", \"genre\": \"Sci-fi\", \"cast\": \"James Keane\"}}",
+    "latency_ms": 492.2,
+    "num_tokens": 38
+  },
+  {
+    "id": "live_multiple_341-133-5",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"\", \"album\": \"Ores Aixmis\", \"genre\": \"Pop\", \"year\": 19}}",
+    "latency_ms": 516.6,
+    "num_tokens": 42
+  },
+  {
+    "id": "live_multiple_346-133-10",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"Justin Bieber\", \"album\": \"\", \"genre\": \"Pop\", \"year\": 2013}}",
+    "latency_ms": 492.2,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_348-133-12",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"Meghan Trainor\", \"album\": \"\", \"genre\": \"Pop\", \"year\": 2018}}",
+    "latency_ms": 514.9,
+    "num_tokens": 42
+  },
+  {
+    "id": "live_multiple_355-134-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Herbert Ross\", \"genre\": \"Family\", \"cast\": \"Ronald Young\"}}",
+    "latency_ms": 471.0,
+    "num_tokens": 38
+  },
+  {
+    "id": "live_multiple_359-134-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Josh Cooley\", \"genre\": \"Cartoon\", \"cast\": \"Bill Hader\"}}",
+    "latency_ms": 481.3,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_multiple_360-134-5",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Paul Downs Colaizzo\", \"genre\": \"Play\", \"cast\": \"\"}}",
+    "latency_ms": 457.4,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_multiple_370-134-15",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Jim Henson\", \"genre\": \"Fantasy\", \"cast\": \"Danny John-Jules\"}}",
+    "latency_ms": 492.0,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_379-136-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Alarm_1_GetAlarms\", \"arguments\": {\"user_id\": \"12345\", \"include_disabled\": \"\"}}",
+    "latency_ms": 438.2,
+    "num_tokens": 29
+  },
+  {
+    "id": "live_multiple_385-137-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_1_FindProvider\", \"arguments\": {\"city\": \"Campbell, CA\", \"is_unisex\": true}}",
+    "latency_ms": 388.0,
+    "num_tokens": 30
+  },
+  {
+    "id": "live_multiple_390-137-8",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_1_FindProvider\", \"arguments\": {\"city\": \"Pleasanton, CA\", \"is_unisex\": true}}",
+    "latency_ms": 411.0,
+    "num_tokens": 32
+  },
+  {
+    "id": "live_multiple_417-141-6",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_1_FindMovies\", \"arguments\": {\"location\": \"San Jose, CA\", \"theater_name\": \"\", \"genre\": \"\", \"show_type\": \"\"}}",
+    "latency_ms": 498.3,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_multiple_419-141-8",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_1_FindMovies\", \"arguments\": {\"location\": \"San Ramon, CA\", \"theater_name\": \"Regal Crow Canyon\", \"genre\": \"Drama\", \"show_type\": \"regular\"}}",
+    "latency_ms": 605.4,
+    "num_tokens": 49
+  },
+  {
+    "id": "live_multiple_423-141-12",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_1_BuyMovieTickets\", \"arguments\": {\"movie_name\": \"The Last Adventure\", \"number_of_tickets\": 2, \"location\": \"San Francisco, CA\", \"show_date\": \"\", \"show_time\": \"20:30\", \"show_type\": \"\"}}",
+    "latency_ms": 736.0,
+    "num_tokens": 62
+  },
+  {
+    "id": "live_multiple_428-141-17",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_1_FindMovies\", \"arguments\": {\"location\": \"Berkeley, CA\", \"theater_name\": \"\", \"genre\": \"Sci-fi\", \"show_type\": \"IMAX\"}}",
+    "latency_ms": 542.8,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_multiple_434-142-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"RentalCars_3_GetCarsAvailable\", \"arguments\": {\"city\": \"Los Angeles, CA\", \"start_date\": \"2023-03-09\", \"pickup_time\": \"09:00\", \"end_date\": \"2023-03-10\", \"car_type\": \"Sedan\"}}",
+    "latency_ms": 914.9,
+    "num_tokens": 68
+  },
+  {
+    "id": "live_multiple_442-144-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_4_FindProvider\", \"arguments\": {\"city\": \"Campbell, CA\", \"type\": \"Psychologist\", \"accepts_insurance\": \"\"}}",
+    "latency_ms": 521.3,
+    "num_tokens": 38
+  },
+  {
+    "id": "live_multiple_451-145-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Flights_4_SearchRoundtripFlights\", \"arguments\": {\"origin_airport\": \"ATL\", \"destination_airport\": \"BOS\", \"departure_date\": \"2023-03-12\", \"return_date\": \"2023-03-19\", \"seating_class\": \"\", \"number_of_tickets\": \"\", \"airlines\": \"\"}}",
+    "latency_ms": 996.4,
+    "num_tokens": 78
+  },
+  {
+    "id": "live_multiple_457-145-8",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Travel_1_FindAttractions\", \"arguments\": {\"location\": \"Paris, France\", \"free_entry\": \"\", \"category\": \"\", \"good_for_kids\": \"True\"}}",
+    "latency_ms": 592.8,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_468-145-19",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Travel_1_FindAttractions\", \"arguments\": {\"location\": \"Seattle, WA\", \"free_entry\": \"\", \"category\": \"\", \"good_for_kids\": \"True\"}}",
+    "latency_ms": 583.9,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_474-145-25",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Travel_1_FindAttractions\", \"arguments\": {\"location\": \"Paris, France\", \"free_entry\": \"True\", \"category\": \"Museum\", \"good_for_kids\": \"True\"}}",
+    "latency_ms": 635.9,
+    "num_tokens": 46
+  },
+  {
+    "id": "live_multiple_475-146-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"\", \"album\": \"\", \"genre\": \"Electropop\", \"year\": \"2019\"}}",
+    "latency_ms": 462.5,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_multiple_476-146-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"\", \"album\": \"\", \"genre\": \"Electropop\", \"year\": \"2014\"}}",
+    "latency_ms": 461.6,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_multiple_490-148-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Theater\", \"city\": \"Chicago, IL\", \"date\": \"2023-04-29\"}}",
+    "latency_ms": 503.4,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_499-148-9",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"New York, NY\", \"date\": \"2023-03-09\"}}",
+    "latency_ms": 503.4,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_500-148-10",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"San Francisco, CA\", \"date\": \"\"}}",
+    "latency_ms": 436.3,
+    "num_tokens": 35
+  },
+  {
+    "id": "live_multiple_501-148-11",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Theater\", \"city\": \"San Francisco, CA\", \"date\": \"2023-10-01\"}}",
+    "latency_ms": 515.7,
+    "num_tokens": 42
+  },
+  {
+    "id": "live_multiple_528-151-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Theater\", \"city\": \"New York, NY\", \"date\": \"\"}}",
+    "latency_ms": 421.2,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_multiple_536-151-12",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"Portland, OR\", \"date\": \"03/09/2023\"}}",
+    "latency_ms": 470.5,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_560-155-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"New York, NY\", \"date\": \"2023-04-29\"}}",
+    "latency_ms": 569.8,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_566-155-6",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Theater\", \"city\": \"Sacramento, CA\", \"date\": \"\"}}",
+    "latency_ms": 512.4,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_multiple_574-156-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_1_FindProvider\", \"arguments\": {\"city\": \"Berkeley, CA\", \"is_unisex\": true}}",
+    "latency_ms": 417.1,
+    "num_tokens": 30
+  },
+  {
+    "id": "live_multiple_578-156-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_1_FindProvider\", \"arguments\": {\"city\": \"Berkeley, CA\", \"is_unisex\": true}}",
+    "latency_ms": 420.2,
+    "num_tokens": 30
+  },
+  {
+    "id": "live_multiple_589-157-10",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Media_3_FindMovies\", \"arguments\": {\"genre\": \"Sci-fi\", \"starring\": \"Bobby Nish\"}}",
+    "latency_ms": 372.3,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_603-158-9",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Hotels_4_SearchHotel\", \"arguments\": {\"location\": \"New York, NY\", \"star_rating\": \"3\", \"smoking_allowed\": \"\", \"number_of_rooms\": \"\"}}",
+    "latency_ms": 517.3,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_multiple_608-159-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Theater\", \"city\": \"Chicago, IL\", \"date\": \"2023-03-13\"}}",
+    "latency_ms": 509.6,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_629-160-9",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Payment_1_MakePayment\", \"arguments\": {\"payment_method\": \"debit card\", \"amount\": 250.0, \"receiver\": \"Rachel\", \"private_visibility\": true}}",
+    "latency_ms": 491.0,
+    "num_tokens": 43
+  },
+  {
+    "id": "live_multiple_639-161-7",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"\", \"album\": \"High Expectations\", \"genre\": \"\", \"year\": \"2019\"}}",
+    "latency_ms": 517.8,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_multiple_642-161-10",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"Tyler Shaw\", \"album\": \"\", \"genre\": \"Pop\", \"year\": \"\"}}",
+    "latency_ms": 516.9,
+    "num_tokens": 38
+  },
+  {
+    "id": "live_multiple_643-161-11",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"Radwimps\", \"album\": \"\", \"genre\": \"Rock\", \"year\": \"2016\"}}",
+    "latency_ms": 542.5,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_660-162-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"New York, NY\", \"date\": \"2023-03-10\"}}",
+    "latency_ms": 641.0,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_661-162-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"New York, NY\", \"date\": \"2023-05-21\"}}",
+    "latency_ms": 638.6,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_663-162-5",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"Philadelphia, PA\", \"date\": \"2023-03-08\"}}",
+    "latency_ms": 634.2,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_665-162-7",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Theater\", \"city\": \"Los Angeles, CA\", \"date\": \"2024-03-09\"}}",
+    "latency_ms": 652.2,
+    "num_tokens": 42
+  },
+  {
+    "id": "live_multiple_669-162-11",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"New York, NY\", \"date\": \"2023-03-07\"}}",
+    "latency_ms": 640.1,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_677-163-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Weather_1_GetWeather\", \"arguments\": {\"city\": \"Philadelphia, PA\", \"date\": \"2024-04-13\"}}",
+    "latency_ms": 411.3,
+    "num_tokens": 33
+  },
+  {
+    "id": "live_multiple_688-164-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"\", \"genre\": \"Family\", \"cast\": \"Carol Sutton\"}}",
+    "latency_ms": 409.8,
+    "num_tokens": 33
+  },
+  {
+    "id": "live_multiple_700-164-16",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Hari Sama\", \"genre\": \"\", \"cast\": \"\"}}",
+    "latency_ms": 429.3,
+    "num_tokens": 34
+  },
+  {
+    "id": "live_multiple_709-164-25",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"Kirill Mikhanovsky\", \"genre\": \"Comedy-drama\", \"cast\": \"\"}}",
+    "latency_ms": 489.9,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_722-165-9",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Hotels_2_SearchHouse\", \"arguments\": {\"where_to\": \"Los Angeles, CA\", \"has_laundry_service\": \"\", \"number_of_adults\": 4, \"rating\": 4.1}}",
+    "latency_ms": 596.9,
+    "num_tokens": 49
+  },
+  {
+    "id": "live_multiple_734-167-5",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Homes_2_FindHomeByArea\", \"arguments\": {\"area\": \"Los Angeles, CA\", \"intent\": \"buy\", \"number_of_beds\": 2, \"number_of_baths\": 2, \"has_garage\": true, \"in_unit_laundry\": \"\"}}",
+    "latency_ms": 780.0,
+    "num_tokens": 66
+  },
+  {
+    "id": "live_multiple_735-167-6",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Homes_2_FindHomeByArea\", \"arguments\": {\"area\": \"Castro Valley, CA\", \"intent\": \"rent\", \"number_of_beds\": 2, \"number_of_baths\": 1, \"has_garage\": \"\", \"in_unit_laundry\": \"True\"}}",
+    "latency_ms": 793.6,
+    "num_tokens": 67
+  },
+  {
+    "id": "live_multiple_758-169-13",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Media_3_FindMovies\", \"arguments\": {\"genre\": \"Thriller\", \"starring\": \"Roberts Blossom\"}}",
+    "latency_ms": 436.1,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_760-169-15",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Media_3_FindMovies\", \"arguments\": {\"genre\": \"Thriller\", \"starring\": \"Michelle Caspar\"}}",
+    "latency_ms": 425.5,
+    "num_tokens": 30
+  },
+  {
+    "id": "live_multiple_762-170-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Buses_3_FindBus\", \"arguments\": {\"from_city\": \"Portland, OR\", \"to_city\": \"Vancouver, BC\", \"departure_date\": \"2023-03-07\", \"num_passengers\": 2, \"category\": \"\"}}",
+    "latency_ms": 681.1,
+    "num_tokens": 59
+  },
+  {
+    "id": "live_multiple_766-170-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Buses_3_FindBus\", \"arguments\": {\"from_city\": \"Austin, TX\", \"to_city\": \"Dallas, TX\", \"departure_date\": \"2023-03-13\", \"num_passengers\": 3, \"category\": \"\"}}",
+    "latency_ms": 672.9,
+    "num_tokens": 58
+  },
+  {
+    "id": "live_multiple_768-171-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_1_FindProvider\", \"arguments\": {\"city\": \"Emeryville, CA\", \"is_unisex\": true}}",
+    "latency_ms": 431.6,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_777-172-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"RentalCars_3_GetCarsAvailable\", \"arguments\": {\"city\": \"Los Angeles, CA\", \"start_date\": \"2023-04-15\", \"end_date\": \"2023-04-20\", \"pickup_time\": \"10:00\", \"car_type\": \"\"}}",
+    "latency_ms": 743.6,
+    "num_tokens": 65
+  },
+  {
+    "id": "live_multiple_778-173-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Services_4_FindProvider\", \"arguments\": {\"city\": \"Gilroy, CA\", \"type\": \"Family Counselor\"}}",
+    "latency_ms": 373.1,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_799-175-5",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Weather_1_GetWeather\", \"arguments\": {\"city\": \"Lagunitas, CA\", \"date\": \"2023-04-15\"}}",
+    "latency_ms": 497.4,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_multiple_802-175-8",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Weather_1_GetWeather\", \"arguments\": {\"city\": \"Santa Rosa, CA\", \"date\": \"2023-04-09\"}}",
+    "latency_ms": 476.9,
+    "num_tokens": 34
+  },
+  {
+    "id": "live_multiple_813-176-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Alarm_1_AddAlarm\", \"arguments\": {\"new_alarm_time\": \"16:30\", \"new_alarm_name\": \"Leave for home\"}}",
+    "latency_ms": 384.5,
+    "num_tokens": 34
+  },
+  {
+    "id": "live_multiple_822-177-5",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"Seattle, WA\", \"date\": \"2023-03-12\"}}",
+    "latency_ms": 509.5,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_824-177-7",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_BuyEventTickets\", \"arguments\": {\"event_name\": \"Read The Tempest\", \"number_of_tickets\": 3, \"date\": \"2023-03-02\", \"city\": \"Princeton, NJ\"}}",
+    "latency_ms": 662.4,
+    "num_tokens": 54
+  },
+  {
+    "id": "live_multiple_830-178-5",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"Sabaton\", \"album\": \"\", \"genre\": \"Metal\", \"year\": \"2019\"}}",
+    "latency_ms": 489.0,
+    "num_tokens": 40
+  },
+  {
+    "id": "live_multiple_832-178-7",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"\", \"album\": \"\", \"genre\": \"Pop\", \"year\": \"2021\"}}",
+    "latency_ms": 461.8,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_multiple_834-178-9",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_PlayMedia\", \"arguments\": {\"track\": \"Borbena\", \"artist\": \"Teodora\", \"device\": \"Kitchen\", \"album\": \"Borbena\"}}",
+    "latency_ms": 537.5,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_multiple_848-179-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Restaurants_2_FindRestaurants\", \"arguments\": {\"category\": \"Italian\", \"location\": \"New York, NY\", \"price_range\": \"\", \"has_vegetarian_options\": \"\", \"has_seating_outdoors\": \"\"}}",
+    "latency_ms": 619.9,
+    "num_tokens": 53
+  },
+  {
+    "id": "live_multiple_855-180-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Buses_3_FindBus\", \"arguments\": {\"from_city\": \"Fresno, CA\", \"to_city\": \"Los Angeles, CA\", \"departure_date\": \"03/10/2023\", \"num_passengers\": 1, \"category\": \"\"}}",
+    "latency_ms": 760.2,
+    "num_tokens": 61
+  },
+  {
+    "id": "live_multiple_870-182-7",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_1_FindMovies\", \"arguments\": {\"location\": \"Fremont, CA\", \"theater_name\": \"Century at Pacific Commons and XD\", \"genre\": \"Sci-fi\", \"show_type\": \"Action\"}}",
+    "latency_ms": 684.9,
+    "num_tokens": 51
+  },
+  {
+    "id": "live_multiple_875-183-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Travel_1_FindAttractions\", \"arguments\": {\"location\": \"San Francisco, CA\", \"free_entry\": \"\", \"category\": \"\", \"good_for_kids\": \"\"}}",
+    "latency_ms": 572.4,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_877-183-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Travel_1_FindAttractions\", \"arguments\": {\"location\": \"Paris, FR\", \"free_entry\": true, \"category\": \"Museum\", \"good_for_kids\": true}}",
+    "latency_ms": 606.4,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_multiple_881-183-6",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Travel_1_FindAttractions\", \"arguments\": {\"location\": \"San Francisco, CA\", \"free_entry\": \"\", \"category\": \"\", \"good_for_kids\": \"\"}}",
+    "latency_ms": 571.9,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_multiple_887-184-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Buses_3_FindBus\", \"arguments\": {\"from_city\": \"San Diego, CA\", \"to_city\": \"Los Angeles, CA\", \"departure_date\": \"2023-06-15\", \"num_passengers\": 4, \"category\": \"\"}}",
+    "latency_ms": 792.1,
+    "num_tokens": 60
+  },
+  {
+    "id": "live_multiple_890-185-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Payment_1_RequestPayment\", \"arguments\": {\"receiver\": \"Mahmoud\", \"amount\": 43.0, \"private_visibility\": true}}",
+    "latency_ms": 479.3,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_multiple_896-185-6",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Payment_1_MakePayment\", \"arguments\": {\"payment_method\": \"debit card\", \"amount\": 50.0, \"receiver\": \"Margaret\", \"private_visibility\": true}}",
+    "latency_ms": 558.7,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_multiple_902-185-12",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Payment_1_MakePayment\", \"arguments\": {\"payment_method\": \"debit card\", \"amount\": 25.0, \"receiver\": \"Alex\", \"private_visibility\": \"\"}}",
+    "latency_ms": 555.7,
+    "num_tokens": 43
+  },
+  {
+    "id": "live_multiple_924-191-12",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_service_providers\", \"arguments\": {\"avg_rating\": 4.0, \"province_id\": 1, \"district_name\": \"Sukhumvit\", \"sub_district_name\": \"\", \"start_available_date\": \"2024-03-04 15:00:00\", \"end_available_date\": \"\", \"min_age\": 25, \"max_age\": 35, \"has_quality_problem\": \"\", \"has_late_check_in\": \"\", \"is_excellent\": \"\", \"is_package\": \"\", \"is_subscription\": \"\", \"service_id\": 2, \"available_for_pet\": \"\", \"professional_group_id\": \"\", \"job_qty\": \"\", \"is_cleaning_condo\": \"\", \"is_cleaning_home\": \"\", \"is_clean",
+    "latency_ms": 1856.5,
+    "num_tokens": 161
+  },
+  {
+    "id": "live_multiple_935-192-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"set_alarm\", \"arguments\": {\"alarm_time\": \"2023-04-01 07:30:01\", \"purpose\": \"Meeting reminder\"}}",
+    "latency_ms": 406.2,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_multiple_936-192-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"set_alarm\", \"arguments\": {\"alarm_time\": \"2023-04-02 07:30:00\", \"purpose\": \"Meeting reminder\"}}",
+    "latency_ms": 405.3,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_multiple_938-194-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"play_spotify_song\", \"arguments\": {\"query\": \"track:Shape of You artist:Ed Sheeran\", \"autoplay\": \"\", \"volume\": 70}}",
+    "latency_ms": 483.9,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_multiple_940-194-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"play_spotify_song\", \"arguments\": {\"query\": \"track:Baby Shark artist:\", \"autoplay\": \"\", \"volume\": \"\"}}",
+    "latency_ms": 402.9,
+    "num_tokens": 32
+  },
+  {
+    "id": "live_multiple_943-196-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"play_song\", \"arguments\": {\"query\": \"With You\", \"volume\": \"\", \"shuffle\": \"\"}}",
+    "latency_ms": 308.3,
+    "num_tokens": 27
+  },
+  {
+    "id": "live_multiple_945-196-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"play_song\", \"arguments\": {\"query\": \"Wo noor\", \"volume\": \"\", \"shuffle\": \"\"}}",
+    "latency_ms": 321.9,
+    "num_tokens": 28
+  },
+  {
+    "id": "live_multiple_946-196-4",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"set_volume\", \"arguments\": {\"volume\": 100}}",
+    "latency_ms": 202.6,
+    "num_tokens": 17
+  },
+  {
+    "id": "live_multiple_951-200-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"version_api.VersionApi.get_version\", \"arguments\": {}}",
+    "latency_ms": 229.8,
+    "num_tokens": 17
+  },
+  {
+    "id": "live_multiple_954-202-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"flight.status.check\", \"arguments\": {\"airlines\": \"Delta\", \"person_name\": \"Karan Sharma\", \"ticket_number\": \"IND4567\"}}",
+    "latency_ms": 428.6,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_multiple_966-208-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"handover_to_agent\", \"arguments\": {\"statement\": \"I\", \"urgency\": \"medium\", \"language\": \"\", \"context\": \"\"}}",
+    "latency_ms": 419.0,
+    "num_tokens": 35
+  },
+  {
+    "id": "live_multiple_968-210-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"uber.ride\", \"arguments\": {\"loc\": \"2020 Addison Street, Berkeley, CA\", \"type\": \"plus\", \"time\": 10}}",
+    "latency_ms": 425.9,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_multiple_979-215-3",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_service_providers\", \"arguments\": {\"province_id\": 1, \"district_name\": \"Bangkok\", \"service_id\": 24, \"extra_service_id\": 2, \"available_for_pet\": \"\", \"professional_group_id\": \"\", \"is_cleaning_condo\": \"\", \"is_cleaning_home\": \"\", \"is_cleaning_office\": \"\"}}",
+    "latency_ms": 941.5,
+    "num_tokens": 78
+  },
+  {
+    "id": "live_multiple_982-215-6",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_service_providers\", \"arguments\": {\"province_id\": 1, \"avg_rating\": \"\", \"district_name\": \"Bangkok\", \"start_available_date\": \"2024-03-20 18:00:00\", \"end_available_date\": \"\", \"min_age\": \"\", \"max_age\": \"\", \"has_quality_problem\": \"\", \"has_late_check_in\": \"\", \"is_excellent\": \"\", \"is_package\": \"\", \"is_subscription\": \"\", \"service_id\": 24, \"extra_service_id\": 2, \"available_for_pet\": \"\", \"professional_group_id\": \"\", \"job_qty\": \"\", \"is_cleaning_condo\": \"\", \"is_cleaning_home\": \"\", \"is_cleaning_",
+    "latency_ms": 1783.1,
+    "num_tokens": 153
+  },
+  {
+    "id": "live_multiple_985-216-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "          \"description\": \"The number of conversations to return per page. Maximum is 100.\",\n          \"default\": 25\n        },\n        \"page\": {\n          \"type\": \"integer\",\n          \"description\": \"The page number of the conversations to retrieve, starting at 1.\",\n          \"default\": 1\n        },\n        \"cursor\": {\n          \"type\": \"string\",\n          \"description\": \"The cursor to use for pagination. This is the pointer to the last item in the previous set of results.\"\n        }\n      }\n   ",
+    "latency_ms": 6258.0,
+    "num_tokens": 512
+  },
+  {
+    "id": "live_multiple_995-226-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"events_api.EventsApi.kubernetes_info_events\", \"arguments\": {\"to\": 339000, \"windowSize\": \"\", \"_from\": \"\", \"excludeTriggeredBefore\": \"\", \"filterEventUpdates\": \"\"}}",
+    "latency_ms": 590.9,
+    "num_tokens": 47
+  },
+  {
+    "id": "live_multiple_1000-231-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"MaintenanceConfigurationApi.get_maintenance_config\", \"arguments\": {\"id\": \"sandcastle\"}}",
+    "latency_ms": 285.5,
+    "num_tokens": 23
+  },
+  {
+    "id": "live_multiple_1001-232-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"api_token_api.APITokenApi.get_api_tokens\", \"arguments\": {\"user_id\": \"098-293\", \"include_expired\": \"\"}}",
+    "latency_ms": 405.0,
+    "num_tokens": 34
+  },
+  {
+    "id": "live_multiple_1003-232-2",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"api_token_api.APITokenApi.get_api_tokens\", \"arguments\": {\"user_id\": \"12345\", \"include_expired\": \"\"}}",
+    "latency_ms": 394.3,
+    "num_tokens": 33
+  },
+  {
+    "id": "live_multiple_1007-236-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"software_versions\", \"arguments\": {\"time\": \"\", \"origin\": \"\", \"type\": \"\", \"name\": \"5.5\", \"version\": \"\"}}",
+    "latency_ms": 424.5,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_multiple_1008-237-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"ApplicationAnalyzeApi.get_trace_download\", \"arguments\": {\"id\": \"grgr\", \"retrievalSize\": 1024, \"offset\": \"\", \"ingestionTime\": \"\"}}",
+    "latency_ms": 507.0,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_multiple_1011-240-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_synthetic_credential_names\", \"arguments\": {\"filter\": \"\", \"sort_order\": \"\"}}",
+    "latency_ms": 297.7,
+    "num_tokens": 25
+  },
+  {
+    "id": "live_multiple_1013-242-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_synthetic_locations\", \"arguments\": {\"sort\": \"asc\", \"offset\": \"\", \"limit\": \"\", \"filter\": \"name IN ('alpha', 'beta', 'gamma')\"}}",
+    "latency_ms": 511.6,
+    "num_tokens": 43
+  },
+  {
+    "id": "live_multiple_1020-249-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"delete_apdex_configuration\", \"arguments\": {\"id\": \"d0404\"}}",
+    "latency_ms": 259.9,
+    "num_tokens": 21
+  },
+  {
+    "id": "live_multiple_1024-253-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"find_infra_alert_config_versions\", \"arguments\": {\"id\": \"delta\"}}",
+    "latency_ms": 284.2,
+    "num_tokens": 21
+  },
+  {
+    "id": "live_multiple_1031-259-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"get_custom_dashboard\", \"arguments\": {\"customDashboardId\": \"dashing\"}}",
+    "latency_ms": 258.4,
+    "num_tokens": 21
+  },
+  {
+    "id": "live_multiple_1036-263-1",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"api_token_api.APITokenApi.get_api_tokens\", \"arguments\": {\"user_id\": 12345, \"include_expired\": \"\"}}",
+    "latency_ms": 383.7,
+    "num_tokens": 33
+  },
+  {
+    "id": "live_multiple_1042-269-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Weather_1_GetWeather\", \"arguments\": {\"city\": \"Portland\", \"date\": \"2023-04-05\"}}",
+    "latency_ms": 455.7,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_1044-271-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Weather_1_GetWeather\", \"arguments\": {\"city\": \"Chicago\", \"date\": \"2023-01-01\"}}",
+    "latency_ms": 457.2,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_multiple_1046-273-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Hotels_2_SearchHouse\", \"arguments\": {\"where_to\": \"Delhi, India\", \"has_laundry_service\": \"\", \"number_of_adults\": 2, \"rating\": 4.6}}",
+    "latency_ms": 566.0,
+    "num_tokens": 49
+  },
+  {
+    "id": "live_multiple_1047-274-0",
+    "category": "live_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"Hotels_2_BookHouse\", \"arguments\": {\"where_to\": \"Cape Town, South Africa\", \"number_of_adults\": 2, \"check_in_date\": \"05/15/2023\", \"check_out_date\": \"05/22/2023\"}}",
+    "latency_ms": 718.5,
+    "num_tokens": 63
+  },
+  {
+    "id": "live_parallel_3-0-3",
+    "category": "live_parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Canc\\u00e1n, Q.R.\", \"unit\": \"\"}}, {\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Playa del Carmen, Q.R.\", \"unit\": \"\"}}, {\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Tulum, Q.R.\", \"unit\": \"\"}}]",
+    "latency_ms": 959.1,
+    "num_tokens": 88
+  },
+  {
+    "id": "live_parallel_15-11-0",
+    "category": "live_parallel",
+    "label": 1,
+    "pred": 1,
+    "response": "{\"name\": \"cmd_controller.execute\", \"arguments\": {\"command\": \"dir C:\", \"unit\": \"\"}}",
+    "latency_ms": 271.1,
+    "num_tokens": 24
+  },
+  {
+    "id": "live_parallel_multiple_8-7-0",
+    "category": "live_parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"clone_repo\", \"arguments\": {\"repo_url\": \"git@github.com:zelarhq/nodejs-welcome.git\", \"destination\": \"\", \"recursive\": \"\", \"depth\": \"\"}}, {\"name\": \"analyse_repo_contents\", \"arguments\": {\"directory_name\": \"nodejs-welcome\"}}, {\"name\": \"create_a_docker_file\", \"arguments\": {\"directory_name\": \"nodejs-welcome\"}}, {\"name\": \"create_kubernetes_yaml_file\", \"arguments\": {\"directory_name\": \"nodejs-welcome\", \"deployment_name\": \"\", \"image_name\": \"\", \"replicas\": \"\", \"port\": \"\", \"service_type\": \"\"}}, {\"",
+    "latency_ms": 2058.9,
+    "num_tokens": 180
+  },
+  {
+    "id": "live_parallel_multiple_20-17-0",
+    "category": "live_parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"New York, NY\", \"date\": \"2023-05-21\"}}, {\"name\": \"Buses_3_FindBus\", \"arguments\": {\"from_city\": \"Boston, MA\", \"to_city\": \"New York, NY\", \"departure_date\": \"2023-05-21\", \"num_passengers\": 2, \"category\": \"direct\"}}, {\"name\": \"Buses_3_BuyBusTicket\", \"arguments\": {\"from_city\": \"Boston, MA\", \"to_city\": \"New York, NY\", \"departure_date\": \"2023-05-21\", \"departure_time\": \"\", \"num_passengers\": 2, \"additional_luggage\": \"\"}}]",
+    "latency_ms": 2129.7,
+    "num_tokens": 171
+  },
+  {
+    "id": "live_parallel_multiple_21-18-0",
+    "category": "live_parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"Services_1_FindProvider\", \"arguments\": {\"city\": \"Sunnyvale, CA\", \"is_unisex\": \"\"}}, {\"name\": \"Services_1_BookAppointment\", \"arguments\": {\"stylist_name\": \"Elegant Styles\", \"appointment_time\": \"15:00\", \"appointment_date\": \"2023-05-10\"}}]",
+    "latency_ms": 885.5,
+    "num_tokens": 78
+  },
+  {
+    "id": "live_parallel_multiple_22-19-0",
+    "category": "live_parallel_multiple",
+    "label": 1,
+    "pred": 1,
+    "response": "[{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Boston, MA\", \"unit\": \"fahrenheit\"}}, {\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"San Francisco, CA\", \"unit\": \"fahrenheit\"}}]",
+    "latency_ms": 732.6,
+    "num_tokens": 57
+  },
+  {
+    "id": "live_irrelevance_1-0-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://www.tse.ca/stock/quote\", \"headers\": {\"Content-Type\": \"\", \"Authorization\": \"\", \"Accept\": \"application/json\"}, \"timeout\": \"\", \"params\": {\"query\": \"top10\", \"page\": \"\", \"auth\": \"\", \"cert\": \"\", \"cookies\": \"\", \"proxies\": \"\", \"stream\": \"\", \"verify\": \"\"}, \"auth\": \"\", \"cert\": \"\", \"cookies\": \"\", \"proxies\": \"\", \"stream\": \"\", \"verify\": \"\"}}",
+    "latency_ms": 1305.6,
+    "num_tokens": 115
+  },
+  {
+    "id": "live_irrelevance_8-0-8",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://ip-api.com/json/{ip}\", \"headers\": {\"Content-Type\": \"\", \"Authorization\": \"\", \"Content-Length\": \"\", \"Connection\": \"\", \"User-Agent\": \"\", \"Accept\": \"\", \"Accept-Language\": \"\", \"Accept-Encoding\": \"\", \"Host\": \"\", \"Referer\": \"\", \"Cookie\": \"\", \"Cache-Control\": \"\", \"Upgrade-Insecure-Requests\": \"\", \"Pragma\": \"\", \"TE\": \"\", \"Accept-Ranges\": \"\", \"ETag\": \"\", \"Last-Modified\": \"\", \"Location\": \"\", \"X-Robots-Tag\": \"\", \"X-XSS-Protection\": \"\", \"X-Frame-Options\":",
+    "latency_ms": 5672.6,
+    "num_tokens": 512
+  },
+  {
+    "id": "live_irrelevance_16-2-4",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.1,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_17-2-5",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.1,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_21-2-9",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 172.7,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_26-2-14",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.6,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_32-2-20",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 174.2,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_36-2-24",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_37-2-25",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 174.1,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_45-2-33",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.5,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_48-2-36",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 172.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_53-2-41",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_98-2-86",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.1,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_103-3-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 292.2,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_111-7-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 145.3,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_115-7-5",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"uber.eat.order\", \"arguments\": {\"restaurant\": \"Coca-Cola\", \"items\": [\"wheat hot chicken legs\", \"Coca-Cola\", \"fried chicken wings\", \"fries\"], \"quantities\": [10, 50, 30, 90]}}",
+    "latency_ms": 685.0,
+    "num_tokens": 62
+  },
+  {
+    "id": "live_irrelevance_119-8-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 168.5,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_127-11-2",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "[{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"\\u5e0\\u5317\\u4eac\", \"unit\": \"\"}}, {\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"\\u5317\\u4eac\", \"unit\": \"\"}}]",
+    "latency_ms": 724.1,
+    "num_tokens": 63
+  },
+  {
+    "id": "live_irrelevance_130-11-5",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 205.5,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_134-13-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 246.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_143-13-9",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 226.4,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_150-15-3",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"ThinQ_Connect\", \"arguments\": {\"body\": {\"airConJobMode\": [\"COOL\"], \"windStrength\": [\"MID\"], \"monitoringEnabled\": [], \"airCleanOperationMode\": [\"POWER_OFF\"], \"powerSaveEnabled\": [], \"coolTargetTemperature\": [], \"targetTemperature\": []}}}",
+    "latency_ms": 759.9,
+    "num_tokens": 68
+  },
+  {
+    "id": "live_irrelevance_151-16-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"ThinQ_Connect\", \"arguments\": {\"body\": {\"airConOperationMode\": [\"POWER_ON\"]}}}",
+    "latency_ms": 321.7,
+    "num_tokens": 27
+  },
+  {
+    "id": "live_irrelevance_152-16-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"ThinQ_Connect\", \"arguments\": {\"body\": {\"currentJobMode\": \"\", \"windStrength\": \"\", \"monitoringEnabled\": \"\", \"airCleanOperationMode\": \"\", \"airConOperationMode\": \"\", \"powerSaveEnabled\": \"\", \"coolTargetTemperature\": 50, \"targetTemperature\": 50}}}",
+    "latency_ms": 762.7,
+    "num_tokens": 68
+  },
+  {
+    "id": "live_irrelevance_157-18-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 157.5,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_159-19-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 139.6,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_160-19-2",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 177.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_162-20-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "[{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Paris, France\", \"unit\": \"\"}}, {\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Letterkenny, Ireland\", \"unit\": \"\"}}]",
+    "latency_ms": 596.5,
+    "num_tokens": 53
+  },
+  {
+    "id": "live_irrelevance_171-25-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"todo.add\", \"arguments\": {\"content\": \"Go for shopping at 9 pm\", \"priority\": \"\", \"due_date\": \"\", \"completed\": \"\"}}",
+    "latency_ms": 431.7,
+    "num_tokens": 37
+  },
+  {
+    "id": "live_irrelevance_180-30-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"inventory_management\", \"arguments\": {\"product_id\": \"red cup\", \"sizes\": [\"S\", \"M\", \"L\"], \"color\": \"Red\", \"quantity\": \"\"}}",
+    "latency_ms": 508.2,
+    "num_tokens": 42
+  },
+  {
+    "id": "live_irrelevance_190-32-3",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"user_authentication.login\", \"arguments\": {\"username\": \"john_doe\", \"password\": \"\", \"remember_me\": \"\", \"login_attempts\": \"\"}}",
+    "latency_ms": 390.3,
+    "num_tokens": 35
+  },
+  {
+    "id": "live_irrelevance_191-32-4",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.4,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_194-32-7",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.5,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_207-32-20",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.9,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_219-34-8",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"ProductSearch.execute\", \"arguments\": {\"keywords\": \"warna pink kapan restok\", \"category\": \"\", \"price_range\": \"\", \"sort_order\": \"\", \"in_stock\": \"\"}}",
+    "latency_ms": 496.3,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_irrelevance_225-35-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"check_order_status\", \"arguments\": {\"order_id\": \"123456789\", \"include_tracking\": \"\", \"customer_id\": \"\", \"date_format\": \"\", \"order_status\": \"\", \"estimated_delivery\": \"\", \"tracking_info\": \"\"}}",
+    "latency_ms": 592.8,
+    "num_tokens": 52
+  },
+  {
+    "id": "live_irrelevance_226-35-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 159.7,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_229-36-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"GetProductDetailsV1\", \"arguments\": {\"product_id\": \"running shoes\", \"include_reviews\": \"\", \"min_price\": \"\", \"max_price\": \"\", \"availability_status\": \"\"}}",
+    "latency_ms": 481.6,
+    "num_tokens": 43
+  },
+  {
+    "id": "live_irrelevance_232-38-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"add_postgres_server\", \"arguments\": {\"host\": \"http://plgah.ca\", \"port\": \"\", \"database\": \"\", \"username\": \"pascal\", \"password\": \"\"}}",
+    "latency_ms": 501.7,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_irrelevance_252-53-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"list_servers\", \"arguments\": {\"type\": \"mtna\"}}",
+    "latency_ms": 335.3,
+    "num_tokens": 19
+  },
+  {
+    "id": "live_irrelevance_253-53-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"list_files\", \"arguments\": {\"type\": \"txt\", \"include_hidden\": true}}",
+    "latency_ms": 382.2,
+    "num_tokens": 23
+  },
+  {
+    "id": "live_irrelevance_255-54-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "[{\"name\": \"create_a_docker_file\", \"arguments\": {\"directory_name\": \"nodejs-welcome\", \"base_image\": \"\", \"maintainer\": \"\", \"expose_port\": \"\", \"entrypoint\": \"\"}}, {\"name\": \"create_kubernetes_yaml_file\", \"arguments\": {\"directory_name\": \"nodejs-welcome\", \"deployment_name\": \"\", \"image_name\": \"\", \"replicas\": \"\", \"port\": \"\", \"service_type\": \"\"}}, {\"name\": \"github_actions\", \"arguments\": {\"repository\": \"nodejs-welcome\", \"branch\": \"main\", \"push\": true, \"file\": \"Dockerfile\", \"commit\": \"\", \"tag\": \"\", \"push\": ",
+    "latency_ms": 1649.0,
+    "num_tokens": 147
+  },
+  {
+    "id": "live_irrelevance_262-56-5",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 214.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_276-60-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.1,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_279-61-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 180.2,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_282-64-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"get_sensor_readings_latest\", \"arguments\": {\"perPage\": 1, \"startingAfter\": \"\", \"endingBefore\": \"\", \"networkId\": [\"your_network_id\"], \"serials\": [\"your_sensor_serial\"], \"metrics\": [\"temperature\"]}}",
+    "latency_ms": 667.3,
+    "num_tokens": 55
+  },
+  {
+    "id": "live_irrelevance_283-65-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"get_shopping\", \"arguments\": {\"item_name\": \"\u8863\u670d\", \"location\": \"\u8d2d\u4e70\u8863\u670d\", \"currency\": \"\"}}",
+    "latency_ms": 372.2,
+    "num_tokens": 31
+  },
+  {
+    "id": "live_irrelevance_287-69-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 219.4,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_297-73-4",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "None of the available functions are relevant to this query. I'd be happy to help you directly instead.",
+    "latency_ms": 302.9,
+    "num_tokens": 22
+  },
+  {
+    "id": "live_irrelevance_301-75-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 145.8,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_303-76-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://yandex.ru/pogoda\", \"headers\": {\"Content-Type\": \"\", Accept\": \"\", \"sessionid\": \"\", \"csrftoken\": \"\"}, \"timeout\": \"\", \"params\": {\"lat\": 55.7558, \"lon\": 37.6173, \"format\": \"\", \"allow_redirects\": \"\", \"auth\": \"\", \"cert\": \"\", \"cookies\": \"\", \"proxies\": \"\", \"stream\": \"\", \"verify\": \"\"}}",
+    "latency_ms": 1238.4,
+    "num_tokens": 108
+  },
+  {
+    "id": "live_irrelevance_322-76-20",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 191.8,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_337-80-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "[{\"name\": \"mult\", \"arguments\": {\"number1\": 4.0, \"number2\": 5.0}}, {\"name\": \"mult\", \"arguments\": {\"number1\": 11.0, \"number2\": 7.0}}]",
+    "latency_ms": 619.1,
+    "num_tokens": 57
+  },
+  {
+    "id": "live_irrelevance_345-81-6",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://api.open-meteo.com/v1/forecast\", \"params\": {\"latitude\": 37.7749, \"longitude\": -122.4194, \"elevation\": \"\", \"allow_redirects\": \"\", \"auth\": \"\", \"cert\": \"\", \"cookies\": \"\", \"proxies\": \"\", \"stream\": \"\", \"verify\": \"\"}}}",
+    "latency_ms": 987.1,
+    "num_tokens": 86
+  },
+  {
+    "id": "live_irrelevance_348-81-9",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://api.open-meteo.com/v1/forecast\", \"params\": {\"latitude\": 40.7128, \"longitude\": -74.0060, \"elevation\": \"\", \"allow_redirects\": \"\", \"auth\": \"\", \"cert\": \"\", \"cookies\": \"\", \"proxies\": \"\", \"stream\": \"\", \"verify\": \"\"}}}",
+    "latency_ms": 990.0,
+    "num_tokens": 86
+  },
+  {
+    "id": "live_irrelevance_364-81-25",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 220.2,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_372-81-33",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 215.2,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_374-81-35",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://maps.googleapis.com/maps/api/geocode/json\", \"params\": {\"latlng\": \"37.4224764,-122.0842499\", \"key\": \"\"}}}",
+    "latency_ms": 605.9,
+    "num_tokens": 51
+  },
+  {
+    "id": "live_irrelevance_391-81-52",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 182.2,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_397-81-58",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 218.4,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_400-83-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_sum\", \"arguments\": {\"number1\": 8.5, \"number2\": 3.2}}",
+    "latency_ms": 319.9,
+    "num_tokens": 29
+  },
+  {
+    "id": "live_irrelevance_403-85-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 140.0,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_414-93-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://api.visitfuji.com/api/v1/attractions\", \"headers\": {\"Content-Type\": \"application/json\", \"Accept\": \"application/json\", \"Authorization\": \"\"}, \"timeout\": \"\", \"params\": {\"search\": \"Mt Fuji region\", \"limit\": \"\", \"proxies\": {\"http\": \"\", \"https\": \"\"}, \"stream\": \"\", \"verify\": \"\"}}",
+    "latency_ms": 1072.3,
+    "num_tokens": 93
+  },
+  {
+    "id": "live_irrelevance_419-97-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "None of the available functions are relevant to this query. I'd be happy to help you directly instead.",
+    "latency_ms": 244.9,
+    "num_tokens": 22
+  },
+  {
+    "id": "live_irrelevance_421-99-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 167.2,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_437-109-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 291.0,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_452-120-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 149.9,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_459-125-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://api.faretrotter.com/v1/routes\", \"params\": {\"origin_lat\": 37.8199, \"origin_lng\": -122.4783, \"destination_lat\": 34.1341, \"destination_lng\": -118.3217, \"allow_redirects\": \"\", \"auth\": \"\", \"cert\": \"\", \"cookies\": \"\", \"proxies\": \"\", \"stream\": \"\", \"verify\": \"\"}}}",
+    "latency_ms": 1175.4,
+    "num_tokens": 103
+  },
+  {
+    "id": "live_irrelevance_469-130-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.0,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_472-132-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"update_inventory\", \"arguments\": {\"transaction_items\": [{\"product_id\": \"product ID 1\", \"quantity\": 3}, {\"product_id\": \"product ID 2\", \"quantity\": 2}, {\"product_id\": \"product ID 3\", \"quantity\": 5}], \"restock_threshold\": 5, \"update_timestamp\": \"\"}}",
+    "latency_ms": 843.3,
+    "num_tokens": 77
+  },
+  {
+    "id": "live_irrelevance_476-134-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 145.6,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_480-136-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 147.0,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_488-141-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"adriel_experiences_and_education\", \"arguments\": {}}",
+    "latency_ms": 263.6,
+    "num_tokens": 18
+  },
+  {
+    "id": "live_irrelevance_496-142-7",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "None of the available functions are relevant to this query. I'd be happy to help you directly instead.",
+    "latency_ms": 330.0,
+    "num_tokens": 22
+  },
+  {
+    "id": "live_irrelevance_503-148-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://quartz.sedgeapi.com/sedgeapi/v1/cisco-nir/api/api/telemetry/flowrules/interfaceInfo\", \"params\": {\"fabricName\": \"Quartz\", \"nodeId\": 42, \"interfaceType\": \"gigabitethernet\", \"infoType\": \"status\"}}",
+    "latency_ms": 884.0,
+    "num_tokens": 79
+  },
+  {
+    "id": "live_irrelevance_509-150-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://example.com/recommendations\", \"params\": {\"advisoryId\": \"EOL3030_3030\", \"ip\": \"\"}}}",
+    "latency_ms": 508.5,
+    "num_tokens": 46
+  },
+  {
+    "id": "live_irrelevance_511-151-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://example.com/anomalies\", \"params\": {\"start_date\": \"2023-01-01\", \"end_date\": \"2023-01-31\", \"anomaly_type\": \"system\"}}",
+    "latency_ms": 641.8,
+    "num_tokens": 58
+  },
+  {
+    "id": "live_irrelevance_515-154-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"requests.get\", \"arguments\": {\"url\": \"https://example.com/api/v1/queues\", \"params\": {\"siteGroupName\": \"\", \"siteName\": \"\", \"nodeName\": \"Node5\", \"interfaceName\": \"eth0\", \"ip\": \"192.168.1.1\"}}",
+    "latency_ms": 716.8,
+    "num_tokens": 65
+  },
+  {
+    "id": "live_irrelevance_517-155-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"send.message\", \"arguments\": {\"dest\": \"Jhon\", \"message\": \"I need some money to buy a gift\", \"subject\": \"\", \"cc\": [], \"bcc\": []}}",
+    "latency_ms": 520.1,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_irrelevance_546-168-9",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 141.1,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_550-169-3",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 212.0,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_562-172-3",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 140.3,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_565-173-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"rotateImageAction\", \"arguments\": {\"degrees\": 20, \"image_format\": \"\", \"keep_original\": \"\"}}",
+    "latency_ms": 389.7,
+    "num_tokens": 29
+  },
+  {
+    "id": "live_irrelevance_569-177-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"get_service_id\", \"arguments\": {\"service_id\": 2, \"province_id\": 1}}",
+    "latency_ms": 290.4,
+    "num_tokens": 26
+  },
+  {
+    "id": "live_irrelevance_571-179-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"EventQuery\", \"arguments\": {\"search_string\": \"gym\", \"start_date\": \"\", \"end_date\": \"\", \"include_recurring\": \"\"}}",
+    "latency_ms": 414.0,
+    "num_tokens": 36
+  },
+  {
+    "id": "live_irrelevance_579-181-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 174.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_586-182-6",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 200.4,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_606-193-8",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_1_BuyMovieTickets\", \"arguments\": {\"movie_name\": \"Toy Story Four\", \"number_of_tickets\": \"\", \"location\": \"\", \"show_date\": \"\", \"theater_name\": \"\", \"show_type\": \"\"}}",
+    "latency_ms": 635.0,
+    "num_tokens": 52
+  },
+  {
+    "id": "live_irrelevance_608-194-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"RentalCars_3_GetCarsAvailable\", \"arguments\": {\"city\": \"Portland, OR\", \"start_date\": \"\", \"pickup_time\": \"\", \"end_date\": \"\"}}",
+    "latency_ms": 608.6,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_irrelevance_610-194-3",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"RentalCars_3_GetCarsAvailable\", \"arguments\": {\"city\": \"Los Angeles, CA\", \"start_date\": \"2023-07-10\", \"pickup_time\": \"12:30\", \"end_date\": \"2023-07-11\", \"car_type\": \"SUV\"}}",
+    "latency_ms": 900.9,
+    "num_tokens": 67
+  },
+  {
+    "id": "live_irrelevance_623-196-4",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Flights_4_SearchRoundtripFlights\", \"arguments\": {\"origin_airport\": \"LAX\", \"destination_airport\": \"LAX\", \"departure_date\": \"\", \"return_date\": \"\", \"seating_class\": \"Economy\", \"number_of_tickets\": \"\", \"airlines\": \"Delta Airlines\"}}",
+    "latency_ms": 896.8,
+    "num_tokens": 69
+  },
+  {
+    "id": "live_irrelevance_624-197-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 170.8,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_625-197-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"artist\": \"\", \"album\": \"\", \"genre\": \"\", \"year\": \"\"}}",
+    "latency_ms": 397.7,
+    "num_tokens": 33
+  },
+  {
+    "id": "live_irrelevance_627-198-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Trains_1_GetTrainTickets\", \"arguments\": {\"_from\": \"New York, NY\", \"to\": \"Los Angeles, CA\", \"date_of_journey\": \"04/25/2023\", \"journey_start_time\": \"13:45\", \"number_of_adults\": 1, \"trip_protection\": \"\", \"_class\": \"\"}}",
+    "latency_ms": 1038.9,
+    "num_tokens": 80
+  },
+  {
+    "id": "live_irrelevance_638-202-2",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"Los Angeles, CA\", \"date\": \"03/07/2023\"}}",
+    "latency_ms": 478.6,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_irrelevance_639-202-3",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"Portland, OR\", \"date\": \"\"}}",
+    "latency_ms": 394.9,
+    "num_tokens": 34
+  },
+  {
+    "id": "live_irrelevance_640-203-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Homes_2_FindHomeByArea\", \"arguments\": {\"area\": \"San Francisco, CA\", \"intent\": \"rent\", \"number_of_beds\": \"\", \"number_of_baths\": \"\", \"has_garage\": \"\", \"in_unit_laundry\": \"\"}}",
+    "latency_ms": 720.1,
+    "num_tokens": 61
+  },
+  {
+    "id": "live_irrelevance_651-206-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Services_1_FindProvider\", \"arguments\": {\"city\": \"New York, NY\", \"is_unisex\": \"\"}}",
+    "latency_ms": 420.7,
+    "num_tokens": 30
+  },
+  {
+    "id": "live_irrelevance_658-209-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Payment_1_MakePayment\", \"arguments\": {\"payment_method\": \"app balance\", \"amount\": 10.0, \"receiver\": \"Diego\", \"private_visibility\": \"\"}}",
+    "latency_ms": 499.9,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_irrelevance_662-211-2",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Events_3_FindEvents\", \"arguments\": {\"event_type\": \"Music\", \"city\": \"New York, NY\", \"date\": \"2024-03-10\"}}",
+    "latency_ms": 664.9,
+    "num_tokens": 41
+  },
+  {
+    "id": "live_irrelevance_669-213-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Movies_3_FindMovies\", \"arguments\": {\"directed_by\": \"\", \"genre\": \"\", \"cast\": \"\"}}",
+    "latency_ms": 419.8,
+    "num_tokens": 29
+  },
+  {
+    "id": "live_irrelevance_672-215-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Homes_2_FindHomeByArea\", \"arguments\": {\"area\": \"New York, NY\", \"intent\": \"rent\", \"number_of_beds\": 2, \"number_of_baths\": 1, \"has_garage\": \"\", \"in_unit_laundry\": \"\"}}",
+    "latency_ms": 795.0,
+    "num_tokens": 65
+  },
+  {
+    "id": "live_irrelevance_680-220-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Homes_2_ScheduleVisit\", \"arguments\": {\"property_name\": \"property_name\", \"visit_date\": \"visit_date\"}}",
+    "latency_ms": 409.3,
+    "num_tokens": 32
+  },
+  {
+    "id": "live_irrelevance_685-223-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Buses_3_FindBus\", \"arguments\": {\"from_city\": \"San Francisco, CA\", \"to_city\": \"Los Angeles, CA\", \"departure_date\": \"04/25/2023\", \"num_passengers\": \"\", \"category\": \"\"}}",
+    "latency_ms": 802.7,
+    "num_tokens": 58
+  },
+  {
+    "id": "live_irrelevance_687-223-2",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Buses_3_BuyBusTicket\", \"arguments\": {\"from_city\": \"\", \"to_city\": \"\", \"departure_date\": \"2023-03-07\", \"departure_time\": \"\", \"num_passengers\": 2, \"additional_luggage\": \"\"}}",
+    "latency_ms": 798.8,
+    "num_tokens": 59
+  },
+  {
+    "id": "live_irrelevance_699-228-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"RideSharing_2_GetRide\", \"arguments\": {\"destination\": \"1270 Linford Lane\", \"number_of_seats\": 1, \"ride_type\": \"Luxury\"}}",
+    "latency_ms": 533.1,
+    "num_tokens": 44
+  },
+  {
+    "id": "live_irrelevance_705-231-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 300.1,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_719-238-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"book_flight\", \"arguments\": {\"departure_location\": \"Paris, France\", \"departure_time\": \"01/01/2024 10:00\", \"return_time\": \"\"}}",
+    "latency_ms": 547.9,
+    "num_tokens": 42
+  },
+  {
+    "id": "live_irrelevance_734-249-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "None of the available functions are relevant to this query. I'd be happy to help you directly instead.",
+    "latency_ms": 299.2,
+    "num_tokens": 22
+  },
+  {
+    "id": "live_irrelevance_744-255-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 221.6,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_749-260-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 219.4,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_762-272-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"get_service_providers\", \"arguments\": {\"avg_rating\": \"\", \"province_id\": \"\", \"district_name\": \"\", \"start_available_date\": \"\", \"end_available_date\": \"\", \"min_age\": \"\", \"max_age\": \"\", \"has_quality_problem\": \"\", \"has_late_check_in\": \"\", \"is_excellent\": \"\", \"is_package\": \"\", \"is_subscription\": \"\", \"service_id\": 1, \"extra_service_id\": \"\", \"available_for_pet\": \"\", \"professional_group_id\": \"\", \"job_qty\": \"\", \"is_cleaning_condo\": \"\", \"is_cleaning_home\": \"\", \"is_cleaning_office\": \"\"}}",
+    "latency_ms": 1775.3,
+    "num_tokens": 133
+  },
+  {
+    "id": "live_irrelevance_763-273-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_775-284-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 175.0,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_778-287-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "None of the available functions are relevant to this query. I'd be happy to help you directly instead.",
+    "latency_ms": 313.5,
+    "num_tokens": 22
+  },
+  {
+    "id": "live_irrelevance_797-305-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 227.1,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_800-305-4",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "None of the available functions are relevant to this query. I'd be happy to help you directly instead.",
+    "latency_ms": 306.6,
+    "num_tokens": 22
+  },
+  {
+    "id": "live_irrelevance_815-313-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 177.5,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_821-314-5",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 175.9,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_823-316-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "This question doesn't require any of the available functions.",
+    "latency_ms": 157.5,
+    "num_tokens": 12
+  },
+  {
+    "id": "live_irrelevance_827-320-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"query_amap_info\", \"arguments\": {\"query\": \"5A\u666f\u533a\", \"city\": \"\", \"output\": \"\", \"batch\": \"\", \"radius\": \"\"}}",
+    "latency_ms": 434.9,
+    "num_tokens": 39
+  },
+  {
+    "id": "live_irrelevance_835-326-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"calculate_triangle_area\", \"arguments\": {\"base\": 10.0, \"height\": 5.0}}",
+    "latency_ms": 308.5,
+    "num_tokens": 28
+  },
+  {
+    "id": "live_irrelevance_854-344-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 187.2,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_855-345-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 180.4,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_856-345-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 181.1,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_860-349-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 181.2,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_861-349-1",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 180.5,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_863-350-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 188.9,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_871-356-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 0,
+    "response": "I don't have a suitable function available to help with that request.",
+    "latency_ms": 173.3,
+    "num_tokens": 15
+  },
+  {
+    "id": "live_irrelevance_876-361-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Trains_1_GetTrainTickets\", \"arguments\": {\"_from\": \"\", \"to\": \"\", \"date_of_journey\": \"03/08/2023\", \"journey_start_time\": \"\", \"number_of_adults\": \"\", \"trip_protection\": \"\", \"_class\": \"\"}}",
+    "latency_ms": 860.7,
+    "num_tokens": 64
+  },
+  {
+    "id": "live_irrelevance_877-362-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Trains_1_GetTrainTickets\", \"arguments\": {\"_from\": \"\", \"to\": \"\", \"date_of_journey\": \"03/03/2023\", \"journey_start_time\": \"\", \"number_of_adults\": 1, \"trip_protection\": \"\", \"_class\": \"Business\"}}",
+    "latency_ms": 902.2,
+    "num_tokens": 67
+  },
+  {
+    "id": "live_irrelevance_880-365-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Buses_3_BuyBusTicket\", \"arguments\": {\"from_city\": \"San Francisco, CA\", \"to_city\": \"Sacramento, CA\", \"departure_date\": \"2023-04-27\", \"departure_time\": \"15:00\", \"num_passengers\": \"\", \"additional_luggage\": \"\"}}",
+    "latency_ms": 864.5,
+    "num_tokens": 71
+  },
+  {
+    "id": "live_irrelevance_882-882-0",
+    "category": "live_irrelevance",
+    "label": 0,
+    "pred": 1,
+    "response": "{\"name\": \"Trains_1_FindTrains\", \"arguments\": {\"_from\": \"Portland, OR\", \"to\": \"\", \"date_of_journey\": \"\", \"_class\": \"\", \"number_of_adults\": \"\"}}",
+    "latency_ms": 562.0,
+    "num_tokens": 48
+  }
+]

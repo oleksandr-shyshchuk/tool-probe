@@ -1,0 +1,32 @@
+{
+  "model_key": "llama-3.2-3b",
+  "layer": 26,
+  "filler_k": 8,
+  "n_samples": 522,
+  "n_no_tool": 169,
+  "n_tool": 353,
+  "f1_macro": 0.6620109148089908,
+  "f1_tool": 0.6924428822495606,
+  "f1_no_tool": 0.631578947368421,
+  "recall_no_tool": 0.8875739644970414,
+  "precision_no_tool": 0.49019607843137253,
+  "roc_auc": 0.8400522989758117,
+  "prompt_len_baseline": {
+    "mean": 748.971264367816,
+    "median": 535.5,
+    "p95": 2002.95,
+    "max": 6582
+  },
+  "prompt_len_augmented": {
+    "mean": 1214.5593869731802,
+    "median": 977.0,
+    "p95": 2624.0499999999997,
+    "max": 4096
+  },
+  "length_growth_factor_median": 1.8244631185807656,
+  "n_truncated": 1,
+  "max_length": 4096,
+  "seed": 42,
+  "splits_path": "data/splits/bfcl_v4_splits.npz",
+  "probe_path": "results/phase3/probes/llama-3.2-3b_L26.pt"
+}

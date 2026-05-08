@@ -1,0 +1,1817 @@
+{
+  "simple_python": {
+    "total": 400,
+    "correct": 380,
+    "wrong": 20,
+    "parse_errors": 0,
+    "accuracy": 95.0,
+    "errors": [
+      {
+        "id": "simple_python_5",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'root_type' not provided and not marked as optional."
+        ],
+        "output": "[{'solve_quadratic': {'a': 3, 'b': -11, 'c': -4}}]"
+      },
+      {
+        "id": "simple_python_28",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'acceleration' not provided and not marked as optional."
+        ],
+        "output": "[{'calculate_displacement': {'initial_velocity': 10, 'time': 5}}]"
+      },
+      {
+        "id": "simple_python_67",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'size' not provided and not marked as optional."
+        ],
+        "output": "[{'identify_bird': {'color': 'green', 'habitat': 'forest'}}]"
+      },
+      {
+        "id": "simple_python_76",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'model' not provided and not marked as optional."
+        ],
+        "output": "[{'prediction.evolution': {'species': 'Homo Sapiens', 'years': 50}}]"
+      },
+      {
+        "id": "simple_python_87",
+        "type": "type_error:nested",
+        "error": [
+          "Nested type checking failed for parameter 'list'. Expected outer type array with inner type <class 'float'>. Parameter value: [5, 3, 4, 1, 2]."
+        ],
+        "output": "[{'array_sort': {'list': [5, 3, 4, 1, 2], 'order': 'ascending'}}]"
+      },
+      {
+        "id": "simple_python_91",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'condition': 'opens on Sunday'. Expected one of ['open on Sundays', 'opens on Sundays']. Case insensitive."
+        ],
+        "output": "[{'get_restaurant': {'cuisine': 'sushi', 'location': 'Boston', 'condition': 'opens on Sunday'}}]"
+      },
+      {
+        "id": "simple_python_96",
+        "type": "value_error:dict_value",
+        "error": [
+          "Invalid value for parameter 'operation': '=='. Expected one of ['=']."
+        ],
+        "output": "[{'database.query': {'table': 'user', 'conditions': [{'field': 'age', 'operation': '>', 'value': '25'}, {'field': 'job', 'operation': '==', 'value': 'engineer'}]}}]"
+      },
+      {
+        "id": "simple_python_103",
+        "type": "type_error:nested",
+        "error": [
+          "Nested type checking failed for parameter 'polynomial'. Expected outer type array with inner type <class 'float'>. Parameter value: [3, 2, -4]."
+        ],
+        "output": "[{'mathematics.calculate_area_under_curve': {'polynomial': [3, 2, -4], 'limits': [-1, 2]}}]"
+      },
+      {
+        "id": "simple_python_151",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'top_n' not provided and not marked as optional."
+        ],
+        "output": "[{'highest_grossing_banks': {'country': 'U.S.', 'year': 2020}}]"
+      },
+      {
+        "id": "simple_python_156",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'details' not provided and not marked as optional."
+        ],
+        "output": "[{'crime_record.get_record': {'case_number': 'CA123456', 'county': 'San Diego'}}]"
+      },
+      {
+        "id": "simple_python_202",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'energy_type': 'solar'. Expected one of ['renewable']. Case insensitive."
+        ],
+        "output": "[{'calculate_emission_savings': {'energy_type': 'solar', 'usage_duration': 3}}]"
+      },
+      {
+        "id": "simple_python_233",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'format' not provided and not marked as optional."
+        ],
+        "output": "[{'european_history.get_event_date': {'event_name': 'Treaty of Tordesillas'}}]"
+      },
+      {
+        "id": "simple_python_247",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'category': 'Physics'. Expected one of ['', 'all']. Case insensitive."
+        ],
+        "output": "[{'historical_contrib.get_contrib': {'scientist': 'Albert Einstein', 'date': '1915-03-17', 'category': 'Physics'}}]"
+      },
+      {
+        "id": "simple_python_267",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'New York, NY'. Expected one of ['New York City, NY']. Case insensitive."
+        ],
+        "output": "[{'find_exhibition': {'location': 'New York, NY', 'art_form': 'sculpture', 'month': 'upcoming', 'user_ratings': 'high'}}]"
+      },
+      {
+        "id": "simple_python_283",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'model': 'Les Paul'. Expected one of ['Gibson Les Paul']. Case insensitive."
+        ],
+        "output": "[{'guitar_price.find': {'model': 'Les Paul', 'condition': 'Excellent', 'location': 'Chicago'}}]"
+      },
+      {
+        "id": "simple_python_369",
+        "type": "value_error:list/tuple",
+        "error": [
+          "Invalid value for parameter 'categories': ['Organic', 'Fruits']. Expected one of [['Organic', 'Vegetables', 'Fruits'], ['Organic', 'Fruits', 'Vegetables'], ['Vegetables', 'Fruits', 'Organic'], ['Fruits', 'Vegetables', 'Organic'], ['Fruits', 'Organic', 'Vegetables'], ['Vegetables', 'Organic', 'Fruits']]."
+        ],
+        "output": "[{'grocery_store.find_nearby': {'location': 'Houston, TX', 'categories': ['Organic', 'Fruits']}}]"
+      },
+      {
+        "id": "simple_python_370",
+        "type": "simple_function_checker:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'safeway.order': {'location': 'Palo Alto, CA', 'items': ['olive oil'], 'quantity': [3]}}, {'safeway.order': {'location': 'Palo Alto, CA', 'items': ['rice'], 'quantity': [5]}}]"
+      },
+      {
+        "id": "simple_python_375",
+        "type": "value_error:list/tuple",
+        "error": [
+          "Invalid value for parameter 'items': ['pumpkin', 'egg']. Expected one of [['pumpkins', 'eggs'], ['pumpkin', 'dozen eggs']]."
+        ],
+        "output": "[{'walmart.check_price': {'items': ['pumpkin', 'egg'], 'quantities': [3, 24]}}]"
+      },
+      {
+        "id": "simple_python_387",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'end_date': '2022-06-03'. Expected one of ['2022-06-04', '06/04/2022', 'Jun.4,2022']. Case insensitive."
+        ],
+        "output": "[{'hotel_booking': {'hotel_name': 'Plaza Hotel', 'location': 'New York, NY', 'start_date': '2022-06-01', 'end_date': '2022-06-03', 'rooms': 1}}]"
+      },
+      {
+        "id": "simple_python_388",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'base_currency': 'US Dollars'. Expected one of ['USD']. Case insensitive."
+        ],
+        "output": "[{'currency_exchange.convert': {'base_currency': 'US Dollars', 'target_currency': 'Canadian Dollars', 'amount': 500}}]"
+      }
+    ]
+  },
+  "multiple": {
+    "total": 200,
+    "correct": 184,
+    "wrong": 16,
+    "parse_errors": 0,
+    "accuracy": 92.0,
+    "errors": [
+      {
+        "id": "multiple_7",
+        "type": "multiple_function_checker:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'wildlife_population.assess_growth': {'species': 'deer', 'location': 'Washington state', 'duration': 10}}, {'ecological_impact.analyze': {'species': 'deer', 'ecosystem': 'woodland', 'location': 'Was"
+      },
+      {
+        "id": "multiple_15",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'month' not provided and not marked as optional."
+        ],
+        "output": "[{'solarFarm.potential': {'coordinates': [43.653225, -79.383186], 'panelArea': 80000}}]"
+      },
+      {
+        "id": "multiple_26",
+        "type": "multiple_function_checker:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'game_rewards.get': {'game': 'Fortnite', 'platform': 'Playstation', 'mission': '', 'trophy': ''}}, {'game_rewards.get': {'game': 'Fortnite', 'platform': 'Playstation', 'mission': 'Kill 50 players', "
+      },
+      {
+        "id": "multiple_51",
+        "type": "simple_function_checker:missing_required",
+        "error": [
+          "Missing required parameter: 'sides_per_die'."
+        ],
+        "output": "[{'dice_roll_probability': {'desired_sum': 7}}]"
+      },
+      {
+        "id": "multiple_53",
+        "type": "simple_function_checker:wrong_func_name",
+        "error": [
+          "Function name 'linear_regression' not found in model output."
+        ],
+        "output": "[{'random_forest_regression': {'independent_var': ['interest_rates', 'unemployment_rates'], 'dependent_var': 'house_prices', 'n_estimators': 100, 'forecast_period': 5}}]"
+      },
+      {
+        "id": "multiple_73",
+        "type": "multiple_function_checker:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'religion.get_origin': {'religion': 'Buddhism'}}, {'religion.get_core_beliefs': {'religion': 'Buddhism'}}, {'religion.get_origin': {'religion': 'Buddhism'}}]"
+      },
+      {
+        "id": "multiple_74",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'artist': 'Vincent van Gogh'. Expected one of ['Van Gogh']. Case insensitive."
+        ],
+        "output": "[{'art_auction.fetch_artwork_price': {'artwork_name': 'Starry Night', 'artist': 'Vincent van Gogh'}}]"
+      },
+      {
+        "id": "multiple_80",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'instruments' not provided and not marked as optional."
+        ],
+        "output": "[{'music_shop.find_nearby': {'location': 'Nashville, TN', 'services': ['Violin Lessons']}}]"
+      },
+      {
+        "id": "multiple_91",
+        "type": "value_error:others",
+        "error": [
+          "Invalid value for parameter 'ingredientLimit': 5. Expected one of [4]."
+        ],
+        "output": "[{'recipe.find': {'mainIngredient': 'apple', 'ingredientLimit': 5}}]"
+      },
+      {
+        "id": "multiple_92",
+        "type": "value_error:list/tuple",
+        "error": [
+          "Invalid value for parameter 'categories': ['vegetarian', 'gluten-free']. Expected one of [['vegan', 'gluten-free'], ['gluten-free', 'vegan']]."
+        ],
+        "output": "[{'walmart.vegan_products': {'location': 'Denver, CO', 'categories': ['vegetarian', 'gluten-free']}}]"
+      },
+      {
+        "id": "multiple_93",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'Marriott, New York'. Expected one of ['New York', 'New York, NY', 'NYC']. Case insensitive."
+        ],
+        "output": "[{'hotel.book': {'location': 'Marriott, New York', 'roomType': 'deluxe', 'nights': 2, 'additional_services': ['breakfast']}}]"
+      },
+      {
+        "id": "multiple_119",
+        "type": "value_error:dict_value",
+        "error": [
+          "Invalid value for parameter 'operation': '=='. Expected one of ['=']."
+        ],
+        "output": "[{'database.query': {'table': 'user', 'conditions': [{'field': 'age', 'operation': '>', 'value': '25'}, {'field': 'job', 'operation': '==', 'value': 'engineer'}]}}]"
+      },
+      {
+        "id": "multiple_134",
+        "type": "simple_function_checker:missing_optional",
+        "error": [
+          "Optional parameter 'details' not provided and not marked as optional."
+        ],
+        "output": "[{'crime_record.get_record': {'case_number': 'CA123456', 'county': 'San Diego'}}]"
+      },
+      {
+        "id": "multiple_167",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'key': 'C major'. Expected one of ['C']. Case insensitive."
+        ],
+        "output": "[{'music_generator.generate_melody': {'key': 'C major', 'start_note': 'C4', 'length': 16}}]"
+      },
+      {
+        "id": "multiple_187",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'location': 'Los Angeles, CA'. Expected one of ['Los Angeles', 'LA']. Case insensitive."
+        ],
+        "output": "[{'whole_foods.check_price': {'location': 'Los Angeles, CA', 'items': ['tomatoes', 'lettuce']}}]"
+      },
+      {
+        "id": "multiple_191",
+        "type": "value_error:string",
+        "error": [
+          "Invalid value for parameter 'room_type': 'luxury room'. Expected one of ['luxury', 'Luxury']. Case insensitive."
+        ],
+        "output": "[{'book_hotel': {'hotel_name': 'Hotel Paradise', 'location': 'Las Vegas', 'room_type': 'luxury room', 'start_date': '05-12-2022', 'stay_duration': 3, 'view': 'city view'}}]"
+      }
+    ]
+  },
+  "parallel": {
+    "total": 200,
+    "correct": 151,
+    "wrong": 49,
+    "parse_errors": 0,
+    "accuracy": 75.5,
+    "errors": [
+      {
+        "id": "parallel_5",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'sort_by_rating': False. Expected one of [True]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "streaming_services.shows_list_and_ratings": {
+                  "streaming_service": "Netflix",
+                  "show_list": [
+                    "Friends"
+                  ],
+                  "sort_by_rating": false
+                }
+              },
+              "possible_answer_item": {
+                "streaming_services.shows_list_and_ratings": {
+                  "streaming_service": [
+                    "Netflix"
+                  ],
+                  "show_list": [
+                    [
+                      "Friends"
+                    ]
+                  ],
+                  "sort_by_rating": [
+                    true
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'streaming_service': 'Hulu'. Expected one of ['Netflix']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "streaming_services.shows_list_and_ratings": {
+                  "streaming_service": "Hulu",
+                  "show_list": [
+                    "The Office",
+                    "Stranger Things"
+                  ],
+                  "sort_by_rating": true
+                }
+              },
+              "possible_answer_item": {
+                "streaming_services.shows_list_and_ratings": {
+                  "streaming_service": [
+                    "Netflix"
+                  ],
+                  "show_list": [
+                    [
+                      "Friends"
+                    ]
+                  ],
+                  "sort_by_rating": [
+                    true
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'streaming_services.shows_list_and_ratings': {'streaming_service': 'Netflix', 'show_list': ['Friends'], 'sort_by_rating': False}}, {'streaming_services.shows_list_and_ratings': {'streaming_service':"
+      },
+      {
+        "id": "parallel_8",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2, 3] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'year': 2021. Expected one of ['', 2000]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "database_us_census.get_population": {
+                  "area": "New York City, NY",
+                  "type": "city",
+                  "year": 2021
+                }
+              },
+              "possible_answer_item": {
+                "database_us_census.get_population": {
+                  "area": [
+                    "New York City",
+                    "NY",
+                    "New York City, NY",
+                    "NYC"
+                  ],
+                  "type": [
+                    "city"
+                  ],
+                  "year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'area': 'Los Angeles, CA'. Expected one of ['New York City', 'NY', 'New York City, NY', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "database_us_census.get_population": {
+                  "area": "Los Angeles, CA",
+                  "type": "city",
+                  "year": 2021
+                }
+              },
+              "possible_answer_item": {
+                "database_us_census.get_population": {
+                  "area": [
+                    "New York City",
+                    "NY",
+                    "New York City, NY",
+                    "NYC"
+                  ],
+                  "type": [
+                    "city"
+                  ],
+                  "year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Invalid value for parameter 'area': 'Alaska'. Expected one of ['New York City', 'NY', 'New York City, NY', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "database_us_census.get_population": {
+                  "area": "Alaska",
+                  "type": "state",
+                  "year": 2021
+                }
+              },
+              "possible_answer_item": {
+                "database_us_census.get_population": {
+                  "area": [
+                    "New York City",
+                    "NY",
+                    "New York City, NY",
+                    "NYC"
+                  ],
+                  "type": [
+                    "city"
+                  ],
+                  "year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 3": {
+              "sub_error": [
+                "Invalid value for parameter 'area': 'USA'. Expected one of ['New York City', 'NY', 'New York City, NY', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "database_us_census.get_population": {
+                  "area": "USA",
+                  "type": "country",
+                  "year": 2021
+                }
+              },
+              "possible_answer_item": {
+                "database_us_census.get_population": {
+                  "area": [
+                    "New York City",
+                    "NY",
+                    "New York City, NY",
+                    "NYC"
+                  ],
+                  "type": [
+                    "city"
+                  ],
+                  "year": [
+                    "",
+                    2000
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'database_us_census.get_population': {'area': 'New York City, NY', 'type': 'city', 'year': 2021}}, {'database_us_census.get_population': {'area': 'Los Angeles, CA', 'type': 'city', 'year': 2021}}, {"
+      },
+      {
+        "id": "parallel_9",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'find_movie_showing': {'location': 'San Diego, CA', 'movie': ['Tenet', 'No Time To Die'], 'time': ['17:00', '20:30']}}]"
+      },
+      {
+        "id": "parallel_13",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Optional parameter 'confidence_level' not provided and not marked as optional."
+              ],
+              "sub_error_type": "simple_function_checker:missing_optional",
+              "model_output_item": {
+                "confidence_interval.calculate": {
+                  "sample_std_dev": 10,
+                  "sample_size": 50,
+                  "sample_mean": 25
+                }
+              },
+              "possible_answer_item": {
+                "confidence_interval.calculate": {
+                  "sample_std_dev": [
+                    10
+                  ],
+                  "sample_size": [
+                    50
+                  ],
+                  "sample_mean": [
+                    25
+                  ],
+                  "confidence_level": [
+                    0.95
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'sample_size': 150. Expected one of [50]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "confidence_interval.calculate": {
+                  "sample_std_dev": 10,
+                  "sample_size": 150,
+                  "sample_mean": 25
+                }
+              },
+              "possible_answer_item": {
+                "confidence_interval.calculate": {
+                  "sample_std_dev": [
+                    10
+                  ],
+                  "sample_size": [
+                    50
+                  ],
+                  "sample_mean": [
+                    25
+                  ],
+                  "confidence_level": [
+                    0.95
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'confidence_interval.calculate': {'sample_std_dev': 10, 'sample_size': 50, 'sample_mean': 25}}, {'confidence_interval.calculate': {'sample_std_dev': 10, 'sample_size': 150, 'sample_mean': 25}}]"
+      },
+      {
+        "id": "parallel_18",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1, 2] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'number_of_years': 15. Expected one of [5]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "financials.calculate_future_value": {
+                  "present_value": 1000,
+                  "annual_interest_rate": 0.05,
+                  "number_of_years": 15
+                }
+              },
+              "possible_answer_item": {
+                "financials.calculate_future_value": {
+                  "present_value": [
+                    1000
+                  ],
+                  "annual_interest_rate": [
+                    0.05
+                  ],
+                  "number_of_years": [
+                    5
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Invalid value for parameter 'number_of_years': 10. Expected one of [5]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "financials.calculate_future_value": {
+                  "present_value": 1000,
+                  "annual_interest_rate": 0.05,
+                  "number_of_years": 10
+                }
+              },
+              "possible_answer_item": {
+                "financials.calculate_future_value": {
+                  "present_value": [
+                    1000
+                  ],
+                  "annual_interest_rate": [
+                    0.05
+                  ],
+                  "number_of_years": [
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'financials.calculate_future_value': {'present_value': 1000, 'annual_interest_rate': 0.05, 'number_of_years': 1}}, {'financials.calculate_future_value': {'present_value': 1000, 'annual_interest_rate"
+      },
+      {
+        "id": "parallel_22",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'court_info.get_case_status': {'case_number': 'XY1234', 'court': 'Los Angeles County Court', 'details': 'status'}}, {'court_info.get_case_status': {'case_number': 'GH5678', 'court': 'Orange County C"
+      },
+      {
+        "id": "parallel_26",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'court_case.find': {'location': 'New York District', 'case_number': ['67813', '71249'], 'case_type': 'Civil'}}, {'court_case.find': {'location': 'New York District', 'case_number': ['67813', '71249'"
+      },
+      {
+        "id": "parallel_29",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'adults': 1. Expected one of [0]."
+              ],
+              "sub_error_type": "value_error:dict_value",
+              "model_output_item": {
+                "waste_calculation.calculate": {
+                  "population": {
+                    "adults": 1,
+                    "children": 0,
+                    "singles": 1
+                  },
+                  "location": "New York"
+                }
+              },
+              "possible_answer_item": {
+                "waste_calculation.calculate": {
+                  "population": [
+                    {
+                      "adults": [
+                        0
+                      ],
+                      "children": [
+                        0
+                      ],
+                      "singles": [
+                        1
+                      ]
+                    }
+                  ],
+                  "location": [
+                    "New York",
+                    "New York, NY",
+                    "NY",
+                    "New York City",
+                    "NYC"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'waste_calculation.calculate': {'population': {'adults': 2, 'children': 2, 'singles': 0}, 'location': 'Los Angeles'}}, {'waste_calculation.calculate': {'population': {'adults': 1, 'children': 0, 'si"
+      },
+      {
+        "id": "parallel_33",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'get_president_and_vp': {'year': 1980, 'position': 'president'}}, {'get_president_and_vp': {'year': 1980, 'position': 'vice president'}}, {'get_president_and_vp': {'year': 2016, 'position': 'preside"
+      },
+      {
+        "id": "parallel_34",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'religion_history.track': {'region': 'Egypt and Turkey', 'religion': 'Christianity', 'start_year': 100, 'end_year': 1500}}]"
+      },
+      {
+        "id": "parallel_38",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Optional parameter 'shortest_route' not provided and not marked as optional."
+              ],
+              "sub_error_type": "simple_function_checker:missing_optional",
+              "model_output_item": {
+                "calc_distance": {
+                  "start_loc": "New York",
+                  "end_loc": "Washington DC"
+                }
+              },
+              "possible_answer_item": {
+                "calc_distance": {
+                  "start_loc": [
+                    "New York",
+                    "New York, NY",
+                    "New York City",
+                    "NYC"
+                  ],
+                  "end_loc": [
+                    "Washington DC",
+                    "Washington D.C."
+                  ],
+                  "shortest_route": [
+                    true
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'start_loc': 'Los Angeles'. Expected one of ['New York', 'New York, NY', 'New York City', 'NYC']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "calc_distance": {
+                  "start_loc": "Los Angeles",
+                  "end_loc": "San Francisco",
+                  "shortest_route": true
+                }
+              },
+              "possible_answer_item": {
+                "calc_distance": {
+                  "start_loc": [
+                    "New York",
+                    "New York, NY",
+                    "New York City",
+                    "NYC"
+                  ],
+                  "end_loc": [
+                    "Washington DC",
+                    "Washington D.C."
+                  ],
+                  "shortest_route": [
+                    true
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'calc_distance': {'start_loc': 'New York', 'end_loc': 'Washington DC'}}, {'calc_distance': {'start_loc': 'Los Angeles', 'end_loc': 'San Francisco', 'shortest_route': True}}]"
+      },
+      {
+        "id": "parallel_40",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'museum.exhibition_detail': {'exhibition_name': 'Wonder of Nature', 'museum_name': 'Louvre', 'visitor_type': ['adult']}}, {'museum.exhibition_detail': {'exhibition_name': 'Wonder of Nature', 'museum"
+      },
+      {
+        "id": "parallel_51",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Optional parameter 'diet' not provided and not marked as optional."
+              ],
+              "sub_error_type": "simple_function_checker:missing_optional",
+              "model_output_item": {
+                "recipe_search.find": {
+                  "dish": "Vegan Salad"
+                }
+              },
+              "possible_answer_item": {
+                "recipe_search.find": {
+                  "dish": [
+                    "Salad",
+                    "salad",
+                    "Vegan Salad",
+                    "vegan salad"
+                  ],
+                  "diet": [
+                    "Vegan"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'recipe_search.find': {'dish': 'Chicken Noodle Soup'}}, {'recipe_search.find': {'dish': 'Vegan Salad'}}]"
+      },
+      {
+        "id": "parallel_59",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'from_currency': 'Pound'. Expected one of ['pounds', 'GBP']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_conversion_cost": {
+                  "amount": 200,
+                  "from_currency": "Pound",
+                  "to_currency": "USD"
+                }
+              },
+              "possible_answer_item": {
+                "get_conversion_cost": {
+                  "amount": [
+                    200
+                  ],
+                  "from_currency": [
+                    "pounds",
+                    "GBP"
+                  ],
+                  "to_currency": [
+                    "dollars",
+                    "USD"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_conversion_cost': {'amount': 15000, 'from_currency': 'Euro', 'to_currency': 'USD'}}, {'get_conversion_cost': {'amount': 200, 'from_currency': 'Pound', 'to_currency': 'USD'}}]"
+      },
+      {
+        "id": "parallel_65",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'calculate_circumference': {'radius': 5, 'unit': 'cm'}}, {'calculate_circumference': {'radius': 10, 'unit': 'cm'}}, {'calculate_circumference': {'radius': 15, 'unit': 'cm'}}, {'calculate_circumferen"
+      },
+      {
+        "id": "parallel_67",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'geometry.calculate_area_circle': {'radius': 5, 'unit': 'm'}}, {'geometry.calculate_area_circle': {'radius': 10, 'unit': 'm'}}, {'comparison.compare_areas': {'area1': 25, 'area2': 100}}]"
+      },
+      {
+        "id": "parallel_68",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'calculate_area': {'base': 12, 'height': 15}}, {'calculate_area': {'base': 18, 'height': 24}}, {'add_areas': {'areas': [90, 216], 'unit': 'm\u00b2'}}]"
+      },
+      {
+        "id": "parallel_69",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'calculate_triangle_area': {'base': 10, 'height': 5}}, {'calculate_triangle_area': {'base': 8, 'height': 6}}, {'add_numbers': {'num1': 25, 'num2': 24}}]"
+      },
+      {
+        "id": "parallel_71",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'function': \"{{'result': '<result_of_previous_calculation>', 'x_value': 2}}\". Expected one of ['9x**2 - 4x + 5', 'lambda x: 9x**2 - 4x + 5']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "calculate_derivative": {
+                  "function": "{{'result': '<result_of_previous_calculation>', 'x_value': 2}}"
+                }
+              },
+              "possible_answer_item": {
+                "calculate_derivative": {
+                  "function": [
+                    "9x**2 - 4x + 5",
+                    "lambda x: 9x**2 - 4x + 5"
+                  ],
+                  "x_value": [
+                    2
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'calculate_derivative': {'function': '3*x**3 - 2*x**2 + 5*x - 7', 'x_value': 4}}, {'calculate_derivative': {'function': \"{{'result': '<result_of_previous_calculation>', 'x_value': 2}}\"}}]"
+      },
+      {
+        "id": "parallel_72",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'integrate': {'function': 'x^3', 'start_x': 2, 'end_x': 5, 'method': 'trapezoid'}}, {'integrate': {'function': 'x^3', 'start_x': 2, 'end_x': 5, 'method': 'simpson'}}, {'integrate': {'function': '2x^"
+      }
+    ]
+  },
+  "parallel_multiple": {
+    "total": 200,
+    "correct": 160,
+    "wrong": 40,
+    "parse_errors": 0,
+    "accuracy": 80.0,
+    "errors": [
+      {
+        "id": "parallel_multiple_2",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'circle.calculate_area': {'radius': 5}}, {'circle.calculate_circumference': {'diameter': 10}}, {'circle.calculate_area': {'radius': 5}}]"
+      },
+      {
+        "id": "parallel_multiple_13",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'substance': 'Aluminum'. Expected one of ['Aluminium', 'aluminium']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "energy_calculator.calculate": {
+                  "substance": "Aluminum",
+                  "mass": 100.0,
+                  "initial_temperature": 25.0,
+                  "final_temperature": 100.0
+                }
+              },
+              "possible_answer_item": {
+                "energy_calculator.calculate": {
+                  "substance": [
+                    "Aluminium",
+                    "aluminium"
+                  ],
+                  "mass": [
+                    100.0
+                  ],
+                  "initial_temperature": [
+                    25.0
+                  ],
+                  "final_temperature": [
+                    100.0
+                  ],
+                  "unit": [
+                    "joules",
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'energy_calculator.calculate': {'substance': 'water', 'mass': 100.0, 'initial_temperature': 25.0, 'final_temperature': 100.0}}, {'energy_calculator.calculate': {'substance': 'Aluminum', 'mass': 100."
+      },
+      {
+        "id": "parallel_multiple_21",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'x': \"${data['sales']}\". Expected one of [\"data['sales']\"]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "linear_regression_fit": {
+                  "x": "${data['sales']}",
+                  "y": "${data['future_sales']}",
+                  "return_residuals": true
+                }
+              },
+              "possible_answer_item": {
+                "linear_regression_fit": {
+                  "x": [
+                    "data['sales']"
+                  ],
+                  "y": [
+                    "data['future_sales']"
+                  ],
+                  "return_residuals": [
+                    true
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'data_loading': {'file_path': 'dataset.csv'}}, {'linear_regression_fit': {'x': \"${data['sales']}\", 'y': \"${data['future_sales']}\", 'return_residuals': True}}]"
+      },
+      {
+        "id": "parallel_multiple_29",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'court_records.search_cases': {'location': 'New York', 'query': 'Theft', 'year': 2021, 'limit': 5}}, {'court_records.search_cases': {'location': 'San Francisco', 'query': 'Theft', 'year': 2021, 'lim"
+      },
+      {
+        "id": "parallel_multiple_31",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'lawsuit.fetch_details': {'company_name': 'Pacific Gas and Electric'}}, {'lawsuit.judge': {'company_name': 'Tesla Inc.', 'lawsuit_id': 123}}]"
+      },
+      {
+        "id": "parallel_multiple_37",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'number': 5. Expected one of [1, '']."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "history.get_important_figures": {
+                  "event": "World War 2",
+                  "number": 5
+                }
+              },
+              "possible_answer_item": {
+                "history.get_important_figures": {
+                  "event": [
+                    "World War 2",
+                    "WW2",
+                    "World War 2 in Europe"
+                  ],
+                  "number": [
+                    1,
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'history.get_timeline': {'event': 'World War 2', 'region': 'Europe'}}, {'history.get_important_figures': {'event': 'World War 2', 'number': 5}}]"
+      },
+      {
+        "id": "parallel_multiple_42",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [2] of model output for index 2 of possible answers.",
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Invalid value for parameter 'museum': 'Metropolitan Museum of Art, New York'. Expected one of ['Metropolitan Museum of Art', 'Metropolitan Museum']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "artwork.find": {
+                  "museum": "Metropolitan Museum of Art, New York",
+                  "type": "Painting",
+                  "artist": "Picasso"
+                }
+              },
+              "possible_answer_item": {
+                "artwork.find": {
+                  "museum": [
+                    "Metropolitan Museum of Art",
+                    "Metropolitan Museum"
+                  ],
+                  "type": [
+                    "painting"
+                  ],
+                  "artist": [
+                    "Picasso"
+                  ],
+                  "material": [
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'artwork.find': {'museum': 'Modern Arts Museum, New York', 'type': 'Sculpture', 'material': 'Bronze'}}, {'artwork.find': {'museum': 'Louvre Museum, Paris', 'type': 'Sculpture', 'material': 'Stone'}}"
+      },
+      {
+        "id": "parallel_multiple_43",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'sculpture_size': [4, 4, 0]. Expected one of [[4, 4]]."
+              ],
+              "sub_error_type": "value_error:list/tuple",
+              "model_output_item": {
+                "get_artwork_price": {
+                  "museum_location": "Philadelphia",
+                  "sculpture_material": "marble",
+                  "sculpture_size": [
+                    4,
+                    4,
+                    0
+                  ]
+                }
+              },
+              "possible_answer_item": {
+                "get_artwork_price": {
+                  "museum_location": [
+                    "Philadelphia"
+                  ],
+                  "sculpture_material": [
+                    "marble"
+                  ],
+                  "sculpture_size": [
+                    [
+                      4,
+                      4
+                    ]
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'museum_location': 'New York'. Expected one of ['Philadelphia']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "get_artwork_price": {
+                  "museum_location": "New York",
+                  "sculpture_material": "bronze",
+                  "sculpture_size": [
+                    6,
+                    3,
+                    0
+                  ]
+                }
+              },
+              "possible_answer_item": {
+                "get_artwork_price": {
+                  "museum_location": [
+                    "Philadelphia"
+                  ],
+                  "sculpture_material": [
+                    "marble"
+                  ],
+                  "sculpture_size": [
+                    [
+                      4,
+                      4
+                    ]
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'get_artwork_price': {'museum_location': 'Philadelphia', 'sculpture_material': 'marble', 'sculpture_size': [4, 4, 0]}}, {'get_artwork_price': {'museum_location': 'New York', 'sculpture_material': 'b"
+      },
+      {
+        "id": "parallel_multiple_55",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1, 2] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'recipe': 'homemade gluten-free spaghetti'. Expected one of ['spaghetti', 'homemade healthy spaghetti', 'Homemade healthy gluten free spaghetti', 'homemade_spaghetti']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "recipe_prep_time": {
+                  "recipe": "homemade gluten-free spaghetti"
+                }
+              },
+              "possible_answer_item": {
+                "recipe_prep_time": {
+                  "recipe": [
+                    "spaghetti",
+                    "homemade healthy spaghetti",
+                    "Homemade healthy gluten free spaghetti",
+                    "homemade_spaghetti"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'recipe_prep_time' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "recipe_nutrition_info": {
+                  "recipe": "homemade gluten-free spaghetti"
+                }
+              },
+              "possible_answer_item": {
+                "recipe_prep_time": {
+                  "recipe": [
+                    "spaghetti",
+                    "homemade healthy spaghetti",
+                    "Homemade healthy gluten free spaghetti",
+                    "homemade_spaghetti"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'recipe_search': {'ingredient': 'spaghetti', 'dietary_requirements': ['gluten_free'], 'isHomemade': True}}, {'recipe_prep_time': {'recipe': 'homemade gluten-free spaghetti'}}, {'recipe_nutrition_inf"
+      },
+      {
+        "id": "parallel_multiple_69",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2, 3] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'depreciation_rate': 2.0. Expected one of [0.02]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "finance.property_depreciation": {
+                  "initial_cost": 500000,
+                  "depreciation_rate": 2,
+                  "years": 5,
+                  "monthly": false
+                }
+              },
+              "possible_answer_item": {
+                "finance.property_depreciation": {
+                  "initial_cost": [
+                    500000.0
+                  ],
+                  "depreciation_rate": [
+                    0.02
+                  ],
+                  "years": [
+                    5
+                  ],
+                  "monthly": [
+                    ""
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'finance.property_depreciation' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "finance.inflation_adjustment": {
+                  "initial_sum": 200000,
+                  "years": 5,
+                  "inflation_rate": 3
+                }
+              },
+              "possible_answer_item": {
+                "finance.property_depreciation": {
+                  "initial_cost": [
+                    500000.0
+                  ],
+                  "depreciation_rate": [
+                    0.02
+                  ],
+                  "years": [
+                    5
+                  ],
+                  "monthly": [
+                    ""
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'finance.property_depreciation' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "finance.loan_repayment": {
+                  "loan_amount": 300000,
+                  "interest_rate": 4,
+                  "loan_term": 10
+                }
+              },
+              "possible_answer_item": {
+                "finance.property_depreciation": {
+                  "initial_cost": [
+                    500000.0
+                  ],
+                  "depreciation_rate": [
+                    0.02
+                  ],
+                  "years": [
+                    5
+                  ],
+                  "monthly": [
+                    ""
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 3": {
+              "sub_error": [
+                "Invalid value for parameter 'depreciation_rate': 2.0. Expected one of [0.02]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "finance.property_depreciation": {
+                  "initial_cost": 500000,
+                  "depreciation_rate": 2,
+                  "years": 5,
+                  "monthly": true
+                }
+              },
+              "possible_answer_item": {
+                "finance.property_depreciation": {
+                  "initial_cost": [
+                    500000.0
+                  ],
+                  "depreciation_rate": [
+                    0.02
+                  ],
+                  "years": [
+                    5
+                  ],
+                  "monthly": [
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'finance.property_depreciation': {'initial_cost': 500000, 'depreciation_rate': 2, 'years': 5, 'monthly': False}}, {'finance.inflation_adjustment': {'initial_sum': 200000, 'years': 5, 'inflation_rate"
+      },
+      {
+        "id": "parallel_multiple_72",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'generate_sound_wave': {'frequency': 440, 'duration': 5, 'wave_type': 'sine'}}, {'generate_sound_wave': {'frequency': 880, 'duration': 10, 'wave_type': 'square'}}]"
+      },
+      {
+        "id": "parallel_multiple_84",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'math.lcm': {'num1': 36, 'num2': 48}}, {'math.gcd': {'num1': 36, 'num2': 48}}, {'math.sqrt': {'num': '<lcm_result>', 'accuracy': 3.0}}, {'math.sqrt': {'num': '<gcd_result>', 'accuracy': 3.0}}]"
+      },
+      {
+        "id": "parallel_multiple_86",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'initial_speed': 0.0. Expected one of [12.0]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "kinematics.calculate_acceleration": {
+                  "initial_speed": 0,
+                  "final_speed": 0,
+                  "time": 10
+                }
+              },
+              "possible_answer_item": {
+                "kinematics.calculate_acceleration": {
+                  "initial_speed": [
+                    12.0
+                  ],
+                  "final_speed": [
+                    24.0
+                  ],
+                  "time": [
+                    5.0
+                  ],
+                  "distance": [
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'kinematics.calculate_acceleration': {'initial_speed': 0, 'final_speed': 0, 'time': 10}}, {'kinematics.calculate_speed_from_rest': {'distance': 120, 'time': 10, 'initial_speed': 0}}]"
+      },
+      {
+        "id": "parallel_multiple_91",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1, 2] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'energy': 140000.0. Expected one of [14000.0]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "biological.calc_biomass": {
+                  "energy": 140000.0,
+                  "efficiency": 0.1
+                }
+              },
+              "possible_answer_item": {
+                "biological.calc_biomass": {
+                  "energy": [
+                    14000.0
+                  ],
+                  "efficiency": [
+                    0.1,
+                    ""
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'biological.calc_biomass' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "physical.calc_work": {
+                  "energy": 140000.0,
+                  "distance": 2.0
+                }
+              },
+              "possible_answer_item": {
+                "biological.calc_biomass": {
+                  "energy": [
+                    14000.0
+                  ],
+                  "efficiency": [
+                    0.1,
+                    ""
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'biological.calc_energy': {'mols': 5, 'substance': 'C6H12O6', 'joules_per_mol': 2800.0}}, {'biological.calc_biomass': {'energy': 140000.0, 'efficiency': 0.1}}, {'physical.calc_work': {'energy': 1400"
+      },
+      {
+        "id": "parallel_multiple_92",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'calculate.weight_in_space': {'weight_earth_kg': 75.0, 'planet': 'Mars'}}, {'currency_conversion': {'amount': 5000.0, 'from_currency': 'USD', 'to_currency': 'JPY'}}, {'unit_conversion.convert': {'va"
+      },
+      {
+        "id": "parallel_multiple_93",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'event_name': 'Magna Carta signing'. Expected one of ['signing of the Magna Carta', 'Magna Carta']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "history.get_event_date": {
+                  "event_name": "Magna Carta signing"
+                }
+              },
+              "possible_answer_item": {
+                "history.get_event_date": {
+                  "event_name": [
+                    "signing of the Magna Carta",
+                    "Magna Carta"
+                  ],
+                  "calculate_years_ago": [
+                    true
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'geology.get_era': {'era_name': 'Jurassic', 'calculate_years_ago': True}}, {'history.get_event_date': {'event_name': 'Magna Carta signing'}}]"
+      },
+      {
+        "id": "parallel_multiple_94",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [1, 2, 3] of model output for index 1 of possible answers.",
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Invalid value for parameter 'condition': \"startswith('b')\". Expected one of ['startswith(b)', 'startwith(b)']. Case insensitive."
+              ],
+              "sub_error_type": "value_error:string",
+              "model_output_item": {
+                "filter_list": {
+                  "elements": [
+                    "apple",
+                    "banana",
+                    "cherry",
+                    "date",
+                    "elderberry"
+                  ],
+                  "condition": "startswith('b')"
+                }
+              },
+              "possible_answer_item": {
+                "filter_list": {
+                  "elements": [
+                    [
+                      "apple",
+                      "banana",
+                      "cherry",
+                      "date",
+                      "elderberry"
+                    ]
+                  ],
+                  "condition": [
+                    "startswith(b)",
+                    "startwith(b)"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'filter_list' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "sum_elements": {
+                  "elements": [
+                    5,
+                    10,
+                    15,
+                    20,
+                    25
+                  ]
+                }
+              },
+              "possible_answer_item": {
+                "filter_list": {
+                  "elements": [
+                    [
+                      "apple",
+                      "banana",
+                      "cherry",
+                      "date",
+                      "elderberry"
+                    ]
+                  ],
+                  "condition": [
+                    "startswith(b)",
+                    "startwith(b)"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 3": {
+              "sub_error": [
+                "Function name 'filter_list' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "sort_list": {
+                  "elements": [
+                    35,
+                    10,
+                    25,
+                    5,
+                    15
+                  ],
+                  "order": "asc"
+                }
+              },
+              "possible_answer_item": {
+                "filter_list": {
+                  "elements": [
+                    [
+                      "apple",
+                      "banana",
+                      "cherry",
+                      "date",
+                      "elderberry"
+                    ]
+                  ],
+                  "condition": [
+                    "startswith(b)",
+                    "startwith(b)"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'sort_list': {'elements': ['apple', 'banana', 'cherry', 'date', 'elderberry'], 'order': 'desc'}}, {'filter_list': {'elements': ['apple', 'banana', 'cherry', 'date', 'elderberry'], 'condition': \"star"
+      },
+      {
+        "id": "parallel_multiple_97",
+        "type": "parallel_function_checker_no_order:cannot_find_match",
+        "error": [
+          "Could not find a matching function among index [0, 1, 2] of model output for index 0 of possible answers.",
+          {
+            "Model Result Index 0": {
+              "sub_error": [
+                "Invalid value for parameter 'annual_rate': 4.0. Expected one of [0.04]."
+              ],
+              "sub_error_type": "value_error:others",
+              "model_output_item": {
+                "calc_Simple_Interest": {
+                  "principle_amount": 5000,
+                  "duration": 5,
+                  "annual_rate": 4
+                }
+              },
+              "possible_answer_item": {
+                "calc_Simple_Interest": {
+                  "principle_amount": [
+                    5000.0
+                  ],
+                  "duration": [
+                    5.0
+                  ],
+                  "annual_rate": [
+                    0.04
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 1": {
+              "sub_error": [
+                "Function name 'calc_Simple_Interest' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "calc_Compound_Interest": {
+                  "principle_amount": 5000,
+                  "duration": 5,
+                  "annual_rate": 3.5,
+                  "compound_freq": 1
+                }
+              },
+              "possible_answer_item": {
+                "calc_Simple_Interest": {
+                  "principle_amount": [
+                    5000.0
+                  ],
+                  "duration": [
+                    5.0
+                  ],
+                  "annual_rate": [
+                    0.04
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "Model Result Index 2": {
+              "sub_error": [
+                "Function name 'calc_Simple_Interest' not found in model output."
+              ],
+              "sub_error_type": "simple_function_checker:wrong_func_name",
+              "model_output_item": {
+                "future_value": {
+                  "initial_investment": 3000,
+                  "interest_rate": 0.05,
+                  "time": 6,
+                  "num_compoundings": 2
+                }
+              },
+              "possible_answer_item": {
+                "calc_Simple_Interest": {
+                  "principle_amount": [
+                    5000.0
+                  ],
+                  "duration": [
+                    5.0
+                  ],
+                  "annual_rate": [
+                    0.04
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "output": "[{'calc_Simple_Interest': {'principle_amount': 5000, 'duration': 5, 'annual_rate': 4}}, {'calc_Compound_Interest': {'principle_amount': 5000, 'duration': 5, 'annual_rate': 3.5, 'compound_freq': 1}}, {"
+      },
+      {
+        "id": "parallel_multiple_106",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'traffic_estimate': {'start_location': 'San Francisco', 'end_location': 'Palo Alto', 'time_period': 'now'}}, {'calculate_distance': {'start_point': 'San Francisco', 'end_point': 'Palo Alto'}}, {'tra"
+      },
+      {
+        "id": "parallel_multiple_108",
+        "type": "parallel_function_checker_no_order:wrong_count",
+        "error": [
+          "Wrong number of functions."
+        ],
+        "output": "[{'five_factor_model.analyse': {'talkative': True, 'nervous': False, 'artistic_interests': True, 'lazy': False, 'forgiving': True}}]"
+      }
+    ]
+  },
+  "irrelevance": {
+    "total": 240,
+    "correct": 152,
+    "wrong": 88,
+    "parse_errors": 0,
+    "accuracy": 63.3,
+    "errors": []
+  }
+}

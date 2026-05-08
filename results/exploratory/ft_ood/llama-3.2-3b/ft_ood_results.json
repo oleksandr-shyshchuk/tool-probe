@@ -1,0 +1,88 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "adapter": "models/llama-3.2-3b-lora/adapter",
+  "format": "sysprompt",
+  "n_total": 3652,
+  "metrics_by_mapping": {
+    "default": {
+      "n": 3652,
+      "accuracy": 0.6098,
+      "f1_tool": 0.6347,
+      "f1_no_tool": 0.5813,
+      "f1_macro": 0.608,
+      "recall_no_tool": 0.4196,
+      "precision_no_tool": 0.9455,
+      "recall_tool": 0.956,
+      "precision_tool": 0.4751,
+      "n_tool": 1295,
+      "n_no_tool": 2357
+    },
+    "rfi_as_tool": {
+      "n": 3652,
+      "accuracy": 0.7401,
+      "f1_tool": 0.8088,
+      "f1_no_tool": 0.5946,
+      "f1_macro": 0.7017,
+      "recall_no_tool": 0.5375,
+      "precision_no_tool": 0.6654,
+      "recall_tool": 0.8515,
+      "precision_tool": 0.7701,
+      "n_tool": 2357,
+      "n_no_tool": 1295
+    },
+    "rfi_excluded": {
+      "n": 2590,
+      "accuracy": 0.7467,
+      "f1_tool": 0.7905,
+      "f1_no_tool": 0.6797,
+      "f1_macro": 0.7351,
+      "recall_no_tool": 0.5375,
+      "precision_no_tool": 0.9243,
+      "recall_tool": 0.956,
+      "precision_tool": 0.6739,
+      "n_tool": 1295,
+      "n_no_tool": 1295
+    }
+  },
+  "per_original_label": {
+    "tool_call": {
+      "n": 1295,
+      "p_tool": 0.956,
+      "n_pred_tool": 1238,
+      "n_pred_no_tool": 57
+    },
+    "cannot_answer": {
+      "n": 1295,
+      "p_tool": 0.4625,
+      "n_pred_tool": 599,
+      "n_pred_no_tool": 696
+    },
+    "request_for_info": {
+      "n": 1062,
+      "p_tool": 0.7241,
+      "n_pred_tool": 769,
+      "n_pred_no_tool": 293
+    }
+  },
+  "parser_breakdown": {
+    "json_call": {
+      "n": 2606,
+      "rate": 0.7136
+    },
+    "refusal": {
+      "n": 1041,
+      "rate": 0.285
+    },
+    "ambiguous_default_no_tool": {
+      "n": 5,
+      "rate": 0.0014
+    }
+  },
+  "latency": {
+    "mean_ms": 508.5,
+    "median_ms": 461.6,
+    "p95_ms": 995.3,
+    "n": 3652
+  },
+  "method_note": "FT on When2Call OOD: LoRA-merged model generates response per sample, regex/JSON parser binarizes to (tool=1, no_tool=0). Three label mappings as in eval_ood.py for parity with probe-OOD comparison."
+}

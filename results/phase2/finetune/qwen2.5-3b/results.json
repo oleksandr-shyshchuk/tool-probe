@@ -1,0 +1,110 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "adapter": "models/qwen2.5-3b-lora/adapter",
+  "format": "native",
+  "metrics": {
+    "accuracy": 0.9579,
+    "f1_tool": 0.9688,
+    "f1_no_tool": 0.9349,
+    "f1_macro": 0.9519,
+    "recall_no_tool": 0.9349,
+    "precision_no_tool": 0.9349,
+    "recall_tool": 0.9688,
+    "precision_tool": 0.9688,
+    "n_total": 522,
+    "n_tool": 353,
+    "n_no_tool": 169,
+    "ambiguous_default_count": 0,
+    "ambiguous_default_rate": 0.0
+  },
+  "parser_breakdown": {
+    "json_call": {
+      "n": 353,
+      "rate": 0.6762
+    },
+    "refusal": {
+      "n": 169,
+      "rate": 0.3238
+    }
+  },
+  "latency": {
+    "mean_ms": 498.1,
+    "std_ms": 375.1,
+    "median_ms": 416.4,
+    "p95_ms": 1332.8,
+    "p99_ms": 1887.6,
+    "total_s": 260.0,
+    "n": 522
+  },
+  "latency_full_pipeline": {
+    "mean_ms": 498.1,
+    "std_ms": 375.1,
+    "median_ms": 416.4,
+    "p95_ms": 1332.8,
+    "p99_ms": 1887.6,
+    "total_s": 260.0,
+    "n": 522
+  },
+  "latency_generate_only": {
+    "mean_ms": 497.2,
+    "std_ms": 374.9,
+    "median_ms": 415.8,
+    "p95_ms": 1331.8,
+    "p99_ms": 1886.7,
+    "total_s": 259.5,
+    "n": 522
+  },
+  "latency_note": "latency_full_pipeline includes tokenize + generate + decode (end-to-end, apples-to-apples with probe pipeline). latency_generate_only excludes tokenize/decode (prior reporting basis).",
+  "per_category": {
+    "irrelevance": {
+      "n": 36,
+      "accuracy": 0.9444,
+      "expected_label": "no_tool"
+    },
+    "live_irrelevance": {
+      "n": 133,
+      "accuracy": 0.9323,
+      "expected_label": "no_tool"
+    },
+    "live_multiple": {
+      "n": 158,
+      "accuracy": 0.9557,
+      "expected_label": "tool_needed"
+    },
+    "live_parallel": {
+      "n": 2,
+      "accuracy": 0.5,
+      "expected_label": "tool_needed"
+    },
+    "live_parallel_multiple": {
+      "n": 4,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "live_simple": {
+      "n": 39,
+      "accuracy": 0.9487,
+      "expected_label": "tool_needed"
+    },
+    "multiple": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "parallel": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "parallel_multiple": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "simple_python": {
+      "n": 60,
+      "accuracy": 0.9833,
+      "expected_label": "tool_needed"
+    }
+  }
+}

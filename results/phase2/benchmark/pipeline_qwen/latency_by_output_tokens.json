@@ -1,0 +1,37 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "layer": 24,
+  "template": "native",
+  "device": "cuda",
+  "canonical_prompt_tokens": 198,
+  "results": {
+    "32": {
+      "max_new_tokens": 32,
+      "probe_ms_median": 21.25,
+      "gen_ms_median": 468.69,
+      "gen_ms_p95": 469.17,
+      "speedup_median": 22.1
+    },
+    "128": {
+      "max_new_tokens": 128,
+      "probe_ms_median": 21.25,
+      "gen_ms_median": 471.95,
+      "gen_ms_p95": 477.2,
+      "speedup_median": 22.2
+    },
+    "256": {
+      "max_new_tokens": 256,
+      "probe_ms_median": 21.25,
+      "gen_ms_median": 471.96,
+      "gen_ms_p95": 474.99,
+      "speedup_median": 22.2
+    },
+    "512": {
+      "max_new_tokens": 512,
+      "probe_ms_median": 21.25,
+      "gen_ms_median": 471.8,
+      "gen_ms_p95": 474.98,
+      "speedup_median": 22.2
+    }
+  }
+}

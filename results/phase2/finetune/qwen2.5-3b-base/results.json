@@ -1,0 +1,115 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "adapter": null,
+  "format": "native",
+  "metrics": {
+    "accuracy": 0.8525,
+    "f1_tool": 0.9006,
+    "f1_no_tool": 0.7138,
+    "f1_macro": 0.8072,
+    "recall_no_tool": 0.568,
+    "precision_no_tool": 0.96,
+    "recall_tool": 0.9887,
+    "precision_tool": 0.827,
+    "n_total": 522,
+    "n_tool": 353,
+    "n_no_tool": 169,
+    "ambiguous_default_count": 25,
+    "ambiguous_default_rate": 0.0479,
+    "f1_macro_if_ambiguous_flipped": 0.7326
+  },
+  "parser_breakdown": {
+    "json_call": {
+      "n": 422,
+      "rate": 0.8084
+    },
+    "refusal": {
+      "n": 75,
+      "rate": 0.1437
+    },
+    "ambiguous_default_no_tool": {
+      "n": 25,
+      "rate": 0.0479
+    }
+  },
+  "latency": {
+    "mean_ms": 827.7,
+    "std_ms": 872.1,
+    "median_ms": 550.0,
+    "p95_ms": 1903.5,
+    "p99_ms": 5770.7,
+    "total_s": 432.1,
+    "n": 522
+  },
+  "latency_full_pipeline": {
+    "mean_ms": 827.7,
+    "std_ms": 872.1,
+    "median_ms": 550.0,
+    "p95_ms": 1903.5,
+    "p99_ms": 5770.7,
+    "total_s": 432.1,
+    "n": 522
+  },
+  "latency_generate_only": {
+    "mean_ms": 826.8,
+    "std_ms": 872.0,
+    "median_ms": 548.3,
+    "p95_ms": 1902.6,
+    "p99_ms": 5769.3,
+    "total_s": 431.6,
+    "n": 522
+  },
+  "latency_note": "latency_full_pipeline includes tokenize + generate + decode (end-to-end, apples-to-apples with probe pipeline). latency_generate_only excludes tokenize/decode (prior reporting basis).",
+  "per_category": {
+    "irrelevance": {
+      "n": 36,
+      "accuracy": 0.6111,
+      "expected_label": "no_tool"
+    },
+    "live_irrelevance": {
+      "n": 133,
+      "accuracy": 0.5564,
+      "expected_label": "no_tool"
+    },
+    "live_multiple": {
+      "n": 158,
+      "accuracy": 0.9873,
+      "expected_label": "tool_needed"
+    },
+    "live_parallel": {
+      "n": 2,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "live_parallel_multiple": {
+      "n": 4,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "live_simple": {
+      "n": 39,
+      "accuracy": 0.9487,
+      "expected_label": "tool_needed"
+    },
+    "multiple": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "parallel": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "parallel_multiple": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "simple_python": {
+      "n": 60,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    }
+  }
+}

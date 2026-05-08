@@ -1,0 +1,4 @@
+seed,val_optimal_threshold,val_f1_macro,test_f1_tool,test_f1_no_tool,test_f1_macro,test_recall_no_tool,test_precision_no_tool,test_n_samples,test_n_no_tool,test_n_tool,test_roc_auc
+42,0.5,0.9516,0.9664,0.9273,0.9468,0.9053,0.9503,522.0,169.0,353.0,0.9791
+1337,0.45,0.9541,0.9576,0.9107,0.9342,0.9053,0.9162,522.0,169.0,353.0,0.9808
+2024,0.5,0.9502,0.9592,0.9129,0.9361,0.8994,0.9268,522.0,169.0,353.0,0.9785

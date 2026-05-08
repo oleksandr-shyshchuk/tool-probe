@@ -1,0 +1,172 @@
+[
+  {
+    "layer": 0,
+    "probe_type": "linear",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.20086996257305145,
+      "train_time_s": 0.04,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 0,
+    "probe_type": "mlp",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.006449493579566479,
+      "train_time_s": 0.08,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 7,
+    "probe_type": "linear",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.05547424778342247,
+      "train_time_s": 0.02,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 7,
+    "probe_type": "mlp",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.0008115762611851096,
+      "train_time_s": 0.07,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 14,
+    "probe_type": "linear",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.023982256650924683,
+      "train_time_s": 0.02,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 14,
+    "probe_type": "mlp",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.0004607265873346478,
+      "train_time_s": 0.08,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 21,
+    "probe_type": "linear",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.0091816745698452,
+      "train_time_s": 0.02,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 21,
+    "probe_type": "mlp",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 7.898651529103518e-05,
+      "train_time_s": 0.08,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 27,
+    "probe_type": "linear",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.000886389403603971,
+      "train_time_s": 0.02,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 27,
+    "probe_type": "mlp",
+    "task": "relevance",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 2.4842781840561656e-06,
+      "train_time_s": 0.05,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  }
+]

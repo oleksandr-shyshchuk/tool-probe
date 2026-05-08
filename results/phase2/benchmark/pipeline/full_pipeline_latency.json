@@ -1,0 +1,36 @@
+{
+  "probe_pipeline_ms": {
+    "mean": 21.27,
+    "median": 20.85,
+    "std": 0.69,
+    "p95": 22.7,
+    "p99": 23.91,
+    "min": 20.73,
+    "max": 24.14,
+    "prompt_tokens": 201,
+    "n_runs": 100,
+    "warmup": 10
+  },
+  "generation_pipeline_ms": {
+    "mean": 294.01,
+    "median": 293.26,
+    "std": 2.34,
+    "p95": 298.86,
+    "p99": 302.04,
+    "min": 292.39,
+    "max": 304.28,
+    "prompt_tokens": 201,
+    "generate_max_tokens": 128,
+    "n_runs": 50,
+    "warmup": 5
+  },
+  "speedup_median": 14.1,
+  "speedup_mean": 13.8,
+  "prompt_tokens": 201,
+  "generate_max_tokens": 128,
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "layer": 26,
+  "template": "sysprompt",
+  "device": "cuda",
+  "method_note": "Both pipelines include tokenize, model forward, and post-processing (probe: linear+sigmoid; generation: decode). Each run is bracketed by torch.cuda.synchronize(); both pipelines are warmed up before measurement. Same prompt, same model, same dtype, same device."
+}

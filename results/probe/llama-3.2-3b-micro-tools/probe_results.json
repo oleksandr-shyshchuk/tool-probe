@@ -1,0 +1,192 @@
+[
+  {
+    "layer": 0,
+    "probe_type": "linear",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.21319839358329773,
+      "train_time_s": 0.09,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 0,
+    "probe_type": "mlp",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 27,
+      "best_val_loss": 0.04553459212183952,
+      "train_time_s": 0.08,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 7,
+    "probe_type": "linear",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.07534209638834,
+      "train_time_s": 0.07,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 7,
+    "probe_type": "mlp",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 12,
+      "best_val_loss": 0.04918878525495529,
+      "train_time_s": 0.05,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 14,
+    "probe_type": "linear",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.05368519201874733,
+      "train_time_s": 0.07,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 14,
+    "probe_type": "mlp",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 9,
+      "best_val_loss": 0.05406479164958,
+      "train_time_s": 0.04,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 21,
+    "probe_type": "linear",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 29,
+      "best_val_loss": 0.05002187192440033,
+      "train_time_s": 0.06,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 21,
+    "probe_type": "mlp",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 6,
+      "best_val_loss": 0.05687896907329559,
+      "train_time_s": 0.04,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 27,
+    "probe_type": "linear",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 5,
+      "best_val_loss": 0.07168455421924591,
+      "train_time_s": 0.02,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  },
+  {
+    "layer": 27,
+    "probe_type": "mlp",
+    "task": "tool_selection",
+    "metrics": {
+      "accuracy_sample": 0.0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "best_epoch": 3,
+      "best_val_loss": 0.06140061467885971,
+      "train_time_s": 0.02,
+      "n_train": 70,
+      "n_val": 15,
+      "n_test": 15
+    }
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "probe_pipeline_ms": {
+    "mean": 21.34,
+    "median": 21.25,
+    "std": 0.3,
+    "p95": 22.01,
+    "p99": 22.6,
+    "min": 21.17,
+    "max": 23.07,
+    "prompt_tokens": 198,
+    "n_runs": 100,
+    "warmup": 10
+  },
+  "generation_pipeline_ms": {
+    "mean": 471.82,
+    "median": 471.6,
+    "std": 1.81,
+    "p95": 475.15,
+    "p99": 476.84,
+    "min": 467.56,
+    "max": 477.03,
+    "prompt_tokens": 198,
+    "generate_max_tokens": 128,
+    "n_runs": 50,
+    "warmup": 5
+  },
+  "speedup_median": 22.2,
+  "speedup_mean": 22.1,
+  "prompt_tokens": 198,
+  "generate_max_tokens": 128,
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "layer": 24,
+  "template": "native",
+  "device": "cuda",
+  "method_note": "Both pipelines include tokenize, model forward, and post-processing (probe: linear+sigmoid; generation: decode). Each run is bracketed by torch.cuda.synchronize(); both pipelines are warmed up before measurement. Same prompt, same model, same dtype, same device."
+}

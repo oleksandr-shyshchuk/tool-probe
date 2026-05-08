@@ -1,0 +1,44 @@
+# Default configuration for tool-probe experiments
+
+model:
+  name: meta-llama/Llama-3.2-3B-Instruct
+  dtype: bfloat16
+  device_map: cuda
+
+extraction:
+  layers: [-1, -8, -16, -24]
+  max_length: 2048
+  batch_size: 4
+  token_position: last  # which token's hidden state to use
+
+probe:
+  type: linear  # linear, mlp, attention
+  hidden_dim: 256  # for mlp probe
+  dropout: 0.1
+  num_labels: null  # set from data
+
+training:
+  epochs: 20
+  lr: 1e-3
+  weight_decay: 1e-4
+  batch_size: 64
+  early_stopping_patience: 5
+  val_split: 0.15
+  test_split: 0.15
+  seed: 42
+
+evaluation:
+  bfcl_categories:
+    - simple
+    - multiple
+    - parallel
+    - parallel_multiple
+    - irrelevance
+    - live_simple
+    - live_multiple
+    - live_relevance
+    - live_irrelevance
+
+wandb:
+  project: tool-probe
+  tags: [baseline]

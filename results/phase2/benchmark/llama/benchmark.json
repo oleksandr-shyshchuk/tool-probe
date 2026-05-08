@@ -1,0 +1,155 @@
+{
+  "model_key": "llama-3.2-3b",
+  "layer": 26,
+  "hidden_dim": 3072,
+  "probe_params": 3073,
+  "probe_memory_bytes": 12292,
+  "latency": {
+    "1": {
+      "mean_ms": 0.017,
+      "median_ms": 0.016,
+      "std_ms": 0.001,
+      "p95_ms": 0.02,
+      "p99_ms": 0.02,
+      "min_ms": 0.015,
+      "max_ms": 0.023,
+      "n_runs": 200,
+      "per_sample_ms": 0.017
+    },
+    "8": {
+      "mean_ms": 0.017,
+      "median_ms": 0.016,
+      "std_ms": 0.001,
+      "p95_ms": 0.02,
+      "p99_ms": 0.021,
+      "min_ms": 0.015,
+      "max_ms": 0.022,
+      "n_runs": 200,
+      "per_sample_ms": 0.002
+    },
+    "32": {
+      "mean_ms": 0.017,
+      "median_ms": 0.016,
+      "std_ms": 0.001,
+      "p95_ms": 0.02,
+      "p99_ms": 0.02,
+      "min_ms": 0.016,
+      "max_ms": 0.021,
+      "n_runs": 200,
+      "per_sample_ms": 0.001
+    },
+    "128": {
+      "mean_ms": 0.016,
+      "median_ms": 0.016,
+      "std_ms": 0.002,
+      "p95_ms": 0.02,
+      "p99_ms": 0.021,
+      "min_ms": 0.014,
+      "max_ms": 0.038,
+      "n_runs": 200,
+      "per_sample_ms": 0.0
+    },
+    "522": {
+      "mean_ms": 0.019,
+      "median_ms": 0.018,
+      "std_ms": 0.002,
+      "p95_ms": 0.024,
+      "p99_ms": 0.025,
+      "min_ms": 0.017,
+      "max_ms": 0.028,
+      "n_runs": 200,
+      "per_sample_ms": 0.0
+    }
+  },
+  "calibration": {
+    "bins": [
+      {
+        "bin_lo": 0.0,
+        "bin_hi": 0.1,
+        "n": 404,
+        "mean_prob": 0.0113,
+        "accuracy": 0.9554,
+        "true_positive_rate": 0.0446
+      },
+      {
+        "bin_lo": 0.1,
+        "bin_hi": 0.2,
+        "n": 24,
+        "mean_prob": 0.1406,
+        "accuracy": 0.75,
+        "true_positive_rate": 0.25
+      },
+      {
+        "bin_lo": 0.2,
+        "bin_hi": 0.3,
+        "n": 33,
+        "mean_prob": 0.2487,
+        "accuracy": 0.4848,
+        "true_positive_rate": 0.5152
+      },
+      {
+        "bin_lo": 0.3,
+        "bin_hi": 0.4,
+        "n": 20,
+        "mean_prob": 0.3569,
+        "accuracy": 0.8,
+        "true_positive_rate": 0.2
+      },
+      {
+        "bin_lo": 0.4,
+        "bin_hi": 0.5,
+        "n": 17,
+        "mean_prob": 0.4524,
+        "accuracy": 0.3529,
+        "true_positive_rate": 0.6471
+      },
+      {
+        "bin_lo": 0.5,
+        "bin_hi": 0.6,
+        "n": 34,
+        "mean_prob": 0.5501,
+        "accuracy": 0.6176,
+        "true_positive_rate": 0.6176
+      },
+      {
+        "bin_lo": 0.6,
+        "bin_hi": 0.7,
+        "n": 31,
+        "mean_prob": 0.6598,
+        "accuracy": 0.8065,
+        "true_positive_rate": 0.8065
+      },
+      {
+        "bin_lo": 0.7,
+        "bin_hi": 0.8,
+        "n": 43,
+        "mean_prob": 0.7658,
+        "accuracy": 0.6977,
+        "true_positive_rate": 0.6977
+      },
+      {
+        "bin_lo": 0.8,
+        "bin_hi": 0.9,
+        "n": 81,
+        "mean_prob": 0.8521,
+        "accuracy": 0.8889,
+        "true_positive_rate": 0.8889
+      },
+      {
+        "bin_lo": 0.9,
+        "bin_hi": 1.0,
+        "n": 879,
+        "mean_prob": 0.9797,
+        "accuracy": 0.9727,
+        "true_positive_rate": 0.9727
+      }
+    ],
+    "ece": 0.0321,
+    "n_confident": 1283,
+    "confident_accuracy": 0.9673,
+    "confident_pct": 81.9,
+    "n_uncertain": 51,
+    "uncertain_accuracy": 0.5294,
+    "uncertain_pct": 3.3
+  }
+}

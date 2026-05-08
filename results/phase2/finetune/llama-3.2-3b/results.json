@@ -1,0 +1,115 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "adapter": "models/llama-3.2-3b-lora/adapter",
+  "format": "sysprompt",
+  "metrics": {
+    "accuracy": 0.9483,
+    "f1_tool": 0.9623,
+    "f1_no_tool": 0.9174,
+    "f1_macro": 0.9399,
+    "recall_no_tool": 0.8876,
+    "precision_no_tool": 0.9494,
+    "recall_tool": 0.9773,
+    "precision_tool": 0.9478,
+    "n_total": 522,
+    "n_tool": 353,
+    "n_no_tool": 169,
+    "ambiguous_default_count": 1,
+    "ambiguous_default_rate": 0.0019,
+    "f1_macro_if_ambiguous_flipped": 0.942
+  },
+  "parser_breakdown": {
+    "json_call": {
+      "n": 364,
+      "rate": 0.6973
+    },
+    "refusal": {
+      "n": 157,
+      "rate": 0.3008
+    },
+    "ambiguous_default_no_tool": {
+      "n": 1,
+      "rate": 0.0019
+    }
+  },
+  "latency": {
+    "mean_ms": 475.7,
+    "std_ms": 353.1,
+    "median_ms": 394.0,
+    "p95_ms": 1225.2,
+    "p99_ms": 1904.2,
+    "total_s": 248.3,
+    "n": 522
+  },
+  "latency_full_pipeline": {
+    "mean_ms": 475.7,
+    "std_ms": 353.1,
+    "median_ms": 394.0,
+    "p95_ms": 1225.2,
+    "p99_ms": 1904.2,
+    "total_s": 248.3,
+    "n": 522
+  },
+  "latency_generate_only": {
+    "mean_ms": 474.8,
+    "std_ms": 352.9,
+    "median_ms": 393.5,
+    "p95_ms": 1224.6,
+    "p99_ms": 1902.6,
+    "total_s": 247.8,
+    "n": 522
+  },
+  "latency_note": "latency_full_pipeline includes tokenize + generate + decode (end-to-end, apples-to-apples with probe pipeline). latency_generate_only excludes tokenize/decode (prior reporting basis).",
+  "per_category": {
+    "irrelevance": {
+      "n": 36,
+      "accuracy": 0.9167,
+      "expected_label": "no_tool"
+    },
+    "live_irrelevance": {
+      "n": 133,
+      "accuracy": 0.8797,
+      "expected_label": "no_tool"
+    },
+    "live_multiple": {
+      "n": 158,
+      "accuracy": 0.962,
+      "expected_label": "tool_needed"
+    },
+    "live_parallel": {
+      "n": 2,
+      "accuracy": 0.5,
+      "expected_label": "tool_needed"
+    },
+    "live_parallel_multiple": {
+      "n": 4,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "live_simple": {
+      "n": 39,
+      "accuracy": 0.9744,
+      "expected_label": "tool_needed"
+    },
+    "multiple": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "parallel": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "parallel_multiple": {
+      "n": 30,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    },
+    "simple_python": {
+      "n": 60,
+      "accuracy": 1.0,
+      "expected_label": "tool_needed"
+    }
+  }
+}

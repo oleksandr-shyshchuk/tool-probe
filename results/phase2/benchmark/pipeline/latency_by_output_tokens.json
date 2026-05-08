@@ -1,0 +1,37 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "layer": 26,
+  "template": "sysprompt",
+  "device": "cuda",
+  "canonical_prompt_tokens": 201,
+  "results": {
+    "32": {
+      "max_new_tokens": 32,
+      "probe_ms_median": 20.85,
+      "gen_ms_median": 293.31,
+      "gen_ms_p95": 294.35,
+      "speedup_median": 14.1
+    },
+    "128": {
+      "max_new_tokens": 128,
+      "probe_ms_median": 20.85,
+      "gen_ms_median": 293.27,
+      "gen_ms_p95": 294.22,
+      "speedup_median": 14.1
+    },
+    "256": {
+      "max_new_tokens": 256,
+      "probe_ms_median": 20.85,
+      "gen_ms_median": 293.32,
+      "gen_ms_p95": 294.51,
+      "speedup_median": 14.1
+    },
+    "512": {
+      "max_new_tokens": 512,
+      "probe_ms_median": 20.85,
+      "gen_ms_median": 293.12,
+      "gen_ms_p95": 294.08,
+      "speedup_median": 14.1
+    }
+  }
+}

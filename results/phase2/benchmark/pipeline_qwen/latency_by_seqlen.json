@@ -1,0 +1,95 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "layer": 24,
+  "template": "native",
+  "device": "cuda",
+  "results": {
+    "short": {
+      "seq_len": 198,
+      "probe_ms": {
+        "mean": 21.31,
+        "median": 21.21,
+        "std": 0.36,
+        "p95": 22.22,
+        "p99": 22.72,
+        "min": 21.18,
+        "max": 23.16,
+        "prompt_tokens": 198,
+        "n_runs": 50,
+        "warmup": 10
+      },
+      "gen_ms": {
+        "mean": 472.58,
+        "median": 472.42,
+        "std": 1.91,
+        "p95": 475.53,
+        "p99": 475.91,
+        "min": 468.93,
+        "max": 476.02,
+        "prompt_tokens": 198,
+        "generate_max_tokens": 128,
+        "n_runs": 25,
+        "warmup": 5
+      },
+      "speedup_median": 22.3
+    },
+    "medium": {
+      "seq_len": 314,
+      "probe_ms": {
+        "mean": 25.48,
+        "median": 25.42,
+        "std": 0.2,
+        "p95": 25.75,
+        "p99": 26.41,
+        "min": 25.38,
+        "max": 26.42,
+        "prompt_tokens": 314,
+        "n_runs": 50,
+        "warmup": 10
+      },
+      "gen_ms": {
+        "mean": 477.43,
+        "median": 477.5,
+        "std": 1.72,
+        "p95": 480.06,
+        "p99": 480.5,
+        "min": 473.96,
+        "max": 480.6,
+        "prompt_tokens": 314,
+        "generate_max_tokens": 128,
+        "n_runs": 25,
+        "warmup": 5
+      },
+      "speedup_median": 18.8
+    },
+    "long": {
+      "seq_len": 1827,
+      "probe_ms": {
+        "mean": 122.33,
+        "median": 122.05,
+        "std": 0.64,
+        "p95": 123.4,
+        "p99": 124.2,
+        "min": 121.48,
+        "max": 124.24,
+        "prompt_tokens": 1827,
+        "n_runs": 50,
+        "warmup": 10
+      },
+      "gen_ms": {
+        "mean": 1572.07,
+        "median": 1569.32,
+        "std": 7.21,
+        "p95": 1587.99,
+        "p99": 1592.93,
+        "min": 1565.37,
+        "max": 1594.19,
+        "prompt_tokens": 1827,
+        "generate_max_tokens": 128,
+        "n_runs": 25,
+        "warmup": 5
+      },
+      "speedup_median": 12.9
+    }
+  }
+}

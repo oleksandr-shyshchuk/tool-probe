@@ -1,0 +1,32 @@
+{
+  "model_key": "qwen2.5-3b-native",
+  "layer": 24,
+  "filler_k": 2,
+  "n_samples": 522,
+  "n_no_tool": 169,
+  "n_tool": 353,
+  "f1_macro": 0.8381922164876552,
+  "f1_tool": 0.8753894080996885,
+  "f1_no_tool": 0.8009950248756219,
+  "recall_no_tool": 0.9526627218934911,
+  "precision_no_tool": 0.6909871244635193,
+  "roc_auc": 0.9581440568583738,
+  "prompt_len_baseline": {
+    "mean": 678.1417624521073,
+    "median": 491.0,
+    "p95": 1735.9,
+    "max": 5552
+  },
+  "prompt_len_augmented": {
+    "mean": 796.1628352490421,
+    "median": 605.5,
+    "p95": 1857.75,
+    "max": 4096
+  },
+  "length_growth_factor_median": 1.2331975560081467,
+  "n_truncated": 1,
+  "max_length": 4096,
+  "seed": 42,
+  "splits_path": "data/splits/bfcl_v4_splits.npz",
+  "probe_path": "results/phase3/probes/qwen2.5-3b-native_L24.pt"
+}
